@@ -3061,7 +3061,7 @@ const blogContent: Record<string, React.ReactNode> = {
 
       <h2>How Pawn Shops Acquire Gold</h2>
       <p>
-        Pawn shops take in gold through two channels: pawn loans (where the item is collateral on a loan the owner often doesn&apos;t repay) and outright purchases. In both cases, the shop pays significantly below spot &mdash; often 40 to 60 percent of melt value for gold jewelry, occasionally more for identifiable bullion.
+        Pawn shops take in gold through two channels: pawn loans (where the item is collateral on a loan the owner often doesn&apos;t repay) and outright purchases. In both cases, the shop pays below melt value, and often well below what a coin dealer or refiner-backed buyer would offer for the same piece. Recognizable bullion usually draws a better offer than jewelry. Get a competing written quote before you sell.
       </p>
       <p>
         The shop then prices the item to retail at a margin that recovers their acquisition cost and generates profit. The resulting retail price varies widely:
@@ -4549,14 +4549,18 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
 
       <h2>States With Dollar-Threshold Exemptions</h2>
-      <p>Some states exempt precious metals purchases above a specific dollar threshold &mdash; below the threshold, tax applies; above it, exempt.</p>
+      <p>A few states exempt precious metals only when the sale reaches a minimum dollar amount &mdash; below it, tax applies; at or above it, the sale is exempt.</p>
+      <ul>
+        <li><strong>Massachusetts</strong> &mdash; exempts sales of $1,000 or more of rare coins of numismatic value, gold or silver bullion or coins, and gold or silver legal tender sold for its metal value (<a href="https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter64h/Section6" target="_blank" rel="noopener noreferrer">M.G.L. c. 64H, &sect; 6(ll)</a>). Fabricated metal made for industrial, professional, or artistic use is not &ldquo;bullion.&rdquo; The statute does not name platinum or palladium bullion; confirm treatment with the Department of Revenue before buying those metals.</li>
+        <li><strong>Connecticut</strong> &mdash; a $1,000 minimum applies until July 1, 2027, when it is removed (see Recent Legislative Changes above).</li>
+      </ul>
+      <p>Two states sometimes listed as threshold states have no dollar minimum, but limit the exemption by product:</p>
       <ul>
         <li><strong>Texas</strong> &mdash; exempts sales of gold, silver, and numismatic coins and of gold, silver, and platinum bullion, with no dollar threshold (Tex. Tax Code &sect; 151.336). Jewelry is not covered. The statute does not name palladium; confirm treatment with the Comptroller before buying palladium products.</li>
-        <li><strong>Illinois</strong> &mdash; similar threshold structure, with per-transaction exemption above certain amounts.</li>
-        <li><strong>Massachusetts</strong> &mdash; has threshold-based exemptions for bullion at specified quantities.</li>
+        <li><strong>Illinois</strong> &mdash; exempts legal tender, currency, medallions, or gold or silver coinage issued by Illinois, the United States, or a foreign government, and bullion, with no dollar threshold (<a href="https://www.ilga.gov/commission/jcar/admincode/086/086001300S19100R.html" target="_blank" rel="noopener noreferrer">86 Ill. Adm. Code 130.1910</a>). A 2016 Department of Revenue letter ruling treated privately issued coins and coins set into jewelry as taxable, so confirm how a specific product is treated before relying on the exemption.</li>
       </ul>
       <p>
-        Florida removed its $500 threshold in 2025 and is now fully exempt, and Maryland dropped both its $1,000 minimum and its Baltimore Convention Center requirement effective July 1, 2026. Threshold-based structures continue in select states. The threshold amounts and specific product qualifications change with state legislation. Verify the current threshold before assuming any purchase qualifies.
+        Florida removed its $500 threshold in 2025 and is now fully exempt, and Maryland dropped both its $1,000 minimum and its Baltimore Convention Center requirement effective July 1, 2026. Threshold amounts and product rules change with state legislation. Verify the current rule with the state Department of Revenue before assuming any purchase qualifies.
       </p>
 
       <h2>States That Exempt Bullion but Not Numismatic</h2>

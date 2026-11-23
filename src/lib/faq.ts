@@ -348,7 +348,7 @@ export const faqCategories: FAQCategory[] = [
         question: "Where should I actually sell my gold jewelry to get the best price?",
         learnMoreLabel: "What Do Cash-for-Gold Shops Actually Pay?",
         learnMoreHref: "/blog/what-do-cash-for-gold-shops-actually-pay",
-        answer: "For standard non-collectible pieces: an online bullion dealer buyback program or a local coin/precious metals dealer will typically pay 75\u201395% of melt value. Cash-for-gold shops and pawn shops typically pay 40\u201360% of melt.",
+        answer: "There is no fixed percentage, so compare offers. First work out melt value: weight in grams times purity (the karat stamp) times today\u2019s gold price per gram. Then get written offers from several buyers on the same day and convert each to a percentage of that melt value. For standard non-collectible pieces, local coin and precious metals dealers and refiner-backed buyback programs generally offer more than cash-for-gold kiosks and pawn shops, but the gap varies by buyer, so let the offers decide. Walk away from any buyer that won\u2019t weigh and test the piece in front of you or won\u2019t put its offer in writing.",
       },
       {
         question: "What does \u2018we pay 90% of spot\u2019 actually mean?",
@@ -364,7 +364,7 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Where should I sell silver \u2014 online dealers, local shops, or pawn shops?",
-        answer: "Online bullion dealers typically offer the best prices (95\u201397% of melt for large quantities) but require shipping and 5\u201310 days for payment. Local coin shops pay 2\u20135% less but offer immediate payment. Pawn shops should be last resort \u2014 expect 70\u201380% of melt value. The premium you pay for instant local liquidity versus online rates is 2\u20135%. For most sellers, online dealers deliver better value unless you need cash same-day.",
+        answer: "Compare same-day bids rather than relying on a rule of thumb. Online dealers post buy prices for common products but require shipping, often have a minimum order, and pay after they receive and verify the metal, which can take days. Local coin shops pay on the spot, so you trade some price for speed and no shipping risk. Pawn shops buy too, but usually as one option among several, not the first stop. Get bids for the same product and quantity from two or three buyers, subtract shipping and insurance from the online offers, and take the best net number.",
         learnMoreLabel: "What Dealers Actually Pay: Sell-Back Spreads Explained",
         learnMoreHref: "/blog/sell-back-spreads-what-dealers-actually-pay",
         links: [
@@ -597,7 +597,7 @@ export const faqCategories: FAQCategory[] = [
         question: "How much is my gold jewelry worth?",
         learnMoreLabel: "Cash for Gold: Why Most Buyers Pay You Half",
         learnMoreHref: "/blog/cash-for-gold-ripoff",
-        answer: "Gold jewelry value for resale is based on its metal content \u2014 weight multiplied by purity \u2014 not what you paid at a jewelry store. Check the karat stamp on the piece: 10K is 41.7% pure gold, 14K is 58.3%, 18K is 75%, and 24K is 99.9% pure. Weigh the piece in grams, multiply by the purity percentage, then multiply by the current gold price per gram. That calculation gives you the melt value. A fair buyer should pay roughly 70\u201390% of melt value, with the discount covering assay and refining costs; many cash-for-gold buyers offer far less, so compare quotes.",
+        answer: "Gold jewelry value for resale is based on its metal content \u2014 weight multiplied by purity \u2014 not what you paid at a jewelry store. Check the karat stamp on the piece: 10K is 41.7% pure gold, 14K is 58.3%, 18K is 75%, and 24K is 99.9% pure. Weigh the piece in grams, multiply by the purity percentage, then multiply by the current gold price per gram. That calculation gives you the melt value. Buyers pay less than melt to cover testing, refining and their margin, and how much less varies widely. Get written quotes from several buyers on the same day, convert each to a percentage of your melt figure, and compare.",
       },
       {
         question: 'Should I sell gold jewelry to a "cash for gold" shop?',
