@@ -1783,296 +1783,120 @@ const blogContent: Record<string, React.ReactNode> = {
       <p>
         <strong>Spot Price vs What You Pay: Article 6 of 8</strong>
       </p>
-      <p>
-        When you buy silver, you pay spot price plus a premium. When you sell, you receive spot price minus a discount&mdash;or less. The spread between what dealers charge and what they pay is how they stay in business, but the width of that spread varies dramatically depending on what you&apos;re selling, who you&apos;re selling to, and how badly you need cash today versus next week.
+      <p style={{ color: "#999", fontSize: "13px", fontStyle: "italic" }}>
+        Rewritten November 23, 2026. Dealer buy prices move with the market every day, so this article explains how they are set and how to check them rather than quoting figures that would be stale by the time you read them.
       </p>
       <p>
-        Understanding sell-back rates before you buy determines whether silver is a store of value you can liquidate efficiently or a trap where you&apos;ll lose 20&ndash;40% when you need your money back.
-      </p>
-
-      <h2>The Buy/Sell Spread: How Dealers Make Money</h2>
-      <p>
-        Precious metals dealers operate on bid-ask spreads. The &ldquo;ask&rdquo; price is what they charge when you buy. The &ldquo;bid&rdquo; price is what they pay when you sell. The difference is their margin.
+        When you buy silver or gold, you pay spot plus a premium. When you sell it back, the dealer pays you its <strong>bid</strong>: a price usually at or below spot for common bullion, and sometimes a little above it for the most recognized coins when demand is strong. The gap between what a dealer charges and what it pays is the <strong>spread</strong>, and it is the real cost of a round trip.
       </p>
       <p>
-        A typical online bullion dealer might quote:
-      </p>
-      <ul>
-        <li>Silver Eagles: Buy at $34/oz (spot + $4), Sell at $31/oz (spot + $1)</li>
-        <li>Generic rounds: Buy at $32/oz (spot + $2), Sell at $29.50/oz (spot - $0.50)</li>
-        <li>Junk silver: Buy at $32/oz (spot + $2), Sell at $29/oz (spot - $1)</li>
-      </ul>
-      <p>
-        That $3 spread on Silver Eagles means you need silver to appreciate $3/oz just to break even on a quick round-trip transaction. If you buy at $34 today and sell tomorrow with spot price unchanged, you lose $3/oz.
-      </p>
-      <p>
-        The spread exists for legitimate reasons:
-      </p>
-      <ul>
-        <li>Dealers pay rent, salaries, shipping, and insurance</li>
-        <li>They face price risk while holding inventory (spot can drop between purchase and resale)</li>
-        <li>Authentication and testing costs money</li>
-        <li>Transaction processing (credit cards, wire transfers) involves fees</li>
-      </ul>
-      <p>
-        But not all spreads are created equal. Online dealers typically offer tighter spreads than local coin shops. Specialized bullion dealers beat pawn shops by wide margins. Understanding where to sell matters as much as understanding what to sell.
+        Spreads are not fixed. They change with the product, the size of your sale, the dealer, and the market. In a fast or falling market, dealers widen them to protect themselves. When the public is selling more than buying, bids drop relative to spot; when dealers are short of inventory, they pay up. The only number that matters on the day you sell is the bid you can actually get that day.
       </p>
 
-      <h2>What Reputable Dealers Pay: The 90&ndash;97% Rule</h2>
-      <p>
-        When selling to established bullion dealers (online or storefront), expect to receive 90&ndash;97% of melt value for generic bullion products.
-      </p>
-      <p>
-        <strong>96&ndash;97% of melt:</strong> Large quantities of recognizable bullion (100+ oz of Silver Eagles, 1,000+ oz of generic rounds). Dealers pay more because:
-      </p>
+      <h2>How a Dealer Sets Its Bid</h2>
+      <p>A dealer&apos;s buy price reflects what it expects to do with the metal and what that costs:</p>
       <ul>
-        <li>Large transactions justify lower margins</li>
-        <li>Recognized products are easy to resell</li>
-        <li>Authentication is straightforward</li>
-        <li>Processing one large order costs the same as processing ten small ones</li>
-      </ul>
-      <p>
-        <strong>92&ndash;95% of melt:</strong> Medium quantities (10&ndash;100 oz) of bullion products. This is the typical range for most individual sellers. Dealers need margin to cover costs and risk, but competition keeps spreads reasonable.
-      </p>
-      <p>
-        <strong>90&ndash;92% of melt:</strong> Small quantities (under 10 oz), oddball products, or items requiring extra testing. Dealers pay less because:
-      </p>
-      <ul>
-        <li>Small transactions have higher processing costs per ounce</li>
-        <li>Unknown brands require XRF testing or acid tests</li>
-        <li>Resale may be difficult or slow</li>
-      </ul>
-      <p>
-        If a dealer is offering less than 90% of melt on generic bullion, they&apos;re either running a high-overhead operation, taking advantage of your desperation, or planning to resell at abnormally high premiums.
-      </p>
-
-      <h2>Where to Sell: Online vs Local vs Pawn Shops</h2>
-      <p>
-        <strong>Online bullion dealers</strong> typically offer the best prices for sellers. They run lean operations, have national customer bases, and maintain tight bid-ask spreads to stay competitive. The downside: you ship your silver, wait for it to arrive and be tested, then wait for payment. Total timeline: 5&ndash;10 days.
-      </p>
-      <p>
-        <strong>Local coin shops</strong> offer immediate payment but typically pay 2&ndash;5% less than online dealers. The premium you&apos;re paying is for instant liquidity. If you need cash today, not next week, the local shop&apos;s convenience is worth the slightly lower price.
-      </p>
-      <p>
-        <strong>Pawn shops</strong> should be your last resort. They&apos;re not precious metals specialists. They need huge margins to cover loans that go unpaid, and they don&apos;t have buyers lined up for silver the way bullion dealers do. Expect offers around 70&ndash;80% of melt value&mdash;sometimes less.
-      </p>
-      <p>
-        <strong>Private buyers (eBay, Craigslist)</strong> can pay close to retail if you find the right buyer, but you face fraud risk, time investment listing items, and the hassle of meeting strangers or shipping to unverified buyers. Private sales make sense for numismatic coins or rare bullion pieces where finding a collector willing to pay a premium justifies the effort.
-      </p>
-
-      <h2>Product-Specific Sell-Back Rates</h2>
-      <p>
-        Not all silver products fetch the same percentage of melt when you sell. Here&apos;s what dealers typically pay:
-      </p>
-      <p>
-        <strong>Government bullion (Silver Eagles, Maples, Britannias):</strong>
-      </p>
-      <ul>
-        <li>Sell-back rate: 95&ndash;97% of melt value</li>
-        <li>Why premium: Universally recognized, easy to authenticate, dealers have ready buyers</li>
-      </ul>
-      <p>
-        <strong>Generic rounds and bars:</strong>
-      </p>
-      <ul>
-        <li>Sell-back rate: 92&ndash;95% of melt value</li>
-        <li>Why lower: Less recognizable, require testing, slower to resell</li>
-      </ul>
-      <p>
-        <strong>Junk silver (90% U.S. coins):</strong>
-      </p>
-      <ul>
-        <li>Sell-back rate: 90&ndash;94% of melt value (depending on quantity)</li>
-        <li>Why variable: Large bags (1,000 face value) sell near the high end, small lots near the low end</li>
-      </ul>
-      <p>
-        <strong>40% Kennedy halves:</strong>
-      </p>
-      <ul>
-        <li>Sell-back rate: 85&ndash;90% of melt value</li>
-        <li>Why lowest: Dealers hate these&mdash;they require more processing per ounce of silver and are harder to sell</li>
-      </ul>
-      <p>
-        <strong>Foreign government bullion (Philharmonics, Kookaburras, Pandas):</strong>
-      </p>
-      <ul>
-        <li>Sell-back rate: 93&ndash;96% of melt value</li>
-        <li>Why variable: Recognition matters&mdash;well-known coins approach Silver Eagle rates, obscure coins drop toward generic round rates</li>
-      </ul>
-      <p>
-        <strong>Numismatic coins:</strong>
-      </p>
-      <ul>
-        <li>Sell-back rate: Wildly variable (50&ndash;90% of recent retail, depending on market conditions)</li>
-        <li>Why unpredictable: Requires finding a collector buyer at your price point</li>
-      </ul>
-      <p>
-        The takeaway: if you&apos;re buying silver to preserve wealth and anticipate potentially needing to sell, stick to products with the highest sell-back rates. Silver Eagles cost more upfront but recoup more on exit.
-      </p>
-
-      <h2>The &ldquo;Spot Minus&rdquo; Pricing Model</h2>
-      <p>
-        Many dealers quote sell-back prices as &ldquo;spot minus $X/oz&rdquo; rather than as percentages. This makes sense when spot prices fluctuate&mdash;the dollar amount stays constant while the percentage varies.
-      </p>
-      <p>
-        Example: A dealer pays &ldquo;spot minus $1&rdquo; for Silver Eagles.
-      </p>
-      <ul>
-        <li>At $30/oz spot, you get $29/oz (96.7% of melt)</li>
-        <li>At $40/oz spot, you get $39/oz (97.5% of melt)</li>
-      </ul>
-      <p>
-        The &ldquo;spot minus&rdquo; amount reflects the dealer&apos;s operational costs and desired margin. A dealer paying spot minus $0.50 is more competitive than one paying spot minus $2, assuming all else is equal.
-      </p>
-      <p>
-        Online dealers often publish their buy-back prices live on their websites. APMEX, JM Bullion, SD Bullion, and other major dealers list bid prices next to ask prices for all products. You can see what you&apos;ll receive when selling before you buy.
-      </p>
-      <p>
-        If a dealer won&apos;t quote a sell-back price or claims &ldquo;it depends on market conditions,&rdquo; they&apos;re leaving themselves room to lowball you when you sell. Find a dealer who publishes transparent buy-back rates.
-      </p>
-
-      <h2>Timing Your Sale: When to Accept Less Than Optimal Prices</h2>
-      <p>
-        Sometimes the math says wait, but circumstances say sell now.
-      </p>
-      <p>
-        <strong>Emergency liquidity needs.</strong> If you need cash to cover an unexpected expense, the dealer&apos;s bid price is irrelevant&mdash;you sell at whatever you can get. This is why silver shouldn&apos;t be your only emergency fund.
-      </p>
-      <p>
-        <strong>Spot price dropping rapidly.</strong> If silver drops $2/oz per day and you think the decline will continue, selling at 92% of a higher price beats selling at 96% of a lower price in three days.
-      </p>
-      <p>
-        <strong>Dealer promotions.</strong> Some dealers run periodic &ldquo;buy-back bonuses&rdquo; where they pay higher rates to attract inventory. If your regular dealer is paying spot minus $0.50 but running a promotion at spot minus $0.25, time your sale accordingly.
-      </p>
-      <p>
-        <strong>Tax considerations.</strong> If you&apos;re sitting on large gains and want to realize them in a specific tax year, selling at a slightly lower rate in December may be preferable to waiting for a better rate in January.
-      </p>
-      <p>
-        <strong>Market volatility.</strong> During periods of high volatility, bid-ask spreads widen. Dealers protect themselves from price swings by paying less. If you need to sell during a volatility spike, accept that you&apos;ll receive below-average rates.
-      </p>
-      <p>
-        The ideal sale happens when:
-      </p>
-      <ul>
-        <li>You have no urgent need for cash (can wait for the best offer)</li>
-        <li>Market conditions are stable (tight spreads)</li>
-        <li>You&apos;re selling in size (100+ oz to capture bulk pricing)</li>
-        <li>You&apos;re selling products with high liquidity (Silver Eagles, Maples)</li>
+        <li><strong>Resale value.</strong> A coin the dealer can resell tomorrow at a healthy premium earns a better bid than a bar it will have to send to a refiner.</li>
+        <li><strong>Price risk.</strong> Between buying your metal and reselling it, spot can move. The less certain the dealer is about the market, the wider the cushion.</li>
+        <li><strong>Handling and testing.</strong> Recognized sovereign coins in original packaging are quick to check. Unfamiliar bars and rounds may need more testing.</li>
+        <li><strong>Overhead.</strong> Storefront rent, staff, insurance, and shipping all show up in the spread.</li>
       </ul>
 
-      <h2>The Payment Timing Question</h2>
-      <p>
-        When you sell to a dealer, payment timing varies by method:
-      </p>
-      <p>
-        <strong>Cash or check (local dealer):</strong> Immediate payment when you hand over the silver. No waiting.
-      </p>
-      <p>
-        <strong>Wire transfer (online dealer):</strong> 1&ndash;2 business days after your silver arrives and is tested. Fastest remote payment method.
-      </p>
-      <p>
-        <strong>Paper check (online dealer):</strong> 5&ndash;10 business days total (shipping time + processing + mail time). Slowest method but often the default.
-      </p>
-      <p>
-        <strong>ACH (online dealer):</strong> 3&ndash;5 business days after silver arrives and is tested. Middle ground between wire and check.
-      </p>
-      <p>
-        <strong>PayPal/Venmo (some dealers):</strong> 1&ndash;2 days after testing. Convenient but may involve fees that reduce your net proceeds.
-      </p>
-      <p>
-        Ask about payment methods before shipping silver. If you need fast payment, pay the wire transfer fee ($25&ndash;50). If you can wait, save the fee and take a check.
-      </p>
-
-      <h2>Avoiding Common Sell-Back Scams</h2>
-      <p>
-        Dishonest dealers exploit sellers&apos; lack of knowledge about current prices and sell-back rates.
-      </p>
-      <p>
-        <strong>The lowball quote.</strong> You ask for a price quote. The dealer says &ldquo;spot is $28, I can pay you $21/oz.&rdquo; You assume they&apos;re offering a fair rate when actually they&apos;re pocketing $7/oz ($6 below fair market buy price). Always verify spot price independently before accepting quotes.
-      </p>
-      <p>
-        <strong>The bait-and-switch.</strong> You ship your silver based on a quoted price. It arrives. The dealer claims your items are &ldquo;not as described&rdquo; and offers a lower price. Honest dealers honor quotes for items matching the description. Dishonest ones find reasons to renegotiate after they have your silver.
-      </p>
-      <p>
-        <strong>The mystery discount.</strong> The dealer pays you without itemizing how they calculated the price. You have no idea if they paid correctly or shaved extra margin. Reputable dealers provide itemized calculations showing the weight, purity, spot price, and buy rate applied.
-      </p>
-      <p>
-        <strong>The delayed settlement.</strong> You sell your silver, the dealer confirms receipt, then delays payment claiming &ldquo;accounting issues,&rdquo; &ldquo;waiting for the wire to clear,&rdquo; or other excuses. They&apos;re hoping spot price drops so they can buy cheaper silver to replace what they resold from your shipment at a higher price.
-      </p>
-      <p>
-        <strong>The fake test.</strong> A local dealer tests your silver with a magnet or acid and claims it&apos;s not real. You leave, confused. Another dealer tests the same items and confirms authenticity. The first dealer was trying to buy real silver at scrap prices.
-      </p>
-      <p>
-        To avoid scams:
-      </p>
+      <h2>What Usually Gets a Better Bid, and What Usually Gets a Worse One</h2>
+      <p>The exact numbers move, but the order tends to hold:</p>
       <ul>
-        <li>Get quotes in writing before shipping</li>
-        <li>Insist on itemized calculations</li>
-        <li>Deal only with established dealers (years in business, verifiable reviews)</li>
-        <li>Use dealers who are PNG (Professional Numismatists Guild) members</li>
-        <li>Record and photograph what you&apos;re shipping</li>
-        <li>Track shipments and confirm delivery</li>
-        <li>Set deadlines for payment and follow up if missed</li>
-      </ul>
-
-      <h2>Building Sell-Back Strategy Into Purchase Decisions</h2>
-      <p>
-        Smart silver buyers think about exit strategy before the first purchase.
-      </p>
-      <p>
-        If you&apos;re buying 100 oz of generic rounds at spot + $2 because they&apos;re the cheapest option, but those rounds will only sell back at 92% of melt, you&apos;ve locked in an 8% loss plus the $2/oz premium. Total breakeven requirement: spot needs to rise $4.26/oz for you to break even on a quick sale.
-      </p>
-      <p>
-        Compare that to buying Silver Eagles at spot + $4. They sell back at 96% of melt. Your breakeven is $6.25/oz appreciation. Higher upfront cost, but better liquidity.
-      </p>
-      <p>
-        If your plan is to hold silver for 5&ndash;10 years and ride out price volatility, the sell-back rate matters less because you&apos;re not making quick round trips. If you might need to sell within 1&ndash;2 years, sell-back rates matter enormously.
-      </p>
-      <p>
-        Before buying any silver product, look up that dealer&apos;s current buy-back price for the same item. The gap between what you&apos;ll pay and what you could sell for immediately tells you the liquidity cost you&apos;re accepting.
-      </p>
-
-      <h2>The Role of Quantity in Sell-Back Pricing</h2>
-      <p>
-        Dealers pay more per ounce when you&apos;re selling in size. The difference can be significant:
-      </p>
-      <ul>
-        <li><strong>Small lot (1&ndash;10 oz):</strong> 90&ndash;93% of melt</li>
-        <li><strong>Medium lot (10&ndash;100 oz):</strong> 93&ndash;95% of melt</li>
-        <li><strong>Large lot (100&ndash;500 oz):</strong> 95&ndash;96% of melt</li>
-        <li><strong>Bulk (500+ oz):</strong> 96&ndash;97% of melt</li>
+        <li><strong>Usually closest to spot:</strong> widely recognized government coins (American Eagles, Canadian Maple Leafs, Britannias, Krugerrands) and well-known refiners&apos; bars, in good condition.</li>
+        <li><strong>Usually a step lower:</strong> generic rounds and bars from less familiar makers, which may need testing and resell more slowly.</li>
+        <li><strong>Depends on quantity and market:</strong> 90% U.S. silver coins (&ldquo;junk silver&rdquo;), where full bags often fetch better rates than small lots.</li>
+        <li><strong>Often lowest relative to metal content:</strong> 40% silver Kennedy halves and other low-purity items, which cost more to process per ounce.</li>
+        <li><strong>Priced separately:</strong> numismatic and graded coins, where the bid depends on collector demand for that specific coin, not on metal content.</li>
       </ul>
       <p>
-        If you accumulate silver in small purchases over time, consider consolidating sales rather than selling piecemeal. Selling 50 oz at once captures a better rate than selling 5 oz ten times.
-      </p>
-      <p>
-        The exception: if you&apos;re selling rare dates or numismatic coins, quantity doesn&apos;t improve rates the same way. You&apos;re better off finding individual collectors willing to pay premiums for specific pieces.
+        Premium paid going in does not guarantee premium paid coming out. A coin that carried a high premium when you bought it may sell back near melt if demand for that product has cooled. Our post on{" "}
+        <Link href="/blog/silver-eagle-premiums-2026" className="text-gold font-semibold">
+          Silver Eagle premiums
+        </Link>{" "}
+        shows how quickly that can change.
       </p>
 
-      <h2>Using This Directory to Find Fair Sell-Back Dealers</h2>
+      <h2>Size Matters</h2>
       <p>
-        Every precious metals dealer in our directory publishes transparent buy-back rates or agrees to honor spot-based pricing formulas. We exclude dealers with patterns of lowball quotes, delayed payments, or post-receipt price renegotiations.
+        Many dealers pay more per ounce on larger lots, because one large purchase costs about as much to process as a small one. Some online dealers also set minimums: JM Bullion&apos;s{" "}
+        <a href="https://www.jmbullion.com/sell-to-us/" target="_blank" rel="noopener noreferrer">
+          Sell to Us page
+        </a>{" "}
+        listed a $1,000 minimum purchase as of November 2026. If you own small amounts bought over time, selling in one lot rather than piecemeal can improve your rate.
+      </p>
+
+      <h2>Where You Sell Changes What You Get</h2>
+      <p>
+        <strong>Online bullion dealers</strong> often publish buy prices for their most popular products, and you can usually lock a price before you ship. The trade-off is time: you ship, the dealer inspects, then pays. JM Bullion, for example, said it issues payment 3&ndash;7 business days after it receives your product, as of November 2026. Insured shipping, packaging rules, and what happens if the dealer&apos;s inspection disagrees with your description all belong in the comparison.
       </p>
       <p>
-        When comparing dealers for potential sales:
+        <strong>Local coin shops</strong> pay on the spot. You give up some price for immediacy, sometimes a little and sometimes more, depending on the shop and its inventory needs that week. Get a quote from more than one.
       </p>
+      <p>
+        <strong>Pawn shops and &ldquo;cash for gold&rdquo; buyers</strong> are not bullion specialists and generally need wider margins. See{" "}
+        <Link href="/blog/what-do-cash-for-gold-shops-actually-pay" className="text-gold font-semibold">
+          what cash-for-gold shops actually pay
+        </Link>{" "}
+        before you walk into one.
+      </p>
+      <p>
+        <strong>Private buyers</strong> can sometimes pay closer to retail, especially for collectible coins, but you take on fraud, payment, and safety risks that a dealer sale avoids.
+      </p>
+
+      <h2>How to Compare Bids on the Day You Sell</h2>
+      <ol>
+        <li><strong>Write down spot first,</strong> from an independent source, at the time you ask for quotes.</li>
+        <li><strong>Ask for the bid as a number per ounce or per coin,</strong> and convert it to &ldquo;spot minus&rdquo; or a percentage of melt so you can compare across dealers and products.</li>
+        <li><strong>Ask what the quote assumes:</strong> condition, original packaging, minimum quantity, and how long the price holds.</li>
+        <li><strong>Ask about payment method and timing,</strong> and whether any method carries a fee.</li>
+        <li><strong>Get the quote in writing</strong> before you ship anything.</li>
+      </ol>
+      <p>
+        A dealer that will not quote a firm price, or that only quotes after your metal arrives, is keeping room to renegotiate. Prefer one that commits to a number before you hand over the metal.
+      </p>
+
+      <h2>Read the Spread Before You Buy</h2>
+      <p>
+        The best time to learn a product&apos;s sell-back price is before you buy it. Look up the dealer&apos;s current ask and bid for the same item; the gap tells you how far the price has to rise before a quick resale breaks even. Compare that gap across products, not just the purchase premium. A lower-premium product with a much lower bid can cost more on a round trip than a higher-premium coin that dealers readily buy back.
+      </p>
+      <p>
+        Holding period matters too. If you plan to hold for years, the spread is a one-time cost spread over that time. If you might need to sell within a year or two, it can be most of your outcome.
+      </p>
+
+      <h2>When Taking a Lower Bid Can Make Sense</h2>
       <ul>
-        <li>Check their listed buy-back rates on their website (if they don&apos;t publish them, ask why)</li>
-        <li>Call and get quotes for the specific products you own (not generic estimates)</li>
-        <li>Ask about payment timing and methods</li>
-        <li>Request their buy-back policy in writing if shipping silver</li>
+        <li><strong>You need the money now.</strong> A local shop&apos;s same-day payment can be worth more than a slightly better bid a week away.</li>
+        <li><strong>Prices are moving against you.</strong> A slightly worse bid today can beat a better bid on a lower price next week, though no one can know which way prices will move.</li>
+        <li><strong>Timing a tax year.</strong> If you want a sale to land in a particular year, the date can matter more than a small difference in bid. See our{" "}
+          <Link href="/blog/capital-gains-tax-gold-silver-2026" className="text-gold font-semibold">
+            capital gains guide
+          </Link>.
+        </li>
+      </ul>
+
+      <h2>Red Flags When You Sell</h2>
+      <ul>
+        <li><strong>The lowball quote</strong> that assumes you don&apos;t know spot.</li>
+        <li><strong>The post-arrival renegotiation,</strong> where items are suddenly &ldquo;not as described.&rdquo;</li>
+        <li><strong>The unexplained number,</strong> with no breakdown of weight, purity, spot, and rate applied.</li>
+        <li><strong>The slow payment</strong> with shifting excuses after the dealer has your metal.</li>
+        <li><strong>The questionable test,</strong> where one dealer calls genuine metal fake. Get a second opinion.</li>
       </ul>
       <p>
-        The dealer offering the highest buy price isn&apos;t always the best choice. Payment speed, shipping insurance, return policies if testing disputes arise, and reputation for honoring quotes all matter.
+        Protect yourself by getting written quotes, photographing what you ship, insuring and tracking the package, and setting a payment deadline. Check the dealer&apos;s complaint history with the Better Business Bureau and your state attorney general before you send anything.
       </p>
       <p>
-        Our directory helps you find dealers who balance competitive pricing with reliable service. Sell to dealers who&apos;ve earned trust through years of transparent operations, not one-time quotes that disappear when your silver arrives.
-      </p>
-      <p>
-        Buying silver is an investment decision. Selling silver is a negotiation where knowledge determines how much of your investment you reclaim. Know what products command the best sell-back rates, know which dealers pay fairly, and know when to wait for better prices versus accepting what&apos;s available today.
-      </p>
-      <p>
-        The money you get when you sell isn&apos;t just what you paid minus the spread&mdash;it&apos;s what you paid, minus the spread, minus the mistakes you made by not understanding how sell-back markets work. Eliminate the mistakes, and you keep more of your money.
+        Our directory lists dealers by location and type. Listings are not endorsements, and we do not verify any dealer&apos;s buy prices or practices, so make these checks yourself with any dealer you consider. Start from the{" "}
+        <Link href="/dealers" className="text-gold font-semibold">
+          dealer directory
+        </Link>{" "}
+        or the{" "}
+        <Link href="/online-dealers" className="text-gold font-semibold">
+          online dealer list
+        </Link>.
       </p>
       <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
         GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. No dealer pays for its listing, its placement, or Featured status. This article is for educational purposes only and does not constitute investment advice.
@@ -2265,7 +2089,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <li>Don&apos;t cold-call prospects or use high-pressure sales tactics</li>
       </ul>
       <p>
-        Our directory includes precious metals dealers who clearly distinguish bullion from numismatic products in their pricing. We exclude dealers with patterns of overgrading, bait-and-switch tactics, or selling common coins as &ldquo;rare&rdquo; to inexperienced buyers.
+        Listings in our directory are not endorsements, and we do not review dealers&apos; pricing or grading practices. Whichever dealer you use, check that it clearly distinguishes bullion from numismatic products in its pricing, and watch for overgrading, bait-and-switch tactics, or common coins sold as &ldquo;rare&rdquo; to inexperienced buyers.
       </p>
       <p>
         When shopping for numismatic coins:
@@ -2529,9 +2353,9 @@ const blogContent: Record<string, React.ReactNode> = {
         The best approach for most buyers is a mix: junk silver for the bulk of your holdings, modern bullion for more liquid small-denomination reserves, and maybe a few numismatic pieces if you enjoy the collecting aspect.
       </p>
 
-      <h2>Using This Directory to Find Reputable Dealers</h2>
+      <h2>Choosing a Dealer</h2>
       <p>
-        Every precious metals dealer in our directory maintains transparent pricing with clear premiums over spot. We exclude dealers with complaints related to bait-and-switch pricing, failure to disclose fees, or selling non-90% silver as &ldquo;junk silver&rdquo; without proper disclosure.
+        Listings in our directory are not endorsements, and we do not verify any dealer&apos;s pricing. Look for a dealer that shows clear premiums over spot, and check complaint histories for bait-and-switch pricing, undisclosed fees, or non-90% silver sold as &ldquo;junk silver&rdquo; without proper disclosure.
       </p>
       <p>
         When comparing dealers, look for:
@@ -4685,10 +4509,10 @@ const blogContent: Record<string, React.ReactNode> = {
   "sales-tax-precious-metals-by-state-2026": (
     <>
       <p style={{ color: "#999", fontSize: "13px", fontStyle: "italic" }}>
-        This article reflects state sales tax rules as of publication in September 2026. Recent legislative changes have shifted several states&apos; treatment; verify with the specific state&apos;s Department of Revenue before relying on this information.
+        This article reflects state sales tax rules as of November 2026 (first published September 2026; updated November 23, 2026 to correct Maryland and Virginia, which both kept or restored their exemptions). Recent legislative changes have shifted several states&apos; treatment; verify with the specific state&apos;s Department of Revenue before relying on this information.
       </p>
       <p>
-        Most precious metals buyers assume sales tax doesn&apos;t apply to bullion purchases. For most buyers in most states, that assumption is correct &mdash; but &ldquo;most&rdquo; is doing a lot of work in that sentence. Eight jurisdictions &mdash; seven states and the District of Columbia &mdash; impose sales tax on precious metals purchases in 2026, and several more apply narrower or category-specific rules, and among the exempting states, the specific exemption rules vary considerably &mdash; some exempt only above certain dollar thresholds, some exempt only specific product categories, some exempt bullion but not numismatic.
+        Most precious metals buyers assume sales tax doesn&apos;t apply to bullion purchases. For most buyers in most states, that assumption is correct &mdash; but &ldquo;most&rdquo; is doing a lot of work in that sentence. Six jurisdictions &mdash; five states and the District of Columbia &mdash; impose sales tax on essentially all precious metals purchases as of November 2026, and several more apply narrower or category-specific rules, and among the exempting states, the specific exemption rules vary considerably &mdash; some exempt only above certain dollar thresholds, some exempt only specific product categories, some exempt bullion but not numismatic.
       </p>
       <p>
         Buyers who ignore this get burned two ways. First, unexpected sales tax on a purchase can add 5-10% to the cost of metal, wiping out months of dealer premium comparison. Second, buyers who intentionally cross state lines to avoid sales tax can trigger use-tax obligations in their home state &mdash; legally identical in most cases to owing the original sales tax.
@@ -4697,16 +4521,14 @@ const blogContent: Record<string, React.ReactNode> = {
 
       <h2>States That Fully Tax Precious Metals</h2>
       <p>
-        As of September 2026, these jurisdictions apply sales tax to essentially all precious metals purchases with no general bullion exemption. This landscape has shifted meaningfully in 2025-2026 as several previously-exempt states added tax:
+        As of November 2026, these jurisdictions apply sales tax to essentially all precious metals purchases with no general bullion exemption:
       </p>
       <ul>
         <li><strong>District of Columbia</strong> &mdash; full sales tax applies.</li>
         <li><strong>Hawaii</strong> &mdash; General Excise Tax applies.</li>
         <li><strong>Maine</strong> &mdash; sales tax applies.</li>
-        <li><strong>Maryland</strong> &mdash; sales tax applies as of July 2025.</li>
         <li><strong>New Mexico</strong> &mdash; gross receipts tax applies.</li>
         <li><strong>Vermont</strong> &mdash; sales tax applies.</li>
-        <li><strong>Virginia</strong> &mdash; sales tax applies as of July 2026.</li>
         <li><strong>Washington</strong> &mdash; sales tax applies as of January 2026.</li>
       </ul>
       <p>
@@ -4714,12 +4536,13 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
 
       <h2>Recent Legislative Changes (2025-2026)</h2>
-      <p>Several states changed their treatment of precious metals in the past two years:</p>
+      <p>Several states changed their treatment of precious metals in the past two years, and two of them reversed course:</p>
       <ul>
-        <li><strong>Maryland:</strong> previously exempt &rarr; now 6% sales tax (July 2025)</li>
-        <li><strong>Washington:</strong> previously exempt &rarr; now 6.5% sales tax (January 2026)</li>
-        <li><strong>Virginia:</strong> previously exempt &rarr; now taxable (July 2026)</li>
+        <li><strong>Maryland:</strong> taxed bullion sales from July 2025, then restored a full exemption effective July 1, 2026. <a href="https://mgaleg.maryland.gov/2026RS/chapters_noln/Ch_729_hb0500T.pdf" target="_blank" rel="noopener noreferrer">Chapter 729 of 2026</a> (House Bill 500) exempts sales of precious metal bullion or coins with no minimum sale price and no location requirement. Jewelry and works of art are not covered.</li>
+        <li><strong>Virginia:</strong> the exemption for gold, silver, and platinum bullion and legal tender coins (Va. Code &sect; 58.1-609.1(19)) was set to expire June 30, 2026. The 2026&ndash;2028 budget, <a href="https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.22/" target="_blank" rel="noopener noreferrer">HB 30, Item 3-5.22</a>, keeps it in effect through July 1, 2028.</li>
+        <li><strong>Washington:</strong> previously exempt &rarr; now taxable (January 2026)</li>
         <li><strong>Florida:</strong> previously threshold-limited &rarr; now fully exempt (2025)</li>
+        <li><strong>Connecticut:</strong> starting July 1, 2027, a 2025 law removes the $1,000 minimum from Connecticut&apos;s exemption, extends it to platinum and palladium bullion, and limits the gold and silver bullion exemption to metal at least 90% pure, according to the <a href="https://portal.ct.gov/drs/miscellaneous-taxes/other-tax-page/state-tax-developments/2025-developments/sut-and-administrative-and-dues-taxes" target="_blank" rel="noopener noreferrer">Connecticut Department of Revenue Services</a>. Until then, the $1,000 minimum applies.</li>
       </ul>
       <p>
         Older articles and dealer pages may still list these states under their former treatment. Confirm current rules with the state Department of Revenue.
@@ -4733,7 +4556,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <li><strong>Massachusetts</strong> &mdash; has threshold-based exemptions for bullion at specified quantities.</li>
       </ul>
       <p>
-        Florida removed its $500 threshold in 2025 and is now fully exempt, and Maryland moved from an exemption to full taxation in July 2025. Threshold-based structures continue in select states. The threshold amounts and specific product qualifications change with state legislation. Verify the current threshold before assuming any purchase qualifies.
+        Florida removed its $500 threshold in 2025 and is now fully exempt, and Maryland dropped both its $1,000 minimum and its Baltimore Convention Center requirement effective July 1, 2026. Threshold-based structures continue in select states. The threshold amounts and specific product qualifications change with state legislation. Verify the current threshold before assuming any purchase qualifies.
       </p>
 
       <h2>States That Exempt Bullion but Not Numismatic</h2>
@@ -4766,7 +4589,7 @@ const blogContent: Record<string, React.ReactNode> = {
 
       <h2>The Cross-State Purchase and Use-Tax Problem</h2>
       <p>
-        Buyers frequently cross state lines to avoid sales tax in a taxing state. A Maryland resident drives to Delaware (no sales tax) to buy gold. A Vermont resident buys online from a dealer that doesn&apos;t charge sales tax on out-of-state shipments.
+        Buyers frequently cross state lines to avoid sales tax in a taxing state. A Washington resident drives to Oregon (no sales tax) to buy gold. A Vermont resident buys online from a dealer that doesn&apos;t charge sales tax on out-of-state shipments.
       </p>
       <p>
         The catch: most taxing states have a corresponding use tax, which is the buyer&apos;s obligation to pay tax on out-of-state purchases where sales tax wasn&apos;t collected. The rate typically matches the sales tax rate.
@@ -4820,9 +4643,9 @@ const blogContent: Record<string, React.ReactNode> = {
       <h2>Frequently Asked Questions</h2>
       <h3>Which states charge sales tax on precious metals in 2026?</h3>
       <p>
-        Eight jurisdictions apply sales tax broadly as of September 2026: DC, Hawaii, Maine, Maryland, New Mexico, Vermont, Virginia, and Washington. Maryland (July 2025), Washington (January 2026), and Virginia (July 2026) were previously exempt. Kentucky and Mississippi apply narrower or category-specific treatment; New Jersey exempts investment bullion but taxes coins worth less than $1,000 each (since January 1, 2025), and Wisconsin exempts precious metal bullion, including coins, but not jewelry or other items that merely contain precious metal (since March 23, 2024). Several other states apply sales tax below specific dollar thresholds or on numismatic-classified products even where bullion is exempt. State rules change with legislative sessions &mdash; verify current law with the state Department of Revenue before any significant purchase.
+        Six jurisdictions apply sales tax broadly as of November 2026: DC, Hawaii, Maine, New Mexico, Vermont, and Washington. Washington (January 2026) was previously exempt. Maryland restored its exemption effective July 1, 2026, and Virginia extended its exemption through July 1, 2028. Kentucky and Mississippi apply narrower or category-specific treatment; New Jersey exempts investment bullion but taxes coins worth less than $1,000 each (since January 1, 2025), and Wisconsin exempts precious metal bullion, including coins, but not jewelry or other items that merely contain precious metal (since March 23, 2024). Several other states apply sales tax below specific dollar thresholds or on numismatic-classified products even where bullion is exempt. State rules change with legislative sessions &mdash; verify current law with the state Department of Revenue before any significant purchase.
       </p>
-      <h3>If I buy gold in Delaware and take it home to Maryland, do I owe tax?</h3>
+      <h3>If I buy gold in a state with no sales tax and take it home to a state that taxes it, do I owe tax?</h3>
       <p>
         Legally, yes &mdash; most taxing states impose a use tax on out-of-state purchases where sales tax wasn&apos;t collected, at a rate matching the sales tax rate. Enforcement varies with dollar amount and paper trail. The legal obligation exists regardless of enforcement risk.
       </p>
@@ -7288,6 +7111,116 @@ const blogContent: Record<string, React.ReactNode> = {
       </ul>
       <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
         GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. This article reflects public sources as of November 17, 2026 and is for educational purposes only. It does not constitute investment advice.
+      </p>
+    </>
+  ),
+  "gold-silver-holiday-gifts-fractional-coins-2026": (
+    <>
+      <p>
+        A gold or silver coin is a gift that does not wear out or go out of style, and it is easy to wrap. It is also a purchase with costs that are easy to miss: the smallest pieces carry the biggest markups, small coins are a favorite target for counterfeiters, and the paperwork you keep (or lose) decides how much tax the recipient pays when they eventually sell. Here is how to buy one well.
+      </p>
+
+      <h2>Why the Smallest Pieces Cost the Most per Ounce</h2>
+      <p>
+        Every coin and bar costs roughly the same to strike, package, ship, and handle, whatever its size. On a one-ounce gold coin, those costs are spread over an ounce of gold. On a tenth-ounce coin, the same kinds of costs are spread over a tenth as much metal, so the premium over spot is a much larger share of the price. The same pattern holds for silver, where premiums on small items are often a large share of the metal value.
+      </p>
+      <p>
+        Premiums move constantly with demand, supply, and the season, and the holidays often bring heavier demand for small gold coins. Rather than relying on a figure from an article, compare the current price of the same coin in different sizes, and divide by the metal content, before you choose. Our guides to{" "}
+        <Link href="/blog/gold-coin-premiums-compared" className="text-gold font-semibold">
+          gold coin premiums
+        </Link>{" "}
+        and{" "}
+        <Link href="/blog/silver-premiums-and-bar-size" className="text-gold font-semibold">
+          silver premiums by size
+        </Link>{" "}
+        explain how to read those comparisons.
+      </p>
+      <p>The practical trade-off:</p>
+      <ul>
+        <li><strong>A one-ounce silver coin</strong> is the least expensive way to give real bullion, and the premium matters less in dollars because the coin costs less.</li>
+        <li><strong>A tenth-ounce gold coin</strong> makes a gold gift affordable, but you pay a higher premium per ounce for that convenience.</li>
+        <li><strong>A larger gold coin</strong> carries a lower premium per ounce, but it is a much bigger gift.</li>
+      </ul>
+      <p>
+        If the person receiving it may sell it someday, ask what dealers pay back for that size. Small pieces often sell back for less, relative to their metal, than larger ones. See{" "}
+        <Link href="/blog/sell-back-spreads-what-dealers-actually-pay" className="text-gold font-semibold">
+          what you actually get when you sell back
+        </Link>.
+      </p>
+
+      <h2>Proof and Commemorative Coins Are a Different Purchase</h2>
+      <p>
+        Proof coins, presentation sets, colorized coins, and special releases often come in attractive packaging and make appealing gifts. Their price reflects collector demand and packaging, not just metal, and their resale value depends on whether collectors still want them later. That is fine if the gift is meant to be kept. If it is meant as a store of value, a plain bullion coin usually returns more of its price when sold. Our post on{" "}
+        <Link href="/blog/numismatic-premium-vs-bullion-value" className="text-gold font-semibold">
+          numismatic premium versus bullion value
+        </Link>{" "}
+        covers the difference.
+      </p>
+
+      <h2>Small Coins Are Where Counterfeits Show Up</h2>
+      <p>
+        Fakes of popular small gold coins circulate in online marketplaces and through private sellers, often priced just below dealer prices to look like a bargain. Buy from an established dealer, keep the coin in its original mint packaging or capsule, and be wary of any price meaningfully below what established dealers charge for the same coin. Our guide to{" "}
+        <Link href="/blog/how-to-spot-counterfeit-gold-silver-coins" className="text-gold font-semibold">
+          spotting counterfeit coins
+        </Link>{" "}
+        covers the basic checks.
+      </p>
+
+      <h2>Keep the Receipt, and Give a Copy</h2>
+      <p>
+        This is the step that saves the recipient money later. When you give metal, the recipient generally takes <strong>your</strong> cost basis, not the value on the day of the gift, under{" "}
+        <a href="https://www.law.cornell.edu/uscode/text/26/1015" target="_blank" rel="noopener noreferrer">
+          26 U.S.C. &sect; 1015
+        </a>
+        . (A special rule applies if the metal is worth less than you paid when you give it, which matters only if it is later sold at a loss.) When the recipient sells, their gain is measured from what you paid, and gold and silver bullion held long term is generally taxed as a collectible, at a federal rate of up to 28%.
+      </p>
+      <p>
+        Without your purchase records, the recipient may have trouble proving any basis at all. Give them a copy of the invoice, or a short note with the purchase date, the price you paid, and the dealer, and keep your own copy. Our guide to{" "}
+        <Link href="/blog/gifting-gold-silver-gift-tax-basis" className="text-gold font-semibold">
+          gifting gold and silver
+        </Link>{" "}
+        walks through the basis rules in more detail.
+      </p>
+
+      <h2>Gift Tax Rarely Applies to a Coin</h2>
+      <p>
+        For 2026, you can give up to $19,000 to each recipient without filing a gift tax return, and the IRS has set that amount at $20,000 for 2027 (Rev. Proc. 2026-35). A holiday coin falls far below either figure. Larger gifts of metal are covered in our{" "}
+        <Link href="/blog/gifting-gold-silver-gift-tax-basis" className="text-gold font-semibold">
+          gifting guide
+        </Link>
+        .
+      </p>
+
+      <h2>Giving Metal to a Child</h2>
+      <p>
+        A coin given to a child belongs to the child, but someone has to hold it. A parent or grandparent keeping it in a drawer is the common arrangement for a single coin. For larger amounts, families sometimes use a custodial arrangement under their state&apos;s Uniform Transfers to Minors Act; whether a particular custodian or brokerage will hold physical metal varies, so ask before you set one up. Wherever it is kept, store it securely; our guide to{" "}
+        <Link href="/blog/storing-gold-silver-safely" className="text-gold font-semibold">
+          storing gold and silver
+        </Link>{" "}
+        covers the options.
+      </p>
+
+      <h2>Before You Buy</h2>
+      <ol>
+        <li>Decide whether the gift is a keepsake or a store of value. That decides between proof or commemorative pieces and plain bullion.</li>
+        <li>Compare the price per ounce across sizes of the same coin.</li>
+        <li>Buy from an established dealer, and check its shipping times if the gift has a date.</li>
+        <li>Keep the coin in its original packaging.</li>
+        <li>Give a copy of the receipt with the gift, and keep one yourself.</li>
+      </ol>
+      <p>
+        Our{" "}
+        <Link href="/dealers" className="text-gold font-semibold">
+          dealer directory
+        </Link>{" "}
+        and{" "}
+        <Link href="/online-dealers" className="text-gold font-semibold">
+          online dealer list
+        </Link>{" "}
+        list local and online dealers. Listings are not endorsements; compare prices and policies yourself.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. This article is for educational purposes only and does not constitute investment or tax advice.
       </p>
     </>
   ),

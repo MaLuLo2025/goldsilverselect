@@ -248,7 +248,7 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "What will a dealer pay me for my gold or silver?",
-        answer: "Dealers typically buy at or slightly below the current spot price for commodity bullion, and at a small premium below spot for highly recognizable products like American Gold Eagles and Maple Leafs. The gap between what you paid when you bought (premium above spot) and what you receive when you sell (at or near spot) is the round-trip cost of ownership. This spread varies by product and by dealer. Always ask about buyback pricing before you make a purchase.",
+        answer: "Dealers typically buy common bullion at or below the current spot price, and often pay closer to spot for highly recognizable products like American Gold Eagles and Maple Leafs. Bids change daily with the market, the product, and the size of your sale. The gap between what you paid when you bought (premium above spot) and what you receive when you sell (at or near spot) is the round-trip cost of ownership. This spread varies by product and by dealer. Always ask about buyback pricing before you make a purchase.",
         learnMoreLabel: "What Dealers Actually Pay: Sell-Back Spreads Explained",
         learnMoreHref: "/blog/sell-back-spreads-what-dealers-actually-pay",
         links: [
@@ -328,6 +328,21 @@ export const faqCategories: FAQCategory[] = [
         links: [
           { label: "Inheriting Gold and Silver: The Step-Up in Basis", href: "/blog/inheriting-gold-silver-tax-basis" },
         ],
+      },
+      {
+        question: "What is the best gold or silver coin to give as a gift?",
+        answer: "It depends on whether the gift is a keepsake or a store of value. Small pieces like a 1/10 oz gold coin make gold affordable but carry the highest premium per ounce and often sell back for less relative to their metal; a 1 oz silver coin is the least expensive way to give real bullion. Proof and commemorative coins are priced on collector demand and packaging, not just metal. Buy from an established dealer, keep the coin in its original packaging, and give the recipient a copy of your receipt, since they generally take your cost basis.",
+        learnMoreLabel: "Giving Gold or Silver This Holiday: Fractional Coins, Premiums, and the Receipt That Matters Later",
+        learnMoreHref: "/blog/gold-silver-holiday-gifts-fractional-coins-2026",
+        links: [
+          { label: "Giving Gold or Silver as a Gift: Gift Tax, Cost Basis, and the Paperwork That Matters", href: "/blog/gifting-gold-silver-gift-tax-basis" },
+        ],
+      },
+      {
+        question: "Which states charge sales tax on gold and silver bullion?",
+        answer: "As of November 2026, six jurisdictions apply sales tax broadly to precious metals purchases: the District of Columbia, Hawaii, Maine, New Mexico, Vermont, and Washington. Maryland restored a full bullion exemption effective July 1, 2026, and Virginia extended its exemption through July 1, 2028. A few other states tax certain products or small purchases. Rules change with legislative sessions, so check your state's Department of Revenue before a significant purchase.",
+        learnMoreLabel: "State Sales Tax on Precious Metals: The 2026 Exemption Map",
+        learnMoreHref: "/blog/sales-tax-precious-metals-by-state-2026",
       },
       {
         question: "Where should I actually sell my gold jewelry to get the best price?",

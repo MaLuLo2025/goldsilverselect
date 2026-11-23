@@ -41,8 +41,9 @@ export const blogPosts: BlogPost[] = [
     tag: "Premiums & Pricing",
     tagColor: "forest",
     excerpt:
-      "Reputable dealers pay 90\u201397% of melt value for generic bullion. Learn how quantities, product types, and dealer overhead affect your sell-back price and exit strategy.",
+      "What dealers pay when you sell gold or silver back changes every day. How dealers set their bids, which products and lot sizes usually do better, and how to compare quotes before you sell.",
     date: "2026-05-26",
+    dateModified: "2026-11-23",
     series: "Spot Price vs. What You Pay",
   },
   {
@@ -400,9 +401,9 @@ export const blogPosts: BlogPost[] = [
     tag: "Buyer’s Guide",
     tagColor: "gold",
     excerpt:
-      "Eight jurisdictions apply sales tax to precious metals in 2026 — including Maryland (added 2025), Washington (added 2026), and Virginia (added 2026). A state-by-state guide to sales tax on bullion, the use-tax obligation that follows cross-state purchases, and how online dealers handle it.",
+      "Six jurisdictions apply sales tax broadly to precious metals as of November 2026, including Washington (added 2026). Maryland restored its exemption in July 2026 and Virginia extended its exemption to 2028. A state-by-state guide to sales tax on bullion, the use-tax obligation that follows cross-state purchases, and how online dealers handle it.",
     date: "2026-09-21",
-    dateModified: "2026-11-06",
+    dateModified: "2026-11-23",
   },
   {
     slug: "inheriting-gold-silver-tax-basis",
@@ -611,6 +612,15 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Silver joined the USGS critical minerals list in November 2025, and a Section 232 investigation followed. What the designation does, why the January 2026 proclamation imposed no tariff, what the reciprocal-tariff ruling changed, and what to watch if you buy silver.",
     date: "2026-11-17",
+  },
+  {
+    slug: "gold-silver-holiday-gifts-fractional-coins-2026",
+    title: "Giving Gold or Silver This Holiday: Fractional Coins, Premiums, and the Receipt That Matters Later",
+    tag: "Buyer\u2019s Guide",
+    tagColor: "gold",
+    excerpt:
+      "A gold or silver coin makes a lasting gift, but small pieces carry the highest premiums per ounce, small coins are where counterfeits show up, and the receipt you keep decides the recipient's tax later. How to buy a metal gift well.",
+    date: "2026-11-23",
   },
 ];
 
