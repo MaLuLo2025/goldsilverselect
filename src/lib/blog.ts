@@ -622,6 +622,24 @@ export const blogPosts: BlogPost[] = [
       "A gold or silver coin makes a lasting gift, but small pieces carry the highest premiums per ounce, small coins are where counterfeits show up, and the receipt you keep decides the recipient's tax later. How to buy a metal gift well.",
     date: "2026-11-23",
   },
+  {
+    slug: "gold-ira-transfer-vs-rollover-60-day-rule",
+    title: "Moving an IRA Into Gold: Direct Transfer vs. 60-Day Rollover, and the Once-a-Year Limit",
+    tag: "Education",
+    tagColor: "forest",
+    excerpt:
+      "A direct transfer moves retirement money into a gold IRA without withholding or limits. A 60-day rollover pays you first, with 20% withholding from employer plans, a firm deadline, and a one-per-12-months rule that trips people up. How each works.",
+    date: "2026-11-30",
+  },
+  {
+    slug: "selling-gold-silver-what-dealers-ask-id-hold-periods",
+    title: "Selling Gold or Silver to a Dealer: The ID They Ask For, the Forms They File, and Hold Periods",
+    tag: "Education",
+    tagColor: "forest",
+    excerpt:
+      "Why a dealer asks for your ID and Social Security number when you sell, what state secondhand-metal laws and hold periods require, which federal forms can apply, and what to bring and ask before you sell.",
+    date: "2026-11-30",
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);

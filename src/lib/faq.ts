@@ -404,6 +404,12 @@ export const faqCategories: FAQCategory[] = [
         learnMoreLabel: "The IRS Withdrew Its Confusing Coin Example: What Precious Metals Sellers Need to Know About 1099-B Reporting in 2026",
         learnMoreHref: "/blog/1099-b-reporting-precious-metals-2026-irs-correction",
       },
+      {
+        question: "Why does a dealer ask for my ID when I sell gold or silver?",
+        answer: "Mostly because of state law. Many states require buyers of secondhand precious metal, especially jewelry, to record the seller\u2019s ID and a description of the items, and some require a report to police and a hold period before the items can be melted; in Texas the hold is through the 10th day after the report. A dealer may also need your taxpayer ID to file Form 1099-B for certain bullion sales, and must screen sellers against federal sanctions lists. Many dealers ask for ID on every purchase as policy.",
+        learnMoreLabel: "Selling Gold or Silver to a Dealer: ID, Forms and Hold Periods",
+        learnMoreHref: "/blog/selling-gold-silver-what-dealers-ask-id-hold-periods",
+      },
     ],
   },
   {
@@ -896,6 +902,12 @@ export const faqCategories: FAQCategory[] = [
         answer: "No. Apart from rollovers, the tax code says an IRA can\u2019t accept a contribution unless it is in cash (26 U.S.C. § 408(a)(1)). You contribute dollars, and the IRA buys metal through its custodian. Selling your coins and having the IRA buy metal means paying a dealer spread on both sides.",
         learnMoreLabel: "Gold IRA Contributions in 2027: The $7,500 Limit Didn\u2019t Change",
         learnMoreHref: "/blog/gold-ira-contribution-limit-2027",
+      },
+      {
+        question: "Should I move money into a gold IRA by transfer or rollover?",
+        answer: "A direct trustee-to-trustee transfer (or a direct rollover from a 401(k)) is usually simpler and safer: no tax is withheld and it doesn\u2019t count toward the one-rollover-per-12-months limit. A 60-day rollover pays you first, with 20% mandatory withholding from employer plans and 10% from IRAs unless you opt out, and you have to deposit the full amount within 60 days. A second IRA-to-IRA rollover within 12 months becomes a taxable distribution.",
+        learnMoreLabel: "Moving an IRA Into Gold: Direct Transfer vs. 60-Day Rollover",
+        learnMoreHref: "/blog/gold-ira-transfer-vs-rollover-60-day-rule",
       },
     ],
   },

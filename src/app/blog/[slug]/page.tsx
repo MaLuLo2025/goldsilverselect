@@ -7228,6 +7228,120 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
     </>
   ),
+  "gold-ira-transfer-vs-rollover-60-day-rule": (
+    <>
+      <p>
+        Moving retirement money into a gold IRA usually starts with getting it out of another account. There are two ways to do that, and they are not equally safe. A direct transfer moves the money between institutions without it ever reaching you. A 60-day rollover pays it to you first and gives you 60 days to put it back. The second route carries withholding, a once-a-year limit, and a hard deadline, and a mistake can turn your savings into taxable income.
+      </p>
+
+      <h2>Direct Transfer: Account to Account</h2>
+      <p>
+        In a <strong>trustee-to-trustee transfer</strong>, your current IRA custodian sends the money straight to the custodian of your new self-directed IRA. You never receive a check. According to the IRS&apos;s <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/rollovers-of-retirement-plan-and-ira-distributions" target="_blank" rel="noopener noreferrer">rollover guidance</a>, no tax is withheld on a trustee-to-trustee transfer, and transfers don&apos;t count toward the one-rollover-per-year limit.
+      </p>
+      <p>
+        From an employer plan such as a 401(k), the equivalent is a <strong>direct rollover</strong>: the plan pays the new IRA directly, or issues a check made payable to the new IRA. The IRS says withholding does not apply in that case either.
+      </p>
+      <p>
+        For most people moving money into precious metals, a direct transfer or direct rollover is the simpler and safer route. The new custodian usually sends the paperwork to the old one.
+      </p>
+
+      <h2>60-Day Rollover: The Money Comes to You First</h2>
+      <p>
+        In an <strong>indirect rollover</strong>, the old account pays you, and you have 60 days from the date you receive it to deposit it into another IRA or plan (IRC section 408(d)(3) for IRAs). Three traps follow:
+      </p>
+      <ul>
+        <li><strong>Withholding.</strong> The IRS says a distribution paid to you from an employer plan is subject to mandatory 20% withholding, even if you intend to roll it over. An IRA distribution paid to you is subject to 10% withholding unless you elect out.</li>
+        <li><strong>Making up the difference.</strong> To roll over the full amount, you have to replace the withheld tax from other money within the 60 days. Whatever you don&apos;t roll over is treated as a distribution: taxable, and possibly subject to the 10% additional tax if you are under 59&frac12; and no exception applies.</li>
+        <li><strong>The deadline.</strong> Sixty days is firm. The IRS may waive it for circumstances beyond your control, and it allows self-certification for certain listed reasons, but you shouldn&apos;t plan on a waiver.</li>
+      </ul>
+
+      <h2>The Once-a-Year Rule</h2>
+      <p>
+        Since 2015, you can make only <strong>one IRA-to-IRA rollover in any 12-month period</strong>, no matter how many IRAs you own (IRS Announcements 2014-15 and 2014-32). The IRS aggregates all of your IRAs, including SEP and SIMPLE IRAs, and traditional and Roth IRAs, for this limit.
+      </p>
+      <p>The limit does not apply to:</p>
+      <ul>
+        <li>trustee-to-trustee transfers between IRAs;</li>
+        <li>rollovers from an employer plan to an IRA, from an IRA to a plan, or between plans; or</li>
+        <li>conversions from a traditional IRA to a Roth IRA.</li>
+      </ul>
+      <p>
+        A second 60-day IRA rollover within 12 months doesn&apos;t count as a rollover. The money becomes a taxable distribution, and depositing it in the new IRA can create an excess contribution. That is the most common way a gold IRA move goes wrong, and a direct transfer avoids it entirely.
+      </p>
+
+      <h2>Where Gold IRAs Add Risk</h2>
+      <ul>
+        <li><strong>Pressure to move fast.</strong> Some sellers push a quick 60-day rollover so you can buy before a deadline or a price move. Ask for a direct transfer instead.</li>
+        <li><strong>The metal has to go to a qualified custodian.</strong> IRC section 408(m) limits which metals an IRA can hold, and they must be held by the IRA&apos;s trustee or custodian, not by you. Taking coins home is generally treated as a distribution. See our post on <Link href="/blog/home-storage-gold-ira-scam" className="text-gold font-semibold">home-storage gold IRA pitches</Link>.</li>
+        <li><strong>Fees and markups.</strong> The transfer itself is only the start. Read our guides to <Link href="/blog/gold-ira-fees-scams" className="text-gold font-semibold">gold IRA fees</Link> and <Link href="/blog/gold-ira-free-silver-trap" className="text-gold font-semibold">&ldquo;free silver&rdquo; offers</Link> before you choose a company.</li>
+        <li><strong>Year-end timing.</strong> If you are 73 or older, take any required minimum distribution for the year before rolling over, because an RMD can&apos;t be rolled over. See <Link href="/blog/gold-ira-rmd-in-kind-distribution-2026" className="text-gold font-semibold">gold IRA RMDs</Link>.</li>
+      </ul>
+
+      <h2>Before You Move Money</h2>
+      <ol>
+        <li>Ask the new custodian to request a <strong>direct transfer</strong> (or a direct rollover from a 401(k)).</li>
+        <li>If you must take a check, make sure it is payable to the new IRA, not to you.</li>
+        <li>If you do a 60-day rollover, confirm you haven&apos;t done another IRA-to-IRA rollover in the past 12 months, and calendar the deadline.</li>
+        <li>Get the custodian, depository and fee schedule in writing before any metal is bought.</li>
+      </ol>
+      <p>
+        IRS rules on rollovers are detailed, and this article covers the common cases. A tax professional can confirm how they apply to your accounts.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. This article is for educational purposes only and does not constitute investment or tax advice.
+      </p>
+    </>
+  ),
+  "selling-gold-silver-what-dealers-ask-id-hold-periods": (
+    <>
+      <p>
+        Walk into a coin shop to sell a few gold coins or a bag of old jewelry and you may be asked for a driver&apos;s license, a thumbprint, or your Social Security number, and told the dealer will hold your jewelry for days before melting it. None of that means the dealer suspects you. Most of it comes from state law and federal reporting rules. Here is why dealers ask, and what they are and aren&apos;t allowed to require.
+      </p>
+
+      <h2>ID: Mostly State Law</h2>
+      <p>
+        Many states regulate businesses that buy secondhand precious metal, especially jewelry and scrap, to make stolen goods harder to sell. These laws typically require the buyer to record the seller&apos;s identification and a description of what was bought, keep those records, and sometimes report the purchase to local police.
+      </p>
+      <p>
+        Texas is an example. Under its <a href="https://texas.public.law/statutes/tex._occ._code_section_1956.062" target="_blank" rel="noopener noreferrer">crafted precious metal law</a>, a dealer buying jewelry, silverware and similar items must take a list from the seller describing the items, record the seller&apos;s driver&apos;s license or state ID number on physical presentation, and send a copy to the local police chief or sheriff within 48 hours. Texas rules also require a description of the seller, including date of birth.
+      </p>
+      <p>
+        These rules often cover jewelry and other crafted items more strictly than bullion coins and bars, and the definitions vary from state to state. Many dealers ask for ID on every purchase anyway, as a matter of policy.
+      </p>
+
+      <h2>Hold Periods</h2>
+      <p>
+        Some states make dealers keep purchased items intact for a set time so police can check them against theft reports. In Texas, a dealer may not melt, deface, alter or dispose of reported crafted precious metal before the 11th day after the report is filed, with limited exceptions, and a peace officer who suspects an item is stolen can place it on hold for up to 60 days (Texas Occupations Code section 1956.064). A hold period doesn&apos;t delay your payment; it limits what the dealer can do with the item after buying it.
+      </p>
+
+      <h2>Federal Forms You Might Hear About</h2>
+      <ul>
+        <li><strong>Form 1099-B.</strong> When you sell certain precious metals to a dealer, the dealer may have to report the sale to the IRS on Form 1099-B, and it will ask for your taxpayer identification number. The reportable items are a narrow list, and the rules changed recently; see our explainer on the <Link href="/blog/1099-b-reporting-precious-metals-2026-irs-correction" className="text-gold font-semibold">2026 1099-B correction</Link>. Whether or not a 1099-B is filed, gains on the sale are taxable; see <Link href="/blog/capital-gains-tax-gold-silver-2026" className="text-gold font-semibold">capital gains tax on gold and silver</Link>.</li>
+        <li><strong>Form 8300.</strong> This report is triggered by cash a business <em>receives</em> over $10,000, so it applies when you buy with cash, not when a dealer pays you. See <Link href="/blog/paying-cash-for-gold-form-8300-structuring" className="text-gold font-semibold">paying cash for gold</Link>.</li>
+        <li><strong>Sanctions screening.</strong> Dealers must not deal with people on the Treasury Department&apos;s sanctions lists, which is another reason they ask for your full name and identification.</li>
+      </ul>
+
+      <h2>How You&apos;re Paid</h2>
+      <p>
+        Payment practices vary by dealer, and some state and local rules limit how buyers of secondhand jewelry may pay. Ask before you go how the dealer pays, whether a large sale is paid the same day, and whether it charges any fees for wire transfers.
+      </p>
+
+      <h2>What to Bring and What to Ask</h2>
+      <ol>
+        <li>A government-issued photo ID.</li>
+        <li>Your purchase records, if you have them, for your own tax basis.</li>
+        <li>Ask whether the dealer will file a 1099-B for what you are selling, and why.</li>
+        <li>Ask for a written receipt that lists each item, its weight or quantity, and the price.</li>
+        <li>For jewelry, ask what the dealer will pay and whether it will test the metal in front of you.</li>
+      </ol>
+      <p>
+        If a buyer asks for nothing at all on a large jewelry purchase, in a state that requires records, that is a reason to be cautious. For how offers on metal are built, see <Link href="/blog/sell-back-spreads-what-dealers-actually-pay" className="text-gold font-semibold">what dealers actually pay</Link>.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. This article is for educational purposes only and does not constitute investment or tax advice.
+      </p>
+    </>
+  ),
 };
 
 export default async function BlogPostPage(
