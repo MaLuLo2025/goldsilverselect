@@ -7353,7 +7353,7 @@ const blogContent: Record<string, React.ReactNode> = {
         The FBI&apos;s Internet Crime Complaint Center tracks <strong>business email compromise</strong>: schemes in which criminals use spoofed or hacked email accounts to redirect payments. Its 2025 report put losses from these schemes at about $3 billion, the second-largest category it tracks, and they mostly move by wire transfer. The FBI has also warned that criminals use the same email tactics to buy commodities from vendors on credit, and that some scams direct victims to wire money to metal dealers (see <a href="https://www.ic3.gov/PSA/2023/PSA230324" target="_blank" rel="noopener noreferrer">IC3 PSA 230324</a> and <a href="https://www.ic3.gov/PSA/2024/PSA240129" target="_blank" rel="noopener noreferrer">IC3 PSA 240129</a>).
       </p>
       <p>
-        The FTC&apos;s advice is blunt: <a href="https://consumer.ftc.gov/articles/you-wire-money" target="_blank" rel="noopener noreferrer">wiring money is like sending cash</a>, and once it&apos;s sent you usually can&apos;t get it back.
+        The FTC&apos;s advice is blunt: <a href="https://consumer.ftc.gov/node/77449" target="_blank" rel="noopener noreferrer">wiring money is like sending cash</a>, and once it&apos;s sent you usually can&apos;t get it back.
       </p>
 
       <h2>How the impersonation works</h2>
