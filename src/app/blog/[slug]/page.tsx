@@ -7342,6 +7342,119 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
     </>
   ),
+  "paying-a-dealer-safely-wire-instructions-fraud": (
+    <>
+      <p>
+        Buying gold or silver usually means sending a lot of money at once, often by bank wire. That makes the payment step a target. Criminals impersonate dealers by email, send &ldquo;updated&rdquo; wiring instructions, and collect the money before anyone notices. A bank wire is hard to reverse once it&apos;s sent. Here is how to pay a dealer without handing the money to someone else.
+      </p>
+
+      <h2>Why the payment step is the risk</h2>
+      <p>
+        The FBI&apos;s Internet Crime Complaint Center tracks <strong>business email compromise</strong>: schemes in which criminals use spoofed or hacked email accounts to redirect payments. Its 2025 report put losses from these schemes at about $3 billion, the second-largest category it tracks, and they mostly move by wire transfer. The FBI has also warned that criminals use the same email tactics to buy commodities from vendors on credit, and that some scams direct victims to wire money to metal dealers (see <a href="https://www.ic3.gov/PSA/2023/PSA230324" target="_blank" rel="noopener noreferrer">IC3 PSA 230324</a> and <a href="https://www.ic3.gov/PSA/2024/PSA240129" target="_blank" rel="noopener noreferrer">IC3 PSA 240129</a>).
+      </p>
+      <p>
+        The FTC&apos;s advice is blunt: <a href="https://consumer.ftc.gov/articles/you-wire-money" target="_blank" rel="noopener noreferrer">wiring money is like sending cash</a>, and once it&apos;s sent you usually can&apos;t get it back.
+      </p>
+
+      <h2>How the impersonation works</h2>
+      <ol>
+        <li>You place an order by phone or online, and the dealer emails an invoice with wiring instructions.</li>
+        <li>A criminal who has access to the dealer&apos;s email, or to yours, or who has registered a look-alike domain, sends a second message: the bank account changed, please use these instructions instead.</li>
+        <li>The message looks right. It may reply to the real thread, use the real invoice number, and sign with a real employee&apos;s name.</li>
+        <li>You wire the money to the criminal&apos;s account. The dealer never receives it, so your metal never ships.</li>
+      </ol>
+
+      <h2>Protect the wire</h2>
+      <ul>
+        <li><strong>Confirm instructions by phone, using a number you already have.</strong> Call the dealer at the number on its website or a past receipt, not one in the email, and read back the bank name, account number and amount.</li>
+        <li><strong>Treat any change as a red flag.</strong> A dealer that genuinely changes banks should expect you to verify it. Urgency (&ldquo;the price lock expires in an hour&rdquo;) is a pressure tactic.</li>
+        <li><strong>Check the sender&apos;s address character by character.</strong> Look-alike domains swap one letter or add a word.</li>
+        <li><strong>Make sure the account name matches the dealer.</strong> A wire to a person, or to a company with a different name, needs an explanation you can verify.</li>
+        <li><strong>Send a small test amount</strong> on a first order with a new dealer, and confirm receipt by phone before sending the rest.</li>
+      </ul>
+
+      <h2>Choosing how to pay</h2>
+      <p>
+        Dealers usually offer several payment methods, and their prices often differ by method. Compare the total cost, not just the price per ounce.
+      </p>
+      <ul>
+        <li><strong>Bank wire.</strong> Fast and widely accepted, and often the lowest listed price, but very hard to reverse if it goes to the wrong account.</li>
+        <li><strong>Personal check or ACH.</strong> Often priced like a wire, but the dealer may hold the order until the payment clears.</li>
+        <li><strong>Credit card.</strong> Usually costs more, and many dealers cap card orders. In exchange, the Fair Credit Billing Act lets you dispute a charge for goods that weren&apos;t delivered as agreed.</li>
+        <li><strong>Cash in person.</strong> No electronic trail to hijack, but a local dealer that receives more than $10,000 in cash files Form 8300. See <Link href="/blog/paying-cash-for-gold-form-8300-structuring" className="text-gold font-semibold">paying cash for gold</Link>.</li>
+        <li><strong>Payment apps and cryptocurrency.</strong> Ask what protection applies before using them for a large purchase.</li>
+      </ul>
+      <p>
+        Separately, a prepaid order is only as safe as the dealer that holds your money until it ships. See <Link href="/blog/prepaid-gold-orders-delivery-delays-dealer-bankruptcy" className="text-gold font-semibold">prepaid orders and delivery delays</Link>.
+      </p>
+
+      <h2>If you think you wired money to the wrong place</h2>
+      <ol>
+        <li>Call your bank immediately and ask it to recall the wire. Speed matters most in the first hours.</li>
+        <li>File a complaint at <a href="https://www.ic3.gov" target="_blank" rel="noopener noreferrer">ic3.gov</a>, the FBI&apos;s Internet Crime Complaint Center, with the wire details.</li>
+        <li>Tell the dealer, using a phone number you trust, so it can check its own email and warn other customers.</li>
+        <li>Keep every email, invoice and confirmation.</li>
+      </ol>
+      <p>
+        Scams in which someone tells you to buy gold to &ldquo;protect&rdquo; your money are a separate problem. See <Link href="/blog/gold-bar-courier-scam-government-impersonators-2026" className="text-gold font-semibold">the gold-bar courier scam</Link>.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. This article is for educational purposes only and does not constitute investment or tax advice.
+      </p>
+    </>
+  ),
+  "coin-show-buying-selling-guide": (
+    <>
+      <p>
+        Coin shows put dozens of dealers in one room, which makes them a good place to compare prices on the same coin within a few minutes. They also move a lot of cash and metal through a crowded space. Here is how to buy and sell at a show without overpaying, underselling, or making yourself a target.
+      </p>
+
+      <h2>Before you go</h2>
+      <ul>
+        <li><strong>Know the spot price that morning</strong>, and check it again during the day. Metals prices move during trading hours, and dealers update their bid and ask.</li>
+        <li><strong>Decide what you want</strong>, or what you are selling, and the price you&apos;re willing to accept. A show floor makes impulse buying easy.</li>
+        <li><strong>Learn how premiums are quoted</strong> for the items you want. See <Link href="/blog/how-much-over-spot-should-i-pay-for-gold-2026" className="text-gold font-semibold">how much over spot to pay</Link> and <Link href="/blog/sell-back-spreads-what-dealers-actually-pay" className="text-gold font-semibold">what dealers actually pay</Link>.</li>
+        <li><strong>Check the payment rules.</strong> Many show dealers prefer cash or check, some take cards for a higher price, and few take wires on the spot.</li>
+      </ul>
+
+      <h2>Buying</h2>
+      <ol>
+        <li><strong>Walk the floor before buying.</strong> Ask several dealers for a price on the same item. Bullion prices on a show floor are competitive, and comparison costs only time.</li>
+        <li><strong>Ask for the price in writing</strong>, or at least written on the receipt, with the item, quantity, weight or fineness, and total.</li>
+        <li><strong>Check what you are buying.</strong> Compare the weight and dimensions to the published specifications, and know the common counterfeits. See <Link href="/blog/how-to-spot-counterfeit-gold-silver-coins" className="text-gold font-semibold">how to spot counterfeit coins</Link>.</li>
+        <li><strong>Know the difference between bullion and numismatic pricing.</strong> A graded or rare coin is priced as a collectible, and the premium can be far above metal value. See <Link href="/blog/numismatic-premium-vs-bullion-value" className="text-gold font-semibold">numismatic premiums</Link>.</li>
+        <li><strong>Ask about sales tax.</strong> Some states exempt bullion, and some exemptions depend on the amount; show dealers usually collect the tax of the state where the show is held. See <Link href="/blog/sales-tax-precious-metals-by-state-2026" className="text-gold font-semibold">sales tax by state</Link>.</li>
+      </ol>
+
+      <h2>Selling</h2>
+      <ol>
+        <li><strong>Get several bids.</strong> Ask more than one dealer what they will pay, item by item, and compare. Bids on the same coin can differ a lot.</li>
+        <li><strong>Bring your ID.</strong> Many dealers ask for it, and state law may require a record of the seller. See <Link href="/blog/selling-gold-silver-what-dealers-ask-id-hold-periods" className="text-gold font-semibold">what dealers ask when you sell</Link>.</li>
+        <li><strong>Watch the testing.</strong> A dealer may weigh, measure or test what you bring. Stay with your items while they are examined.</li>
+        <li><strong>Get a receipt</strong> listing each item and the price paid, for your own tax records. See <Link href="/blog/capital-gains-tax-gold-silver-2026" className="text-gold font-semibold">capital gains on gold and silver</Link>.</li>
+        <li><strong>Don&apos;t feel obliged to sell</strong> because a dealer spent time looking at your coins.</li>
+      </ol>
+
+      <h2>Cash and safety</h2>
+      <ul>
+        <li><strong>Large cash purchases are reported.</strong> A dealer that receives more than $10,000 in cash in one transaction, or related transactions, files IRS Form 8300. Splitting payments to avoid it is a federal crime. See <Link href="/blog/paying-cash-for-gold-form-8300-structuring" className="text-gold font-semibold">paying cash for gold</Link>.</li>
+        <li><strong>Don&apos;t show what you are carrying.</strong> Keep cash and metal out of sight on the floor, in the parking lot, and on the way home.</li>
+        <li><strong>Go straight home or to the bank</strong> after a large purchase or sale, and don&apos;t discuss it with strangers.</li>
+        <li><strong>Be wary of private buyers and sellers</strong> who approach you outside a dealer&apos;s table, in the hallway or the parking lot.</li>
+      </ul>
+
+      <h2>After the show</h2>
+      <p>
+        Store what you bought securely; see <Link href="/blog/where-to-store-gold-home-bank-depository" className="text-gold font-semibold">where to store gold</Link>. If you found a dealer you would buy from again, check whether it has a shop or online store in our directory, so you can compare its regular prices with other dealers&apos;.
+      </p>
+      <p>
+        Listings are not endorsements. Compare prices and policies with several dealers before you buy or sell.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. This article is for educational purposes only and does not constitute investment or tax advice.
+      </p>
+    </>
+  ),
 };
 
 export default async function BlogPostPage(

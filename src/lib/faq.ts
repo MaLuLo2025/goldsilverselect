@@ -123,9 +123,9 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Should I pay with credit card or bank transfer?",
-        answer: "Most online dealers charge a 2\u20134% surcharge for credit card purchases versus wire transfer or ACH payment. On a $3,000 purchase, that\u2019s $60\u2013120 in additional cost. Bank transfers save money but take longer to process and don\u2019t offer the purchase protection that comes with a credit card. Some buyers accept the surcharge for the convenience and rewards points. There\u2019s no wrong answer, but you should factor the payment method into your total cost comparison.",
-        learnMoreLabel: "How Much Over Spot Should I Pay for Gold in 2026? (With Real Dollar Examples)",
-        learnMoreHref: "/blog/how-much-over-spot-should-i-pay-for-gold-2026",
+        answer: "Many dealers list a lower price for bank wire, check or ACH than for credit card, and some cap card orders, so compare the total cost by payment method. A card gives you a way to dispute a charge for goods that weren\u2019t delivered; a wire is hard to reverse once it\u2019s sent. If you wire, confirm the dealer\u2019s instructions by phone using a number you already have, never one from an email, because criminals send fake \u201Cupdated\u201D wiring instructions.",
+        learnMoreLabel: "Paying for Gold Safely: Wire Instructions, Email Fraud and Payment Methods",
+        learnMoreHref: "/blog/paying-a-dealer-safely-wire-instructions-fraud",
         links: [
           { label: "Paid for Gold That Hasn't Shipped? How Prepaid Orders Fail and How to Protect Yourself", href: "/blog/prepaid-gold-orders-delivery-delays-dealer-bankruptcy" },
         ],
@@ -230,6 +230,12 @@ export const faqCategories: FAQCategory[] = [
         answer: "For metal exposure, no — you’re paying a substantial premium above the coin’s silver value for a grade assigned by a third-party service. For a collector actively building a registry set, yes. The question is whether you’re a bullion buyer or a collector; dealers sometimes conflate the two.",
         learnMoreLabel: "Is Coin Grading Worth It? PCGS and NGC Explained",
         learnMoreHref: "/blog/is-coin-grading-worth-it-pcgs-ngc",
+      },
+      {
+        question: "Are coin shows a good place to buy or sell gold and silver?",
+        answer: "They can be, because many dealers are in one room and you can compare prices on the same item in minutes. Get several quotes or bids before you buy or sell, get the price and item details on a receipt, check what you buy for weight and dimensions, and bring ID if you are selling. A dealer that receives more than $10,000 in cash files Form 8300, and splitting payments to avoid it is a crime. Keep cash and metal out of sight and go straight home or to the bank afterward.",
+        learnMoreLabel: "Buying and Selling at a Coin Show",
+        learnMoreHref: "/blog/coin-show-buying-selling-guide",
       },
     ],
   },

@@ -640,6 +640,24 @@ export const blogPosts: BlogPost[] = [
       "Why a dealer asks for your ID and Social Security number when you sell, what state secondhand-metal laws and hold periods require, which federal forms can apply, and what to bring and ask before you sell.",
     date: "2026-11-30",
   },
+  {
+    slug: "paying-a-dealer-safely-wire-instructions-fraud",
+    title: "Paying for Gold Safely: Wire Instructions, Email Fraud and Which Payment Methods Protect You",
+    tag: "Don\u2019t Get Ripped Off",
+    tagColor: "gold",
+    excerpt:
+      "Criminals impersonate dealers by email and send \u201Cupdated\u201D wiring instructions, and a wire is hard to reverse. How the scheme works, how to verify a dealer\u2019s instructions, how payment methods compare, and what to do fast if a wire goes astray.",
+    date: "2026-12-07",
+  },
+  {
+    slug: "coin-show-buying-selling-guide",
+    title: "Buying and Selling at a Coin Show: Prices, Testing, Payment and Safety",
+    tag: "Buyer\u2019s Guide",
+    tagColor: "gold",
+    excerpt:
+      "Coin shows let you compare many dealers\u2019 prices in one room. How to prepare, compare offers when buying and selling, check what you buy, handle cash and Form 8300, and get home safely.",
+    date: "2026-12-07",
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);
