@@ -63,8 +63,8 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Is it better to buy gold or silver?",
-        learnMoreLabel: "The Gold-to-Silver Ratio: What It Is and How Traders Use It",
-        learnMoreHref: "/blog/gold-silver-ratio-explained",
+        learnMoreLabel: "The Gold-to-Silver Ratio: What Buyers Actually Need to Know",
+        learnMoreHref: "/blog/gold-silver-ratio-buyers-guide",
         answer: "They serve different purposes. Gold stores more value in less space and weight \u2014 an ounce of gold has been worth roughly 65\u201385 ounces of silver in 2026, making it far easier to store, transport, and liquidate in large amounts. Silver is more affordable per ounce, making it accessible for smaller budgets, but it requires significantly more storage space for equivalent value. Many buyers hold both. The gold-to-silver ratio \u2014 which tells you how many ounces of silver it takes to buy one ounce of gold at current prices \u2014 is one metric some buyers use to decide which metal is relatively cheaper at any given time. You can see the live ratio on our homepage ticker.",
         links: [
           { label: "Gold and Wars: 125 Years as a Geopolitical Risk Hedge", href: "/blog/gold-and-wars-geopolitical-risk-hedge" },
@@ -138,7 +138,7 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "What\u2019s the difference between bullion value and numismatic value?",
-        answer: "Bullion value is based on precious metal content \u2014 spot price plus a small premium for manufacturing and distribution. Numismatic value is based on rarity, condition (grade), historical significance, or mint errors. The same silver dollar can trade from $25 (melt value) to $1,200+ (rare date in high grade) depending on these factors. The metal is worth $23\u201325; everything above that is numismatic premium.",
+        answer: "Bullion value is based on precious metal content \u2014 spot price plus a small premium for manufacturing and distribution. Numismatic value is based on rarity, condition (grade), historical significance, or mint errors. A common Morgan silver dollar contains about 0.77 troy ounces of silver, so its melt value moves with the silver price; a rare date in high grade can sell for many times that. Everything above melt value is numismatic premium.",
         learnMoreLabel: "Numismatic Premium vs Bullion Value: When Scarcity Drives the Price",
         learnMoreHref: "/blog/numismatic-premium-vs-bullion-value",
       },
@@ -493,8 +493,8 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "What is the gold-to-silver ratio?",
-        learnMoreLabel: "The Gold-to-Silver Ratio Explained",
-        learnMoreHref: "/blog/gold-silver-ratio-explained",
+        learnMoreLabel: "The Gold-to-Silver Ratio: What Buyers Actually Need to Know",
+        learnMoreHref: "/blog/gold-silver-ratio-buyers-guide",
         answer: "The gold-to-silver ratio tells you how many ounces of silver it takes to buy one ounce of gold at current prices. If gold is $3,000/oz and silver is $30/oz, the ratio is 100:1. The historical average over the past several decades has generally ranged between 50:1 and 80:1, though it has spiked above 100:1 during periods of financial stress. Some buyers use this ratio as a signal \u2014 a historically high ratio (meaning silver is cheap relative to gold) might favor silver purchases, and vice versa. The ratio is not a prediction tool, but it provides context. You can see the live gold-to-silver ratio on our homepage ticker.",
       },
       {
@@ -619,8 +619,8 @@ export const faqCategories: FAQCategory[] = [
     items: [
       {
         question: "How much is my gold jewelry worth?",
-        learnMoreLabel: "Cash for Gold: Why Most Buyers Pay You Half",
-        learnMoreHref: "/blog/cash-for-gold-ripoff",
+        learnMoreLabel: "What Do Cash-for-Gold Shops Actually Pay?",
+        learnMoreHref: "/blog/what-do-cash-for-gold-shops-actually-pay",
         answer: "Gold jewelry value for resale is based on its metal content \u2014 weight multiplied by purity \u2014 not what you paid at a jewelry store. Check the karat stamp on the piece: 10K is 41.7% pure gold, 14K is 58.3%, 18K is 75%, and 24K is 99.9% pure. Weigh the piece in grams, multiply by the purity percentage, then multiply by the current gold price per gram. That calculation gives you the melt value. Buyers pay less than melt to cover testing, refining and their margin, and how much less varies widely. Get written quotes from several buyers on the same day, convert each to a percentage of your melt figure, and compare.",
       },
       {
@@ -629,8 +629,8 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Is sterling silver flatware or jewelry worth selling?",
-        learnMoreLabel: "Cash for Gold: Why Most Buyers Pay You Half",
-        learnMoreHref: "/blog/cash-for-gold-ripoff",
+        learnMoreLabel: "What Do Cash-for-Gold Shops Actually Pay?",
+        learnMoreHref: "/blog/what-do-cash-for-gold-shops-actually-pay",
         answer: "Sterling silver is 92.5% pure silver. Its melt value depends on weight and the current silver spot price. Because silver is much less valuable per ounce than gold, silver jewelry and flatware have lower melt value than most people expect. A sterling silver fork might contain $15\u201330 worth of silver at current spot prices. Whether selling is worthwhile depends on the total quantity you have and whether any of the pieces have collectible or antique value beyond their metal content.",
       },
       {
@@ -646,8 +646,8 @@ export const faqCategories: FAQCategory[] = [
       {
         question: "How should I store gold and silver at home?",
         answer: "If you store precious metals at home, use a quality safe that is both fireproof and securely anchored \u2014 bolted to the floor or wall. Keep your holdings private. Discussing what you own, how much you have, or where you store it creates unnecessary risk. Consider splitting your holdings across multiple locations to reduce the impact of any single loss. And check your homeowner\u2019s or renter\u2019s insurance policy carefully \u2014 standard policies often have surprisingly low coverage limits for precious metals, sometimes as little as $200. You may need a scheduled rider or separate policy.",
-        learnMoreLabel: "Home, Vault, or Safe Deposit Box? Full Storage Guide",
-        learnMoreHref: "/blog/storing-gold-silver-safely",
+        learnMoreLabel: "Where to Store Your Gold: Home, Bank, or Depository?",
+        learnMoreHref: "/blog/where-to-store-gold-home-bank-depository",
         links: [
           { label: "Where to Store Your Gold: Home, Bank, or Depository?", href: "/blog/where-to-store-gold-home-bank-depository" },
         ],
@@ -655,8 +655,8 @@ export const faqCategories: FAQCategory[] = [
       {
         question: "What about bank safe deposit boxes?",
         answer: "Safe deposit boxes offer strong physical security, but they have limitations worth understanding. Their contents are not FDIC insured \u2014 if items are lost, damaged, or stolen, the bank\u2019s liability is typically very limited. Access is restricted to bank hours, which means you can\u2019t reach your metals on weekends, holidays, or outside business hours. During banking crises, legal disputes, or certain government actions, access can be frozen. Some buyers use safe deposit boxes for a portion of their holdings while keeping some accessible at home.",
-        learnMoreLabel: "Home, Vault, or Safe Deposit Box? Full Storage Guide",
-        learnMoreHref: "/blog/storing-gold-silver-safely",
+        learnMoreLabel: "Where to Store Your Gold: Home, Bank, or Depository?",
+        learnMoreHref: "/blog/where-to-store-gold-home-bank-depository",
         links: [
           { label: "Where to Store Your Gold: Home, Bank, or Depository?", href: "/blog/where-to-store-gold-home-bank-depository" },
         ],
@@ -698,8 +698,8 @@ export const faqCategories: FAQCategory[] = [
       {
         question: "What is allocated vs. segregated vs. unallocated storage?",
         answer: "These terms describe how a depository holds your metals. Segregated storage means your items are physically separated from all other clients\u2019 holdings in a dedicated space \u2014 you get back the exact bars or coins you deposited. Allocated storage means your metals are identified and assigned to your account but may share vault space with others\u2019 holdings. Unallocated storage means you own a claim to a quantity of metal, but no specific items are assigned to you \u2014 the depository holds a pool and owes you your share. Unallocated is cheapest but carries the most counterparty risk: in a bankruptcy, unallocated metal may be treated as a general asset of the company, not as your property. For most individual buyers, allocated or segregated is the appropriate choice.",
-        learnMoreLabel: "Full Storage Guide: Home, Vault, or Safe Deposit Box",
-        learnMoreHref: "/blog/storing-gold-silver-safely",
+        learnMoreLabel: "Where to Store Your Gold: Home, Bank, or Depository?",
+        learnMoreHref: "/blog/where-to-store-gold-home-bank-depository",
         links: [
           { label: "What Happens to Your Metals When a Dealer Goes Out of Business", href: "/blog/dealer-insolvency-metals" },
           { label: "Where to Store Your Gold: Home, Bank, or Depository?", href: "/blog/where-to-store-gold-home-bank-depository" },
@@ -707,9 +707,9 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Does homeowner\u2019s insurance cover gold and silver?",
-        answer: "Barely. Standard homeowner\u2019s insurance policies typically cover only $200 to $500 in precious metals \u2014 a sublimit buried in the policy that most people don\u2019t discover until after a loss. If you store any meaningful quantity at home, you almost certainly need a scheduled personal property rider (also called a floater). Rider costs typically run $1 to $2 per $100 of insured value per year. For $20,000 in metals, expect $200\u2013$400 annually. The rider usually requires documentation of what you own \u2014 purchase receipts, photographs, or an appraisal.",
-        learnMoreLabel: "Full Storage Guide: Home, Vault, or Safe Deposit Box",
-        learnMoreHref: "/blog/storing-gold-silver-safely",
+        answer: "Barely, unless you add coverage. The standard ISO homeowners form (HO-3) limits coverage of money, bullion, gold and silver (other than goldware and silverware) and coins to $200 in total per loss; insurers that write their own forms may use a different limit, so check yours. ISO\u2019s increased special limits endorsement can raise that figure, but meaningful holdings usually call for a scheduled personal property endorsement (also called a floater) or a separate valuable articles policy. The cost varies by insurer, location and how the metal is stored, so get a written quote. Expect to document what you own \u2014 purchase receipts, photographs, or an appraisal.",
+        learnMoreLabel: "Where to Store Your Gold: Home, Bank, or Depository?",
+        learnMoreHref: "/blog/where-to-store-gold-home-bank-depository",
         links: [
           { label: "Where to Store Your Gold: Home, Bank, or Depository?", href: "/blog/where-to-store-gold-home-bank-depository" },
         ],
@@ -743,7 +743,7 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "What are my options for storing physical gold and silver?",
-        answer: "There are four main options, each with distinct tradeoffs. Home safe: immediate access, no fees, but requires a quality fireproof anchored safe and discreet ownership \u2014 homeowner's insurance typically covers only $200\u2013500 in precious metals without a scheduled rider. Safe deposit box: bank-grade physical security, but no FDIC protection for contents, access limited to bank hours, and access can be restricted during legal or banking disruptions. Professional vaulting (domestic): third-party storage at a specialized depository, typically 0.5\u20131% of the metal\u2019s value per year for segregated storage (less for commingled), often with an annual minimum around $100\u2013150, with insurance usually included. Offshore storage: legal for U.S. citizens, requires FBAR/FATCA reporting if the account value exceeds $10,000, and adds jurisdiction diversification but reduces accessibility.",
+        answer: "There are four main options, each with distinct tradeoffs. Home safe: immediate access, no fees, but requires a quality fireproof anchored safe and discreet ownership \u2014 the standard ISO homeowners form (HO-3) covers only $200 of money, bullion and coins per loss without added coverage. Safe deposit box: bank-grade physical security, but no FDIC protection for contents, access limited to bank hours, and access can be restricted during legal or banking disruptions. Professional vaulting (domestic): third-party storage at a specialized depository, typically 0.5\u20131% of the metal\u2019s value per year for segregated storage (less for commingled), often with an annual minimum around $100\u2013150, with insurance usually included. Offshore storage: legal for U.S. citizens, requires FBAR/FATCA reporting if the account value exceeds $10,000, and adds jurisdiction diversification but reduces accessibility.",
         learnMoreLabel: "Where to Store Your Gold: Home, Bank, or Depository?",
         learnMoreHref: "/blog/where-to-store-gold-home-bank-depository",
       },
@@ -953,7 +953,7 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Does gold go up during wars?",
-        answer: "The historical pattern is more nuanced than \u201Cgold goes up during wars.\u201D Gold sometimes spikes at the onset of a conflict, but the larger and more persistent price moves come from the monetary consequences of war \u2014 deficit spending, money printing, currency debasement, and inflation. Vietnam-era spending led to the end of the gold standard and a 2,300% gold rally over the following decade. The War on Terror and the 2008 financial crisis drove gold from $271 to $1,895. The 2022 Ukraine conflict triggered the sanctions-driven central bank buying surge that has pushed gold above $3,000. The mechanism is consistent: wars are expensive, governments finance them by debasing currencies, and gold benefits as the alternative.",
+        answer: "The historical pattern is more nuanced than \u201Cgold goes up during wars.\u201D Gold sometimes spikes at the onset of a conflict, but the larger and more persistent price moves come from the monetary consequences of war \u2014 deficit spending, money printing, currency debasement, and inflation. Gold rose more than 2,000% in the decade after the U.S. ended dollar convertibility in 1971, a period shaped by Vietnam-era deficits and inflation. Gold rose from about $271 in 2001 to $1,895 in 2011, through the War on Terror and the 2008 financial crisis. After Western governments froze Russia\u2019s central bank reserves in 2022, central bank gold buying accelerated, and gold reached a record intraday high of $5,589 in January 2026 before pulling back. The pattern is historical, not a rule: wars are expensive, deficit spending and inflation have often followed, and gold has tended to benefit, but the timing and size of any move vary and gold can fall during a conflict.",
         learnMoreLabel: "Gold and Wars: 125 Years as a Geopolitical Risk Hedge",
         learnMoreHref: "/blog/gold-and-wars-geopolitical-risk-hedge",
       },
@@ -973,8 +973,8 @@ export const faqCategories: FAQCategory[] = [
         ],
       },
       {
-        question: "Why has silver\u2019s price risen so sharply in 2026?",
-        answer: "Silver crossed $100 an ounce for the first time in January 2026 and reached an all-time high above $121 on January 29, 2026, before falling back sharply (it traded in the mid-$70s in early April), according to the Silver Institute\u2019s April 15, 2026 World Silver Survey release. The surge came while the market stayed in a supply deficit even as industrial demand fell: the April 2026 World Silver Survey (Metals Focus for the Silver Institute) reports industrial demand down 3% in 2025 and forecast to fall another 3% in 2026, while global coin and bar investment demand rose 14% in 2025. Solar is a large industrial user, but the April 2026 World Silver Survey (Metals Focus for the Silver Institute) shows photovoltaic demand easing: 186.6 million ounces in 2025, with a forecast of 151.0 million in 2026. AI data centers, electric vehicles, and other electronics remain sources of silver demand. Meanwhile, about 70% of silver is mined as a byproduct of copper, zinc, lead, and gold \u2014 meaning silver supply cannot respond quickly to price increases. The survey forecasts 2026 as the sixth consecutive annual market deficit, with demand exceeding supply.",
+        question: "Why did silver\u2019s price rise and then fall so sharply in 2026?",
+        answer: "Silver crossed $100 an ounce for the first time in January 2026 and set a record high of $121.65 on January 26, then fell to $52 by November 4, down 27% since the start of the year, according to the Silver Institute\u2019s November 12, 2026 release. That release attributes the decline to shifting U.S. interest-rate expectations, dollar strength and rising bond yields, which weighed on all precious metals. The January surge came while the market stayed in a supply deficit even as industrial demand fell: the April 2026 World Silver Survey (Metals Focus for the Silver Institute) reports industrial demand down 3% in 2025 and forecast to fall another 3% in 2026, while global coin and bar investment demand rose 14% in 2025. Solar is a large industrial user, but the April 2026 World Silver Survey (Metals Focus for the Silver Institute) shows photovoltaic demand easing: 186.6 million ounces in 2025, with a forecast of 151.0 million in 2026. AI data centers, electric vehicles, and other electronics remain sources of silver demand. Meanwhile, about 70% of silver is mined as a byproduct of copper, zinc, lead, and gold \u2014 meaning silver supply cannot respond quickly to price increases. The Silver Institute\u2019s November 2026 estimate still puts 2026 in a sixth consecutive annual deficit, with demand exceeding supply by about 35 million ounces.",
         learnMoreLabel: "Silver’s Industrial Demand: Why It Behaves Differently Than Gold",
         learnMoreHref: "/blog/silver-industrial-demand",
         links: [
@@ -1032,7 +1032,7 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Can I buy gold with $500?",
-        answer: "Yes. Silver is more accessible at lower dollar amounts \u2014 a one-ounce silver coin costs $65\u201390 at current prices, so $500 buys approximately 5\u20137 ounces. A one-tenth-ounce American Gold Eagle costs roughly $460\u2013480 at current gold prices, putting a small gold position within reach. Fractional gold (one-tenth, one-quarter, one-half ounce) carries higher premiums than full-ounce coins on a percentage basis. Starting with silver in smaller amounts and building toward a gold position over time is a practical approach for buyers with limited initial capital.",
+        answer: "Yes. A one-tenth-ounce gold coin, such as a 1/10 oz American Gold Eagle, costs one-tenth of the gold spot price plus a dealer premium, so check the live ticker and a dealer\u2019s quote to see whether it fits $500 today. Silver lets you buy several one-ounce coins or rounds for the same money. Fractional gold (one-tenth, one-quarter, one-half ounce) carries higher premiums than full-ounce coins on a percentage basis. Starting with silver in smaller amounts and building toward a gold position over time is a practical approach for buyers with limited initial capital.",
         learnMoreLabel: "How Much Gold and Silver Should You Own?",
         learnMoreHref: "/blog/how-much-gold-silver-to-own",
       },

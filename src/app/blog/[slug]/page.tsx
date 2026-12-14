@@ -383,233 +383,6 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
     </>
   ),
-  "gold-silver-ratio-explained": (
-    <>
-      <p>
-        If you&apos;ve spent any time around precious metals, you&apos;ve heard someone mention &ldquo;the ratio.&rdquo; They&apos;re talking about the gold-to-silver ratio — one of the oldest and most widely watched metrics in the metals market. Here&apos;s what it is, how it works, and how traders use it to grow their holdings without spending additional money.
-      </p>
-
-      <h2>What the Ratio Is</h2>
-      <p>
-        The gold-to-silver ratio is simply the price of gold divided by the price of silver. If gold is $5,100 per ounce and silver is $60 per ounce, the ratio is 85:1 — meaning it takes 85 ounces of silver to buy one ounce of gold.
-      </p>
-      <p>
-        That&apos;s it. One number. But that number moves constantly, and the movement tells you something about the relative value of the two metals.
-      </p>
-
-      <h2>Historical Context</h2>
-      <p>
-        The ratio has varied enormously over time. A few reference points:
-      </p>
-      <p>
-        The U.S. government fixed the ratio at 15:1 in 1792 under the Coinage Act. For most of recorded history before the 20th century, the ratio fluctuated between 10:1 and 20:1, reflecting the relative abundance of the two metals in the earth&apos;s crust (roughly 17:1 by geological occurrence).
-      </p>
-      <p>
-        In modern markets, the ratio has ranged from a low of about 15:1 (in January 1980, when the Hunt brothers cornered the silver market) to a high of over 120:1 (in March 2020, during the COVID-19 panic). The long-term average since 1970 is approximately 60:1 to 65:1.
-      </p>
-      <p>
-        As of this writing, you can see the current ratio displayed in the ticker at the top of this page.
-      </p>
-
-      <h2>Why the Ratio Moves</h2>
-      <p>
-        The ratio expands (gets larger) when gold outperforms silver, which typically happens during periods of financial fear and flight to safety. Gold is the primary monetary metal — central banks hold gold, not silver. When investors panic, they buy gold first.
-      </p>
-      <p>
-        The ratio contracts (gets smaller) when silver outperforms gold, which typically happens during periods of industrial expansion, inflation, or speculative enthusiasm. Silver has significant industrial demand (electronics, solar panels, medical devices) that gold does not, so silver tends to outperform when the economy is running hot.
-      </p>
-
-      <h2>How Ratio Trading Works</h2>
-      <p>
-        Ratio trading is the practice of swapping between gold and silver based on where the ratio sits relative to its historical range. The goal is to compound total ounces owned — not to time short-term price movements in either metal.
-      </p>
-      <p>Here&apos;s the basic framework:</p>
-      <p>
-        <strong>When the ratio is high (above 80:1):</strong> Silver is cheap relative to gold. Ratio traders swap some of their gold into silver. They&apos;re getting more ounces of silver for each ounce of gold they trade.
-      </p>
-      <p>
-        <strong>When the ratio is low (below 50:1):</strong> Silver is expensive relative to gold. Ratio traders swap some of their silver into gold. They&apos;re locking in gains from silver&apos;s outperformance and moving into the more stable asset.
-      </p>
-      <p>
-        The key insight: you never go to cash. You stay in precious metals the entire time. You&apos;re simply moving between the two based on relative value. Over a full cycle — ratio expands, then contracts — a ratio trader ends up with more total ounces than they started with, without investing a single additional dollar.
-      </p>
-
-      <h2>A Worked Example</h2>
-      <p>
-        Say you start with 100 ounces of silver when the ratio is 80:1. You swap all your silver for gold. You now own 1.25 ounces of gold (100 / 80).
-      </p>
-      <p>
-        Over the next two years, the ratio contracts to 50:1. You swap your gold back into silver. Your 1.25 ounces of gold now buys you 62.5 ounces of silver (1.25 x 50). Wait — that&apos;s only 62.5 ounces, less than you started with.
-      </p>
-      <p>
-        This is where people get confused. The swap works when you go from silver to gold at a LOW ratio, then back to silver at a HIGH ratio. Let&apos;s reverse it:
-      </p>
-      <p>
-        You start with 1 ounce of gold when the ratio is 80:1. You swap into silver. You now own 80 ounces of silver. The ratio contracts to 50:1. You swap back to gold. Your 80 ounces of silver buys you 1.6 ounces of gold (80 / 50). You went from 1 ounce to 1.6 ounces — a 60% increase in gold ounces, without spending a dime.
-      </p>
-      <p>
-        The direction matters: you want to be in silver when the ratio is high and contracting, and in gold when the ratio is low and expanding.
-      </p>
-
-      <h2>Practical Considerations</h2>
-      <p>
-        Ratio trading sounds clean in theory. In practice, there are several things to consider:
-      </p>
-      <p>
-        <strong>You don&apos;t swap 100% of your holdings.</strong> Most practitioners trade 10–25% of their position at a time. This reduces the risk of being wrong on timing.
-      </p>
-      <p>
-        <strong>Transaction costs matter.</strong> Every swap has a bid-ask spread and potentially a dealer premium. If you&apos;re swapping small amounts frequently, the costs eat into your gains. The ratio needs to move significantly (20+ points) for a swap to be clearly worthwhile.
-      </p>
-      <p>
-        <strong>Tax implications.</strong> In a taxable account, each swap is a taxable event. The IRS treats precious metals as collectibles, subject to a maximum 28% long-term capital gains rate. Inside an IRA, swaps are not taxable events — which is one reason precious metals IRAs are popular with ratio traders.
-      </p>
-      <p>
-        <strong>Patience is required.</strong> The ratio can stay elevated or compressed for years. This is not a day-trading strategy. It&apos;s a multi-year approach to accumulating ounces.
-      </p>
-
-      <h2>Where to Watch the Ratio</h2>
-      <p>
-        Our ticker at the top of every GoldSilverSelect page displays the current Au:Ag ratio in real time. You can also track it historically at the{" "}
-        <a href="https://www.lbma.org.uk/" target="_blank" rel="noopener noreferrer">
-          LBMA
-        </a>{" "}
-        and on the{" "}
-        <a href="https://www.cmegroup.com/markets/metals/precious/gold.html" target="_blank" rel="noopener noreferrer">
-          CME Group&apos;s COMEX data
-        </a>
-        .
-      </p>
-      <p>
-        The McAlvany Weekly Commentary — available in our{" "}
-        <Link href="/intelligence" className="text-gold font-semibold">
-          Market Intelligence
-        </Link>{" "}
-        section — covers ratio trading regularly. David McAlvany&apos;s framework for when to swap and in what quantities is one of the most detailed publicly available approaches to the strategy.
-      </p>
-
-      <h2>The Bottom Line</h2>
-      <p>
-        The gold-to-silver ratio is not a crystal ball. It doesn&apos;t tell you what gold or silver will do tomorrow. What it tells you is how the two metals are priced relative to each other, and whether one is historically cheap or expensive compared to the other.
-      </p>
-      <p>
-        For buy-and-hold precious metals investors, watching the ratio can help you decide whether to add gold or silver on your next purchase. For active ratio traders, it&apos;s the core mechanism for growing ounces over time.
-      </p>
-      <p>
-        Either way, understanding the ratio makes you a more informed buyer — and that&apos;s the point.
-      </p>
-    </>
-  ),
-
-  "cash-for-gold-ripoff": (
-    <>
-      <p>
-        If you&apos;ve ever inherited jewelry, gone through a divorce, or just cleaned out a drawer and found old gold chains and rings, you&apos;ve probably thought about selling them. And if you&apos;ve looked around, you&apos;ve seen the &ldquo;We Buy Gold&rdquo; signs everywhere — mall kiosks, pawn shops, strip mall storefronts, even &ldquo;gold parties&rdquo; hosted in someone&apos;s living room.
-      </p>
-      <p>
-        Most of these buyers pay 30–50% of what your gold is actually worth. Some pay even less. Here&apos;s how to avoid getting ripped off.
-      </p>
-
-      <h2>What Your Gold Is Actually Worth</h2>
-      <p>
-        The value of scrap gold is determined by three things: weight, purity, and the current spot price.
-      </p>
-      <p>
-        <strong>Weight</strong> is measured in troy ounces (31.1 grams) or pennyweights (1.555 grams, abbreviated &ldquo;dwt&rdquo;). Be careful here — some buyers weigh in pennyweights and quote you a per-pennyweight price that sounds reasonable but is actually well below melt value.
-      </p>
-      <p>
-        <strong>Purity</strong> is expressed in karats. Pure gold is 24 karat (24K). Common jewelry purities include 10K (41.7% gold), 14K (58.3% gold), and 18K (75% gold). Your gold should be stamped with its karat rating, usually on the inside of a ring band or on the clasp of a chain.
-      </p>
-      <p>
-        <strong>Spot price</strong> is the current market price for one troy ounce of pure gold. You can see it in our ticker at the top of this page, or check the COMEX price at{" "}
-        <a href="https://www.cmegroup.com/markets/metals/precious/gold.html" target="_blank" rel="noopener noreferrer">
-          CME Group
-        </a>
-        .
-      </p>
-      <p>
-        The <strong>melt value</strong> of your gold is: (weight in troy ounces) × (purity percentage) × (spot price). For example, if you have 10 grams of 14K gold and spot is $5,100:
-      </p>
-      <p>
-        10 grams = 0.3215 troy ounces<br />
-        14K = 58.3% pure<br />
-        0.3215 × 0.583 × $5,100 = <strong>$956</strong>
-      </p>
-      <p>
-        That&apos;s the melt value — what your gold is worth as raw material. A fair buyer should pay you somewhere between 70% and 90% of melt value. The difference is their margin for assaying, refining, and running their business.
-      </p>
-      <p>
-        If someone offers you $400 for that same gold, they&apos;re paying you 42% of melt value. That&apos;s a ripoff.
-      </p>
-
-      <h2>Why Most Buyers Underpay</h2>
-      <p>
-        The business model of most &ldquo;cash for gold&rdquo; operations depends on seller ignorance. They&apos;re betting that you don&apos;t know the weight, purity, or spot price of what you&apos;re selling. If you walk in without that information, you have no way to evaluate their offer.
-      </p>
-      <p>
-        Several specific tactics to watch for:
-      </p>
-      <p>
-        <strong>Weighing in pennyweights without telling you.</strong> A pennyweight is 1/20th of a troy ounce (about 1.555 grams). If a buyer tells you &ldquo;your gold weighs 6&rdquo; without specifying the unit, ask which unit. At $5,100 spot, 6 pennyweights of 14K gold (about 9.33 grams) is worth about $892 at melt, so a fair offer of 70&ndash;90% of melt would be roughly $625&ndash;$800. Six grams of 14K gold is worth about $574 at melt. An offer of $180 total is about 20% of melt for 6 pennyweights and about 31% for 6 grams &mdash; either way, you&apos;re being robbed.
-      </p>
-      <p>
-        <strong>Lowballing the karat.</strong> Some buyers will claim your 14K gold is actually 10K, reducing the purity they use in their calculation. A legitimate buyer will test your gold in front of you using an acid test, electronic tester, or XRF analyzer.
-      </p>
-      <p>
-        <strong>&ldquo;We only pay for the gold, not the stones.&rdquo;</strong> This is sometimes true — diamonds and gemstones in estate jewelry may or may not have value, and a gold recycler isn&apos;t necessarily equipped to evaluate them. But it can also be a tactic to lowball the total offer. If your jewelry has significant stones, get them appraised separately by a GIA-certified gemologist before selling.
-      </p>
-
-      <h2>How to Sell Smart</h2>
-      <p>Before you sell anything:</p>
-      <p>
-        <strong>Know the spot price.</strong> Check our ticker or any financial site before you leave the house.
-      </p>
-      <p>
-        <strong>Know the weight and purity.</strong> Weigh your gold on a kitchen scale (in grams is fine — you can convert). Check the karat stamps on every piece.
-      </p>
-      <p>
-        <strong>Calculate the melt value yourself.</strong> Use the formula above or any online melt value calculator. Write down the number before you walk into any buyer&apos;s shop.
-      </p>
-      <p>
-        <strong>Get at least three quotes.</strong> Visit three different buyers and compare offers. Don&apos;t tell any of them what the others offered — just listen.
-      </p>
-      <p>
-        <strong>Consider selling to a refiner, not a retail buyer.</strong> Refiners (the companies that actually melt and recycle gold) typically pay 85–95% of melt value. Retail &ldquo;We Buy Gold&rdquo; shops pay less because they&apos;re a middleman — they buy from you and sell to the refiner. Our{" "}
-        <Link href="/recycling" className="text-gold font-semibold">
-          recycling directory
-        </Link>{" "}
-        links directly to refiners and recyclers in your area.
-      </p>
-      <p>
-        <strong>Never sell at a &ldquo;gold party.&rdquo;</strong> These events — where a buyer comes to someone&apos;s home and purchases gold from guests — consistently pay the lowest prices in the industry. The social pressure to sell, combined with the host earning a commission on your transaction, creates the worst possible conditions for the seller.
-      </p>
-
-      <h2>Authority Resources</h2>
-      <p>
-        The FTC has published consumer guidance on precious metals investment scams at{" "}
-        <a href="https://consumer.ftc.gov/articles/investment-scams" target="_blank" rel="noopener noreferrer">
-          consumer.ftc.gov
-        </a>{" "}
-        — read it before selling anything.
-      </p>
-      <p>
-        If you believe you&apos;ve been defrauded by a gold buyer, you can file a complaint with your state attorney general&apos;s consumer protection division or with the FTC at{" "}
-        <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener noreferrer">
-          reportfraud.ftc.gov
-        </a>
-        .
-      </p>
-
-      <h2>The Bottom Line</h2>
-      <p>
-        Selling gold isn&apos;t complicated. But it requires that you know three numbers before you walk in the door: the weight, the purity, and the spot price. If you know those, you know what your gold is worth, and no one can underpay you without you noticing.
-      </p>
-      <p>
-        Take 10 minutes to do the math. It could save you hundreds or thousands of dollars.
-      </p>
-    </>
-  ),
-
   "gold-coin-premiums-compared": (
     <>
       <p>
@@ -872,8 +645,8 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <p>
         <strong>Selling almost always favors local</strong> for simplicity. Walking into a shop, getting a quote, and leaving with cash in hand is dramatically simpler than packaging metals, insuring them, shipping them, and waiting for payment. For guidance on what you should receive when selling, see our article on{" "}
-        <Link href="/blog/cash-for-gold-ripoff" className="text-gold font-semibold">
-          Cash for Gold: Why Most Buyers Pay You Half What Your Jewelry Is Worth
+        <Link href="/blog/what-do-cash-for-gold-shops-actually-pay" className="text-gold font-semibold">
+          What Do Cash-for-Gold Shops Actually Pay?
         </Link>
         .
       </p>
@@ -1030,200 +803,6 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <p>
         Gold does not pay dividends. It does not generate earnings. What it does is sit there, unchanged, while everything else around it shifts. For 125 years, that has been enough.
-      </p>
-      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
-        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. No dealer pays for its listing, its placement, or Featured status. This article is for educational purposes only and does not constitute investment advice.
-      </p>
-    </>
-  ),
-
-  "storing-gold-silver-safely": (
-    <>
-      <p>
-        When you buy shares of a stock or fund, a brokerage holds your assets in an account with regulatory protections. Physical gold and silver work differently. The moment you take delivery, you are the custodian. There is no automatic safekeeping, no default insurance, and no institution responsible for protecting your metals unless you arrange it yourself.
-      </p>
-      <p>
-        That makes storage one of the first decisions any physical metals buyer needs to make &mdash; and it is not a decision to defer. Every day your metals sit without a deliberate storage plan is a day they are exposed to theft, loss, or damage with no safety net.
-      </p>
-
-      <h2>Home Storage</h2>
-      <p>
-        Keeping metals at home is the most common starting point. It offers direct, immediate access to your holdings with no ongoing fees and no reliance on any third party.
-      </p>
-      <p>
-        <strong>What works in its favor:</strong>
-      </p>
-      <ul>
-        <li>You control physical access 24/7</li>
-        <li>No annual storage fees</li>
-        <li>No counterparty risk &mdash; your metals are not held by a company that could face bankruptcy, fraud, or operational failure</li>
-        <li>Privacy &mdash; no third party has a record of what you hold or where</li>
-      </ul>
-      <p>
-        <strong>What works against it:</strong>
-      </p>
-      <ul>
-        <li>Theft is the primary risk, and it is not theoretical. The FBI&apos;s Uniform Crime Report consistently shows over one million burglaries per year in the United States.</li>
-        <li>Fire, flood, and natural disaster can destroy or displace metals stored without adequate protection.</li>
-        <li>Insurance gaps are significant. Standard homeowner&apos;s insurance policies typically cover only <strong>$200 to $500</strong> in precious metals. If you hold $10,000 or $50,000 in gold and silver at home, your policy almost certainly does not cover it.</li>
-      </ul>
-      <p>
-        <strong>Closing the insurance gap:</strong> You can add a scheduled personal property rider (also called a floater) to your homeowner&apos;s or renter&apos;s policy. Rider costs vary by insurer, but a common range is <strong>$1 to $2 per $100 of insured value per year</strong>. For $20,000 in metals, that translates to roughly $200&ndash;$400 annually. The rider typically requires a current appraisal or documentation of purchase value.
-      </p>
-      <p>
-        <strong>Safes &mdash; what the ratings actually mean:</strong>
-      </p>
-      <ul>
-        <li><strong>Fire-rated safes</strong> (e.g., UL 72 Class 350) protect contents from heat during a fire. They keep internal temperature below 350&deg;F for a specified duration. They offer minimal protection against burglary &mdash; many fire safes can be pried open with basic tools.</li>
-        <li><strong>TL-rated safes</strong> (e.g., TL-15, TL-30) are tested against burglary tools for 15 or 30 minutes by Underwriters Laboratories. These are significantly heavier, more expensive, and more resistant to forced entry.</li>
-        <li>A safe that is both fire-rated and TL-rated exists but costs substantially more. Many buyers purchase a fire safe assuming it protects against theft. It generally does not.</li>
-      </ul>
-      <p>
-        <strong>IRA implications:</strong> If your gold or silver is held in a self-directed IRA, storing it at home risks being treated as a <strong>taxable distribution</strong> and can raise prohibited-transaction issues. Under{" "}
-        <a href="https://www.law.cornell.edu/uscode/text/26/408" target="_blank" rel="noopener noreferrer">IRC Section 408(m)</a>, IRA bullion must be in the physical possession of the IRA&apos;s trustee, and in <em>McNulty v. Commissioner</em>, 157 T.C. No. 10 (2021), the U.S. Tax Court held that an IRA owner&apos;s possession of IRA-purchased coins at home was a taxable distribution. In practice, IRA metals are held by a qualified trustee or custodian at a custodian-approved depository. For more on this, see our article on{" "}
-        <a href="/blog/home-storage-gold-ira-scam">home storage gold IRA scams</a>.
-      </p>
-
-      <h2>Bank Safe Deposit Boxes</h2>
-      <p>
-        Safe deposit boxes offer physical security at a relatively low annual cost. Most banks rent boxes in sizes ranging from small (3&times;5 inches) to large (10&times;10 inches or bigger), with annual fees typically falling between <strong>$50 and $300</strong> depending on box size and location.
-      </p>
-      <p>
-        <strong>What works in their favor:</strong>
-      </p>
-      <ul>
-        <li>Bank vaults provide strong physical security &mdash; reinforced concrete, time-locked doors, surveillance systems</li>
-        <li>Low annual cost relative to the value of what you can store</li>
-        <li>Straightforward to set up at your existing bank</li>
-      </ul>
-      <p>
-        <strong>What works against them:</strong>
-      </p>
-      <ul>
-        <li><strong>FDIC insurance does not cover safe deposit box contents.</strong> The{" "}
-          <a href="https://www.fdic.gov/resources/deposit-insurance/faq/index.html" target="_blank" rel="noopener noreferrer">FDIC states this explicitly</a>: it insures deposits &mdash; checking accounts, savings accounts, CDs &mdash; not the contents of your safe deposit box.</li>
-        <li>If the bank is robbed, flooded, or damaged by fire, you have no automatic coverage.</li>
-        <li>Access is limited to bank business hours. During bank holidays, weekends, or a banking crisis, you may not be able to reach your metals.</li>
-        <li>Banks can restrict access or drill boxes under certain legal circumstances (unpaid rent, court orders, escheatment after inactivity).</li>
-        <li>Safe deposit boxes do not satisfy IRA custodian requirements for precious metals IRAs.</li>
-      </ul>
-      <p>
-        If you use a safe deposit box, maintain a detailed inventory with photographs stored separately from the box itself. In the event of a dispute or loss, proving what was in the box is entirely your responsibility.
-      </p>
-
-      <h2>Private Vault and Depository Storage</h2>
-      <p>
-        Private depositories are purpose-built facilities designed specifically to store precious metals and other high-value assets. This is the option used by institutional investors, IRA custodians, and buyers with significant holdings.
-      </p>
-      <p>
-        Well-known depositories in the United States include:
-      </p>
-      <ul>
-        <li><strong>Delaware Depository</strong> (Wilmington, DE) &mdash; one of the most widely used for IRA-eligible metals</li>
-        <li><strong>Brink&apos;s</strong> &mdash; global logistics and vault storage with multiple U.S. locations</li>
-        <li><strong>International Depository Services (IDS) of Delaware</strong> &mdash; serves both individual and institutional clients</li>
-        <li><strong>AMGL (A-Mark Global Logistics)</strong> &mdash; vault storage tied to one of the larger precious metals distribution networks</li>
-      </ul>
-      <p>
-        <strong>What works in their favor:</strong>
-      </p>
-      <ul>
-        <li>Purpose-built security: seismic sensors, 24/7 monitoring, armed guards, multi-layer access controls</li>
-        <li>Insurance is typically included in the storage fee, often through Lloyd&apos;s of London or comparable underwriters</li>
-        <li>IRA-compliant &mdash; depositories that meet IRS requirements can serve as the storage facility for self-directed precious metals IRAs</li>
-        <li>Regular third-party audits of holdings</li>
-      </ul>
-      <p>
-        <strong>What works against them:</strong>
-      </p>
-      <ul>
-        <li>Annual fees typically range from <strong>0.5% to 1% of stored value</strong>, often with a minimum annual charge ($100&ndash;$150). For $50,000 in metals, expect $250&ndash;$500 per year.</li>
-        <li>Counterparty risk &mdash; you are trusting a company to hold your assets. If the depository is poorly managed, under-insured, or fraudulent, your metals are at risk.</li>
-        <li>No immediate physical access. Withdrawals require advance notice (typically 1&ndash;5 business days) and may involve shipping fees.</li>
-      </ul>
-      <p>
-        <strong>Understanding storage types:</strong>
-      </p>
-      <ul>
-        <li><strong>Segregated storage:</strong> Your metals are stored separately from all other clients&apos; holdings, in a dedicated space labeled to your account. You get back the exact bars or coins you deposited.</li>
-        <li><strong>Allocated storage:</strong> Your metals are identified and assigned to your account but may be stored alongside other clients&apos; metals. You still own specific, identified items.</li>
-        <li><strong>Unallocated storage:</strong> You own a claim to a quantity of metal, but no specific bars or coins are assigned to you. The depository holds a pool and owes you your share. This is the cheapest option but carries the most counterparty risk &mdash; in a bankruptcy, unallocated metal may be treated as a general asset of the company, not as your property.</li>
-      </ul>
-      <p>
-        For most individual buyers, <strong>allocated or segregated storage</strong> is the appropriate choice.
-      </p>
-
-      <h2>Comparison Table</h2>
-      <div style={{ overflowX: "auto" }}>
-        <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px", marginBottom: "1.5em" }}>
-          <thead>
-            <tr style={{ borderBottom: "2px solid #ddd" }}>
-              <th style={{ textAlign: "left", padding: "8px" }}>Factor</th>
-              <th style={{ textAlign: "left", padding: "8px" }}>Home Storage</th>
-              <th style={{ textAlign: "left", padding: "8px" }}>Bank Safe Deposit Box</th>
-              <th style={{ textAlign: "left", padding: "8px" }}>Private Depository</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr style={{ borderBottom: "1px solid #eee" }}>
-              <td style={{ padding: "8px", fontWeight: 600 }}>Annual cost</td>
-              <td style={{ padding: "8px" }}>$0 (+ optional rider ~$1&ndash;2/$100/yr)</td>
-              <td style={{ padding: "8px" }}>$50&ndash;$300/year</td>
-              <td style={{ padding: "8px" }}>0.5&ndash;1% of value/yr (min ~$100&ndash;$150)</td>
-            </tr>
-            <tr style={{ borderBottom: "1px solid #eee" }}>
-              <td style={{ padding: "8px", fontWeight: 600 }}>Insurance</td>
-              <td style={{ padding: "8px" }}>Not covered by default; rider required</td>
-              <td style={{ padding: "8px" }}>Not covered by FDIC; separate policy required</td>
-              <td style={{ padding: "8px" }}>Typically included</td>
-            </tr>
-            <tr style={{ borderBottom: "1px solid #eee" }}>
-              <td style={{ padding: "8px", fontWeight: 600 }}>Access</td>
-              <td style={{ padding: "8px" }}>Immediate, 24/7</td>
-              <td style={{ padding: "8px" }}>Bank hours only</td>
-              <td style={{ padding: "8px" }}>By appointment; 1&ndash;5 business days</td>
-            </tr>
-            <tr style={{ borderBottom: "1px solid #eee" }}>
-              <td style={{ padding: "8px", fontWeight: 600 }}>IRA-eligible</td>
-              <td style={{ padding: "8px" }}>No</td>
-              <td style={{ padding: "8px" }}>No</td>
-              <td style={{ padding: "8px" }}>Yes (if facility meets IRS requirements)</td>
-            </tr>
-            <tr style={{ borderBottom: "1px solid #eee" }}>
-              <td style={{ padding: "8px", fontWeight: 600 }}>Counterparty risk</td>
-              <td style={{ padding: "8px" }}>None</td>
-              <td style={{ padding: "8px" }}>Low</td>
-              <td style={{ padding: "8px" }}>Moderate</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>The Hybrid Approach</h2>
-      <p>
-        Many experienced metals owners do not choose just one option. A common pattern is to split holdings across two or more storage methods:
-      </p>
-      <ul>
-        <li><strong>Keep a portion at home</strong> for immediate access &mdash; enough to be useful in an emergency, but not so much that a single theft or disaster would be catastrophic.</li>
-        <li><strong>Store the bulk in a depository</strong> for security, insurance, and (if applicable) IRA compliance.</li>
-        <li><strong>Use a safe deposit box</strong> as a middle ground for modest holdings that you want secured but accessible locally.</li>
-      </ul>
-      <p>
-        The specific split depends on the size of your holdings, your risk tolerance, and whether any portion is held inside an IRA. The principle is straightforward: do not concentrate all of your metals in a single location or with a single custodian.
-      </p>
-
-      <h2>What to Do Before You Decide</h2>
-      <ul>
-        <li><strong>Document everything you own.</strong> Photograph each item. Record serial numbers, mint marks, weights, and purchase dates. Store documentation separately from the metals &mdash; a fireproof location, a cloud backup, or both.</li>
-        <li><strong>Review your homeowner&apos;s or renter&apos;s insurance policy.</strong> Look for the precious metals sublimit. Call your insurer and ask specifically what is covered. Get the answer in writing.</li>
-        <li><strong>Get quotes for a scheduled property rider</strong> if you plan to store any metals at home. Compare the annual rider cost against depository fees &mdash; for smaller holdings, the costs may be similar.</li>
-        <li><strong>Compare depository fees and terms.</strong> Ask about storage type (segregated vs. allocated vs. unallocated), insurance coverage limits, withdrawal procedures, minimum fees, and audit frequency.</li>
-        <li><strong>Verify IRA compliance</strong> if you hold metals in a self-directed IRA. Confirm that your custodian and chosen depository have a working relationship under{" "}
-          <a href="https://www.law.cornell.edu/uscode/text/26/408" target="_blank" rel="noopener noreferrer">IRC Section 408(m)</a>.</li>
-        <li><strong>Consider geographic diversification.</strong> If you live in a flood zone, earthquake zone, or wildfire-prone area, storing all metals locally concentrates your geographic risk.</li>
-      </ul>
-      <p>
-        Storage is not a one-time decision. As your holdings grow or your circumstances change, revisit your approach. What works for $5,000 in silver may not work for $50,000 in gold.
       </p>
       <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
         GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. No dealer pays for its listing, its placement, or Featured status. This article is for educational purposes only and does not constitute investment advice.
@@ -1670,7 +1249,7 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <h2>The three channels for selling gold &mdash; and what each actually pays</h2>
       <p>
-        Suppose you have a 14-karat gold chain weighing 20 grams. Let&apos;s work through what each channel would realistically pay, with gold spot at roughly $5,100 per troy ounce.
+        Suppose you have a 14-karat gold chain weighing 20 grams. Let&apos;s work through what each channel would realistically pay, using an illustrative gold spot price of $5,100 per troy ounce.
       </p>
       <p><strong>Step 1: calculate melt value.</strong></p>
       <ul>
@@ -1683,15 +1262,15 @@ const blogContent: Record<string, React.ReactNode> = {
         That&apos;s the theoretical maximum value of the metal. No buyer will pay exactly that &mdash; refining, margin, and risk all get subtracted. But it&apos;s the starting point for evaluating any offer.
       </p>
       <p><strong>Channel 1: Strip-mall cash-for-gold shop or pawn shop</strong></p>
-      <p>Typical payout: <strong>40%&ndash;60% of melt value</strong> &mdash; roughly $765&ndash;$1,150 on our $1,913 melt</p>
+      <p>Usually the lowest offers of the four. These businesses resell to a refiner, so their offer has to leave room for the refiner&apos;s cut and their own margin, and many count on sellers not knowing melt value.</p>
       <p><strong>Channel 2: Local coin or precious metals dealer (buying for melt)</strong></p>
-      <p>Typical payout: <strong>75%&ndash;90% of melt value</strong> &mdash; roughly $1,435&ndash;$1,720</p>
+      <p>Usually closer to melt than a cash-for-gold counter, because dealers buy precious metals every day and often deal with refiners directly. Offers still vary by shop and by how much scrap the shop is buying that week.</p>
       <p><strong>Channel 3: Online bullion dealer buyback program</strong></p>
-      <p>Typical payout: <strong>85%&ndash;95% of melt value</strong> &mdash; roughly $1,625&ndash;$1,815</p>
+      <p>Some online dealers and refiners publish a buy rate or a payout schedule, which makes them easy to compare. Read how the final offer is calculated after testing, the shipping and insurance terms, and whether you can have your items back if you decline. Refiners and recyclers in your area are in our <Link href="/recycling" className="text-gold font-semibold">recycling directory</Link>.</p>
       <p><strong>Channel 4: Private buyer (online marketplace, collector)</strong></p>
-      <p>Typical payout: <strong>90%&ndash;105%+ of melt value</strong>, depending on design, brand, and collectible premium</p>
+      <p>Can exceed melt value for designer, branded or collectible pieces, but takes longer and carries the usual risks of selling to strangers.</p>
       <p>
-        The difference between the worst channel and the best &mdash; same piece of jewelry, same day &mdash; can easily be $900 or more on a single item.
+        We don&apos;t quote typical percentages for these channels because they move with the gold price, a buyer&apos;s inventory and local competition. What doesn&apos;t change: the same piece of jewelry, on the same day, can bring very different offers. The only way to know is to calculate melt yourself and ask each buyer for its offer as a percentage of melt, in writing.
       </p>
       <h2>Why the spread is so wide</h2>
       <p>
@@ -1700,7 +1279,7 @@ const blogContent: Record<string, React.ReactNode> = {
       <ol>
         <li><strong>Sellers who don&apos;t know melt value.</strong> Most customers walk in without having calculated what their gold is actually worth. The counter employee offers a number; the customer accepts or negotiates within a narrow range the employee controls.</li>
         <li><strong>Emotional pressure.</strong> Sellers who are liquidating because they need the money quickly are the most price-insensitive customers. The entire business model is built around this segment.</li>
-        <li><strong>Volume and refining margin.</strong> Shops ship bulk quantities of scrap gold to refiners who pay closer to 95% of spot. The shop&apos;s profit is the spread between what they paid the customer and what the refiner paid them &mdash; typically 30%&ndash;50% on each transaction.</li>
+        <li><strong>Volume and refining margin.</strong> Shops ship bulk quantities of scrap gold to refiners. The shop&apos;s profit is the spread between what it paid the customer and what the refiner pays it, so every dollar it doesn&apos;t pay you is margin.</li>
       </ol>
       <p>
         None of this is illegal. It&apos;s a market where the seller is usually less informed than the buyer, and pricing reflects that imbalance.
@@ -1710,9 +1289,12 @@ const blogContent: Record<string, React.ReactNode> = {
         Even within cash-for-gold shops, pricing is not fixed &mdash; and several tactics are designed to make the initial offer lower than the shop&apos;s actual walk-away price:
       </p>
       <ul>
-        <li><strong>Lowball opening offer.</strong> The first offer is often 50%&ndash;60% of what the shop will actually pay if you push back. Counter with a specific number based on your calculated melt value, or walk.</li>
-        <li><strong>&ldquo;Testing&rdquo; the karat down.</strong> A 14k piece might be tested and called 10k, reducing the calculated melt value by 30%. Ask to watch the test. Pieces stamped 14k or 585 are 14k; the stamp is the starting point.</li>
+        <li><strong>Lowball opening offer.</strong> The first offer is often well below what the shop will actually pay if you push back. Counter with a specific number based on your calculated melt value, or walk.</li>
+        <li><strong>&ldquo;Testing&rdquo; the karat down.</strong> A 14k piece might be tested and called 10k, which cuts the calculated melt value by more than a quarter (41.7% pure instead of 58.3%). Ask to watch the test. Pieces stamped 14k or 585 are 14k; the stamp is the starting point.</li>
         <li><strong>&ldquo;Scrap pricing&rdquo; language.</strong> Describing your jewelry as &ldquo;scrap&rdquo; lets the buyer apply a lower percentage of melt, framed as industry-standard treatment of damaged or broken pieces. Intact jewelry is not scrap.</li>
+        <li><strong>Pennyweights without the unit.</strong> A pennyweight (dwt) is 1/20 of a troy ounce, about 1.555 grams. A buyer who says &ldquo;it weighs 6&rdquo; without the unit can quote a per-pennyweight price that sounds fair and isn&apos;t. Ask which unit, and convert it yourself.</li>
+        <li><strong>&ldquo;We only pay for the gold, not the stones.&rdquo;</strong> Sometimes true: a recycler isn&apos;t equipped to value gemstones. If a piece has significant stones, have them appraised separately before you sell.</li>
+        <li><strong>Gold parties.</strong> A buyer comes to someone&apos;s home and buys from guests while the host earns a commission. Social pressure and no competing offers make it one of the worst places to sell.</li>
         <li><strong>&ldquo;Today only&rdquo; pressure.</strong> The same line used by every other commission-based sales environment. A fair offer on Monday is still a fair offer on Friday. Walk and come back if you need time to compare.</li>
       </ul>
       <h2>&ldquo;We pay 90% of spot&rdquo; &mdash; what this actually means</h2>
@@ -1739,19 +1321,22 @@ const blogContent: Record<string, React.ReactNode> = {
         <li><strong>For pieces with potential collectible or designer value</strong> &mdash; branded jewelry (Tiffany, Cartier, David Yurman), older estate pieces, or signed designer work &mdash; get an appraisal before melting. Melt value may be well below resale value.</li>
       </ol>
       <p>
-        The entire process takes an afternoon and typically results in offers 30%&ndash;80% higher than what you&apos;d get from the first cash-for-gold counter you walked into.
+        The entire process takes an afternoon, and it is the only reliable way to know whether the first offer you heard was fair.
       </p>
       <h2>When cash-for-gold shops make sense</h2>
       <p>
-        They have a place. If you need funds today, don&apos;t want to ship or wait for online buybacks, and your pieces have no collectible value, a cash-for-gold shop is a legitimate option &mdash; just not at the shop&apos;s opening price. Counter-offer at 75%&ndash;85% of your calculated melt value. Many shops will meet you there if you&apos;ve demonstrated you know the math.
+        They have a place. If you need funds today, don&apos;t want to ship or wait for online buybacks, and your pieces have no collectible value, a cash-for-gold shop is a legitimate option &mdash; just not at the shop&apos;s opening price. Counter with a specific number based on your calculated melt value and the best competing offer you have. Shops that see you know the math often move.
       </p>
       <p>
         They are not the right channel for: branded or designer jewelry, collectible coins, signed estate pieces, or any situation where you have time to get competing offers.
       </p>
+      <p>
+        If you believe a gold buyer cheated you, file a complaint with your state attorney general&apos;s consumer protection office or with the FTC at <a href="https://reportfraud.ftc.gov" target="_blank" rel="noopener noreferrer">reportfraud.ftc.gov</a>.
+      </p>
       <h2>Frequently Asked Questions</h2>
       <h3>Where should I actually sell my gold jewelry to get the best price?</h3>
       <p>
-        For non-collectible, non-designer pieces: an online bullion dealer buyback program or a local coin/precious metals dealer will typically pay 75%&ndash;95% of melt value. For collectible, branded, or designer jewelry: an appraisal followed by a sale through a specialist dealer or auction house often recovers more than melt value. Cash-for-gold shops and pawn shops are a last resort that typically pay 40%&ndash;60% of melt.
+        For non-collectible, non-designer pieces, get written offers from a local coin or precious metals dealer and from a refiner or online buyer that publishes its payout terms, and compare each as a percentage of the melt value you calculated. For collectible, branded, or designer jewelry, an appraisal followed by a sale through a specialist dealer or auction house can recover more than melt value. Cash-for-gold counters and pawn shops are usually the last place to sell.
       </p>
       <h3>What does &ldquo;we pay 90% of spot&rdquo; actually mean?</h3>
       <p>
@@ -1763,7 +1348,7 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <h3>Are mail-in gold-buying services legitimate?</h3>
       <p>
-        Some are, some aren&apos;t. The best-known national mail-in services typically pay 60%&ndash;85% of melt &mdash; wider spread than local dealers, with convenience as the tradeoff. Before shipping, research the specific company&apos;s complaint history and read their fine print on how the final offer is calculated and your right to have items returned if you decline the offer. Reputable services fully insure the shipment and allow free return of declined items.
+        Some are, some aren&apos;t. Mail-in services trade convenience for a spread that is often wider than a local dealer&apos;s. Before shipping, research the specific company&apos;s complaint history and read their fine print on how the final offer is calculated and your right to have items returned if you decline the offer. Reputable services fully insure the shipment and allow free return of declined items.
       </p>
       <h3>Should I melt down old gold jewelry that belonged to family?</h3>
       <p>
@@ -2064,7 +1649,7 @@ const blogContent: Record<string, React.ReactNode> = {
 
       <h2>The Liquidity Difference</h2>
       <p>
-        Bullion silver has deep, liquid markets. You can call any of a hundred dealers and get a bid within 1&ndash;2% of spot price. The transaction takes minutes. You know what you&apos;ll receive before you make the call.
+        Bullion silver has deep, liquid markets. You can call many dealers and get a published or quoted bid close to spot price. The transaction takes minutes. You know what you&apos;ll receive before you make the call.
       </p>
       <p>
         Numismatic silver requires finding a buyer who wants that specific coin at your asking price. You might wait weeks or months. You might need to lower your price repeatedly to attract interest. Auction houses charge 15&ndash;20% seller&apos;s premiums that eat into your proceeds.
@@ -2310,7 +1895,7 @@ const blogContent: Record<string, React.ReactNode> = {
         Junk silver takes up space. A $1,000 face value bag weighs about 55 pounds and fills a standard gallon-sized freezer bag. Ten bags weigh 550 pounds and require serious storage infrastructure.
       </p>
       <p>
-        Most homeowner&apos;s insurance policies have low limits on precious metals coverage&mdash;often $1,000&ndash;$2,500 total. If you&apos;re storing more than that value in junk silver, you&apos;ll need a rider to your policy or separate valuable items insurance.
+        Homeowner&apos;s policies have low limits on coins and bullion: the standard ISO HO-3 form covers $200 per loss for money, bullion and coins combined, and insurers that write their own forms may set a different limit. If you&apos;re storing more than your policy&apos;s limit in junk silver, you&apos;ll need a scheduled endorsement or separate valuable items insurance.
       </p>
       <p>
         Alternatively, store large quantities in a safety deposit box or private vault. Costs vary, but expect $100&ndash;$300 annually for a large safety deposit box at a bank. Private vault storage typically charges based on value or weight, with minimums around $250/year.
@@ -2404,7 +1989,7 @@ const blogContent: Record<string, React.ReactNode> = {
 
       <h2>Historical Range and What Current Readings Mean</h2>
       <p>
-        The gold-to-silver ratio has no fixed natural value. In ancient and medieval times, it was often set near 15:1 because both metals served as money and governments fixed exchange rates between them. When currencies detached from precious metals, the ratio began floating.
+        The gold-to-silver ratio has no fixed natural value. In ancient and medieval times, it was often set near 15:1 because both metals served as money and governments fixed exchange rates between them. The U.S. Coinage Act of 1792 set it at 15:1. When currencies detached from precious metals, the ratio began floating.
       </p>
       <p>
         Over the last 30 years, the ratio has averaged approximately 68&mdash;meaning gold has historically been about 68 times the price of silver. But the range has been dramatic: it hit 126 during the COVID-19 panic in early 2020 (gold surged on safe-haven demand while silver fell alongside industrial commodities), and fell as low as 30 during silver&apos;s 2011 rally.
@@ -2476,6 +2061,9 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <p>
         For physical buyers, the transaction costs (dealer premiums and sell-back spreads covered in earlier series articles) meaningfully reduce the theoretical gain from ratio trades. A 5% round-trip spread erodes 5 percentage points from every trade. Ratio trades make more practical sense with larger quantities where percentage spreads are lower.
+      </p>
+      <p>
+        Two more practical points. Many practitioners swap only part of a position at a time rather than all of it, which limits the cost of being early. And in a taxable account, each swap is a sale: gains on physical gold and silver are generally taxed as collectibles, at a maximum long-term rate of 28% (<a href="https://www.law.cornell.edu/uscode/text/26/1" target="_blank" rel="noopener noreferrer">IRC &sect; 1(h)</a>). Swaps inside an IRA are not taxable events, though IRA dealer and custodian costs still apply.
       </p>
 
       <h2>What the Ratio Doesn&apos;t Tell You</h2>
@@ -2655,7 +2243,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <strong>Premium management compounds over time.</strong> Consistently buying 3% above spot instead of 7% above spot on a $10,000/year metals budget saves $400/year&mdash;money that would otherwise go to dealer margin rather than metal. Over ten years, that&apos;s $4,000 more metal.
       </p>
       <p>
-        <strong>Sell-back rates affect real returns.</strong> Buying beautiful numismatic coins that sell back at 70% of retail means you need a 43% price appreciation just to break even. Buying Silver Eagles that sell back at 96% of melt means you need 4% appreciation to break even. These aren&apos;t the same product.
+        <strong>Sell-back rates affect real returns.</strong> Consider two hypothetical purchases. A numismatic coin that a dealer would buy back at 70% of what you paid needs to appreciate about 43% just to break even. A bullion coin you could sell back at 96% of what you paid needs about 4%. Ask for the buyback price before you buy; both figures here are illustrations, not current rates. These aren&apos;t the same product.
       </p>
       <p>
         <strong>Systematic buying beats emotional timing.</strong> Not because price prediction is impossible, but because the emotional and transactional costs of attempting it erode returns faster than good timing helps them.
@@ -3257,18 +2845,19 @@ const blogContent: Record<string, React.ReactNode> = {
       <p>
         The gap between what you pay when buying (spot + premium) and what you receive when selling (spot - discount) is the round-trip cost of the position. This is sometimes called the bid-ask spread in precious metals terminology.
       </p>
-      <p>For a common silver coin:</p>
+      <p>The figures below are illustrations, not current quotes. Premiums and buyback discounts change with the market, so ask for today&apos;s numbers. Consider a common silver coin:</p>
       <ul>
-        <li>You might buy at spot + $3.50/oz (the retail premium)</li>
-        <li>You might sell back at spot - $1.50/oz (the dealer&apos;s buyback discount)</li>
-        <li>Your round-trip cost: $5.00/oz, or the equivalent of about 12-15% of spot at current silver prices</li>
+        <li>You buy at spot + $3.50/oz (the retail premium)</li>
+        <li>You sell back at spot - $1.50/oz (the dealer&apos;s buyback discount)</li>
+        <li>Your round-trip cost: $5.00/oz, which is 10% of spot if silver is $50 an ounce</li>
       </ul>
-      <p>For gold bullion (where spot is much higher):</p>
+      <p>Now consider gold bullion, where spot is much higher:</p>
       <ul>
-        <li>Buy American Gold Eagle at spot + $80/oz</li>
-        <li>Sell back at spot - $20/oz</li>
-        <li>Round-trip cost: $100/oz, or about 3% of spot at $3,300 gold</li>
+        <li>You buy an American Gold Eagle at spot + $80/oz</li>
+        <li>You sell back at spot - $20/oz</li>
+        <li>Round-trip cost: $100/oz, which is 2.5% of spot if gold is $4,000 an ounce</li>
       </ul>
+      <p>The same dollar spread is a much larger share of a silver ounce than a gold ounce, which is why the round trip on silver usually costs more in percentage terms.</p>
 
       <h2>What Makes a Buyback Program Favorable</h2>
       <p>
@@ -3386,15 +2975,15 @@ const blogContent: Record<string, React.ReactNode> = {
         US inflation remained above 3% through early 2026, while the Federal Reserve held rates in a way that produced low or negative real rates in certain periods. This environment historically supports gold. The Fed&apos;s mid-2026 pivot toward discussing rate increases &mdash; driven by inflation re-accelerating to 4.2% in May 2026 &mdash; created some gold weakness as markets priced in a higher real rate future.
       </p>
 
-      <h2>Pullback Context: Where Prices Are Now</h2>
+      <h2>The Pullback After January</h2>
       <p>
-        After the January 2026 peak at $5,589/oz, gold pulled back. By late June 2026, gold was trading in the $4,100&ndash;$4,500 range depending on the day &mdash; down from the peak but still at historically extraordinary levels.
+        After the January 2026 peak at $5,589/oz, gold pulled back. When we first published this article in July 2026, gold had been trading in the $4,100&ndash;$4,500 range in late June. The decline continued into the fall: the Silver Institute&apos;s <a href="https://silverinstitute.org/silver-market-set-for-sixth-consecutive-annual-deficit-in-2026/" target="_blank" rel="noopener noreferrer">November 12, 2026 release</a> says shifting U.S. interest-rate expectations, dollar strength and rising bond yields weighed on the entire precious metals complex. For today&apos;s price, see the live ticker at the top of this page.
       </p>
       <p>
         The pullback reflected: shifting Fed expectations (rate hike talk reduces gold&apos;s relative attractiveness), some profit-taking after the January spike, and the speculative component of January&apos;s price action unwinding.
       </p>
       <p>
-        Whether the structural drivers &mdash; central bank buying, de-dollarization, inflation &mdash; continue to support gold above $4,000 is the current analytical debate.
+        Whether the structural drivers &mdash; central bank buying, de-dollarization, inflation &mdash; continue to support gold at these levels is the current analytical debate.
       </p>
 
       <h2>What This Doesn&apos;t Tell You</h2>
@@ -3444,7 +3033,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <strong>5&ndash;10% of investable assets</strong> in precious metals is the range most commonly cited by portfolio managers and academic studies when asked about an allocation that provides diversification benefit without meaningfully dragging down expected returns.
       </p>
       <p>
-        <strong>BlackRock</strong>, in its January 2026 analysis, framed gold and silver as differentiated exposures that work together in a portfolio. <strong>JPMorgan</strong> forecasts gold above $5,000/oz later in 2026 while noting that Western private investors remain underallocated relative to prior bull cycles. An academic study widely cited in portfolio construction work found that gold allocations of 2&ndash;10% reduced portfolio volatility over long periods without materially reducing expected returns.
+        <strong>BlackRock</strong>, in its January 2026 analysis, framed gold and silver as differentiated exposures that work together in a portfolio. <strong>JPMorgan</strong>&apos;s commodities team noted in early 2026 that Western private investors remained underallocated relative to prior bull cycles. An academic study widely cited in portfolio construction work found that gold allocations of 2&ndash;10% reduced portfolio volatility over long periods without materially reducing expected returns.
       </p>
       <p>
         <strong>The key caveat:</strong> &ldquo;investable assets&rdquo; typically means liquid financial assets &mdash; not your home equity, your 401(k) restricted to employer stock, or your emergency fund. A 5% allocation for someone with $200,000 in investable assets is $10,000. That&apos;s a meaningful position, not a token one.
@@ -3677,7 +3266,7 @@ const blogContent: Record<string, React.ReactNode> = {
         Annual silver mine production runs approximately 820&ndash;850 million ounces per year globally. Silver recycling adds roughly another 180 million ounces. Total supply is around 1,000 million ounces annually.
       </p>
       <p>
-        Total annual demand — industrial, investment, jewelry, silverware, photography — has been running above 1,200 million ounces in recent years. The gap between supply (production + recycling) and demand is the deficit.
+        Total annual demand — industrial, investment, jewelry, silverware, photography — was 1,130.6 million ounces in 2025, according to the Silver Institute&apos;s World Silver Survey 2026, and the Silver Institute&apos;s November 2026 estimate puts 2026 demand at about 1.08 billion ounces. The gap between supply (production + recycling) and demand is the deficit.
       </p>
       <p>
         The April 2026 World Silver Survey forecast a 2026 deficit of about 46.3 million ounces, up from 40.3 million ounces in 2025. The Silver Institute&apos;s <a href="https://silverinstitute.org/silver-market-set-for-sixth-consecutive-annual-deficit-in-2026/" target="_blank" rel="noopener noreferrer">November 12, 2026 interim review</a> lowered that forecast to about 35 million ounces, a sixth straight annual deficit, with total 2026 demand down about 5% to roughly 1.08 billion ounces and recycling up about 6% to 210 million ounces. Both are forecasts from Metals Focus for the Silver Institute, and they will be revised again when full-year data is published.
@@ -3734,99 +3323,6 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
         This article is educational and does not constitute investment advice. Precious metals involve risk. Past performance does not predict future results.
-      </p>
-    </>
-  ),
-
-  "start-buying-precious-metals-500": (
-    <>
-      <p>
-        High gold prices in 2026 — with gold around $4,100&ndash;$4,500 per ounce — create a barrier-to-entry perception for new buyers. But the market offers options at multiple price points, and starting small is a legitimate and sensible approach.
-      </p>
-      <p>
-        Here&apos;s how to think about a first purchase at $500 or under.
-      </p>
-
-      <h2>The First Question: What Are You Trying to Accomplish?</h2>
-      <p>
-        Your purpose shapes the product:
-      </p>
-      <p>
-        <strong>Portfolio diversification and inflation hedge:</strong> You want something that holds value over time and provides insurance against financial instability. Gold bullion products — even fractional sizes — serve this purpose.
-      </p>
-      <p>
-        <strong>Stacking metal by weight:</strong> You want to accumulate the most ounces for your dollar, building a position over time. Silver is the more practical option at lower dollar amounts.
-      </p>
-      <p>
-        <strong>Learning the market:</strong> You want to understand how buying works — premiums, dealers, physical handling, storage — before committing larger sums. Starting with an ounce or two of silver achieves this cheaply.
-      </p>
-
-      <h2>What $500 Actually Buys You</h2>
-      <p>
-        <strong>In silver (approximately $65&ndash;$90/oz as of mid-2026):</strong>
-      </p>
-      <ul>
-        <li>5&ndash;7 one-ounce American Silver Eagles, Canadian Maple Leafs, or Vienna Philharmonics</li>
-        <li>A tube of 20 one-ounce silver rounds (private mint) at lower premiums than government coins</li>
-        <li>Or mix: a few government coins for recognition and a few silver rounds to compare</li>
-      </ul>
-      <p>
-        A starting silver position at $500 gives you meaningful physical metal in a commonly traded form. Silver Eagles and Maple Leafs are universally recognized — any reputable dealer will buy them back without needing to verify anything.
-      </p>
-      <p>
-        <strong>In gold (approximately $4,100&ndash;$4,500/oz at time of writing):</strong>
-      </p>
-      <ul>
-        <li>One one-tenth ounce American Gold Eagle: approximately $460&ndash;$500</li>
-        <li>One one-tenth ounce Canadian Gold Maple Leaf: similar price range</li>
-        <li>One gram gold bar from PAMP Suisse or Perth Mint: roughly $165&ndash;$185</li>
-      </ul>
-      <p>
-        The fractional gold products are legitimate bullion — the same .9999 or .9167 fine gold as their full-ounce counterparts. The catch: fractional gold carries higher premiums as a percentage of spot. A one-tenth ounce Gold Eagle might cost 8&ndash;12% above spot, while a one-ounce Eagle might cost 5&ndash;8% above spot. You pay for the smaller denomination.
-      </p>
-      <p>
-        <strong>Silver vs. gold at this price point:</strong> For a first purchase under $500, silver generally makes more practical sense. The price point lets you buy multiple coins, compare products, and understand the buying process across several transactions rather than putting all of it into a single one-tenth ounce gold coin.
-      </p>
-
-      <h2>Where to Buy for a First Purchase</h2>
-      <p>
-        <strong>Online dealers:</strong> APMEX, JM Bullion, SD Bullion, and similar established dealers allow you to shop products, compare premiums, and see pricing clearly. First purchases can feel impersonal, but these dealers are well-documented and reliable.
-      </p>
-      <p>
-        <strong>Local coin shops:</strong> The in-person experience lets you handle the metal, ask questions, and understand what you&apos;re buying. Local shops typically have slightly higher premiums than online dealers due to overhead, but the educational value of a face-to-face transaction has real worth for first-time buyers.
-      </p>
-      <p>
-        <strong>Not recommended for a first purchase:</strong> Online auction sites, pawn shops without verification capability, private sellers without documentation, or any source that can&apos;t provide clear pricing relative to spot.
-      </p>
-
-      <h2>Payment Methods</h2>
-      <p>
-        Most online dealers accept credit cards, debit cards, ACH bank transfer, and sometimes check. Credit cards often carry a surcharge (typically 3&ndash;4%) — factor this into your effective premium. ACH/check transfers are usually cheaper but take a few days to process.
-      </p>
-      <p>
-        For a first small purchase, the credit card surcharge is the cost of buyer protection and convenience. For larger purchases, the ACH discount becomes more meaningful.
-      </p>
-
-      <h2>Storage for a First Purchase</h2>
-      <p>
-        At $500 in silver or fractional gold, home storage is appropriate. A small lockbox or a corner of a safe you already have works fine. You&apos;re not yet at a scale where private vault storage makes economic sense (storage fees typically start to make sense when your holdings exceed $5,000&ndash;$10,000 in value).
-      </p>
-      <p>
-        Keep your purchase receipt. The cost documentation matters for calculating gain or loss when you eventually sell.
-      </p>
-
-      <h2>Building From Here</h2>
-      <p>
-        Starting small is the smart approach. After one or two purchases, you&apos;ll understand what you paid in premiums and how that compares across dealers, what the physical products look like and how to verify basic authenticity, how storage and documentation work, and whether you want to continue accumulating and in what form.
-      </p>
-      <p>
-        That experiential foundation makes subsequent, larger purchases more informed than starting with a $5,000 commitment before you understand the market.
-      </p>
-      <p>
-        Most long-term precious metals holders built their position over years of regular, modest purchases — not from a single large buy. Dollar-cost averaging into precious metals over time removes the need to time the market and spreads out premium variation.
-      </p>
-      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
-        This article is educational and does not constitute investment or financial advice. Precious metals involve risk. Consult a qualified financial advisor for guidance appropriate to your circumstances.
       </p>
     </>
   ),
@@ -4073,7 +3569,13 @@ const blogContent: Record<string, React.ReactNode> = {
         Storing gold at home gives you direct physical access &mdash; the thing you can&apos;t get from any other option. For some investors, the ability to hold, verify, and access their metal without any intermediary is the primary reason they bought physical gold in the first place. Eliminating counterparty risk &mdash; the risk that an institution holding your metal fails, restricts access, or acts against your interest &mdash; is a legitimate and historically grounded concern.
       </p>
       <p>
-        The costs are a safe (a quality fireproof home safe rated for valuables runs several hundred to several thousand dollars depending on size and rating), homeowner&apos;s or renter&apos;s insurance that specifically covers precious metals (standard policies cap coverage for &ldquo;money, bank notes, bullion&rdquo; at $200 under the most common HO-3 form; you need a scheduled personal property endorsement or a separate valuable articles policy), and the ongoing attention required to maintain the security of the storage location.
+        The costs are a safe (a quality fireproof home safe rated for valuables runs several hundred to several thousand dollars depending on size and rating), homeowner&apos;s or renter&apos;s insurance that specifically covers precious metals (the standard ISO HO-3 homeowners form limits theft and other covered losses of &ldquo;money, bank notes, bullion, gold other than goldware, silver other than silverware&rdquo; and coins to <strong>$200</strong> in total; insurers that write their own forms may set a different limit, so read yours. ISO&apos;s increased special limits endorsement can raise that figure, but for meaningful holdings you generally need a scheduled personal property endorsement or a separate valuable articles policy. Ask your insurer for the cost in writing; it varies by insurer, location and how the metal is stored), and the ongoing attention required to maintain the security of the storage location.
+      </p>
+      <p>
+        <strong>What safe ratings actually mean.</strong> A fire rating such as UL 72 Class 350 means the safe kept its interior below 350&deg;F for a tested period. It says nothing about burglary, and many fire safes can be pried open with hand tools. A burglary rating such as TL-15 or TL-30 means the safe resisted attack with tools for 15 or 30 minutes in Underwriters Laboratories testing. Safes with both ratings exist and cost substantially more. Anchor any safe to the floor or wall.
+      </p>
+      <p>
+        <strong>IRA metals can&apos;t be stored at home.</strong> If your gold or silver is held in a self-directed IRA, <a href="https://www.law.cornell.edu/uscode/text/26/408" target="_blank" rel="noopener noreferrer">IRC &sect; 408(m)</a> requires the bullion to be in the physical possession of the IRA&apos;s trustee. In <em>McNulty v. Commissioner</em>, 157 T.C. No. 10 (2021), the Tax Court held that an IRA owner&apos;s possession of IRA-purchased coins at home was a taxable distribution. See our article on <Link href="/blog/home-storage-gold-ira-scam" className="text-gold font-semibold">home storage gold IRA scams</Link>.
       </p>
       <p>
         The risks are theft, fire, and natural disaster &mdash; all of which can be insured against, but insurance requires documentation. Keep a detailed inventory of what you own, including photographs, weights, product descriptions, and purchase receipts. Store the documentation separately from the metal &mdash; a fireproof safe that protects the gold but burns the documentation of what was in it defeats the purpose.
@@ -4105,10 +3607,17 @@ const blogContent: Record<string, React.ReactNode> = {
         The key distinction within the depository category is segregated versus commingled storage. Segregated storage means your specific bars and coins are stored separately from other clients&apos; metal, individually labeled, and returned to you as the exact items you deposited. Commingled (or pooled) storage means your metal is combined with other clients&apos; holdings, and what you receive on withdrawal is the same type and quantity of metal &mdash; but not necessarily the same physical items.
       </p>
       <p>
+        Some depositories also offer <strong>unallocated</strong> storage, where you own a claim to a quantity of metal rather than specific bars or coins. It is the cheapest option and carries the most counterparty risk: in a bankruptcy, unallocated metal may be treated as an asset of the company rather than your property. For most individual buyers, segregated or allocated storage is the appropriate choice.
+      </p>
+      <p>
         Segregated storage is more expensive and offers stronger legal protection. In a depository bankruptcy &mdash; an unlikely but possible event &mdash; segregated metal is your identifiable personal property and is not available to the depository&apos;s creditors. Commingled metal&apos;s legal status in a bankruptcy is less clear and may depend on the jurisdiction and the specific terms of the storage agreement.
       </p>
       <p>
         Depository costs include annual storage fees (typically 0.5% to 1% of the metal&apos;s value per year for segregated storage, less for commingled), insurance (usually included), and potentially transaction fees for deposits and withdrawals. Over a long holding period, these fees compound meaningfully &mdash; 0.75% annually on a $100,000 position is $750 per year, which adds up over a decade or two.
+      </p>
+      <h2>Splitting holdings across storage methods</h2>
+      <p>
+        Many owners don&apos;t pick just one option. A common pattern is to keep a portion at home for immediate access, enough to be useful but not so much that one theft or fire would be catastrophic, and to hold the bulk at a depository for security, insurance and (if applicable) IRA compliance. A safe deposit box can serve as a middle ground for modest holdings you want secured but local. The split depends on the size of your holdings, your risk tolerance and whether any portion sits inside an IRA. The principle is simple: don&apos;t concentrate all of your metal in one place or with one custodian.
       </p>
       <h2>Questions to ask any storage provider</h2>
       <p>
@@ -4854,7 +4363,7 @@ const blogContent: Record<string, React.ReactNode> = {
       <h2>What to Buy: The Boring Answers</h2>
       <p>Four product categories cover 95% of what makes sense for a first-time purchase.</p>
       <p>
-        <strong>Junk silver (pre-1965 US 90% silver coins).</strong> Small denominations (dimes, quarters, half-dollars) with widely-recognized silver content. Trades near spot with modest premium. Divisible, familiar, and priced by face value &times; silver content. A $100 face value bag contains roughly 71.5 troy ounces of silver &mdash; about $2,300 at current spot, typically priced with a 5-15% premium.
+        <strong>Junk silver (pre-1965 US 90% silver coins).</strong> Small denominations (dimes, quarters, half-dollars) with widely-recognized silver content. Trades near spot with modest premium. Divisible, familiar, and priced by face value &times; silver content. A $100 face value bag contains roughly 71.5 troy ounces of silver, so its melt value is about 71.5 times the current silver spot price; dealers price it at a premium over that.
       </p>
       <p>A common fit for first-time silver buyers who want divisibility and recognition.</p>
       <p>
@@ -4913,10 +4422,13 @@ const blogContent: Record<string, React.ReactNode> = {
         <a href="https://www.usmint.gov/" target="_blank" rel="noopener noreferrer">
           The US Mint
         </a>{" "}
-        sells Silver and Gold Eagles direct to authorized purchasers. Prices are typically higher than dealer secondary market, but authenticity is guaranteed.
+        sells bullion Silver and Gold Eagles only through its authorized purchasers, a network of large distributors, so most buyers get bullion coins from a dealer. The Mint sells proof and collector versions directly, at prices well above bullion premiums.
       </p>
       <p>
         Not legitimate: cold callers, TV pitchmen, &ldquo;collectible coin clubs&rdquo; that ship monthly, and anyone selling &ldquo;special commemorative&rdquo; bullion at premiums above normal market.
+      </p>
+      <p>
+        <strong>Payment.</strong> Most online dealers accept cards, bank transfer (ACH or wire) and checks, and many price card payments higher than bank-funded orders. Compare the total you will actually pay, not the advertised cash price. Whatever channel you use, keep the invoice: your purchase price is your cost basis when you sell.
       </p>
 
       <h2>Reasonable Premium Expectations in 2026</h2>
@@ -5723,7 +5235,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <strong>PAX Gold (PAXG)</strong> is issued by Paxos Trust Company, N.A. As of November 6, 2026, <a href="https://www.paxos.com/assets/paxg" target="_blank" rel="noopener noreferrer">Paxos&apos;s PAXG product page</a> says that &ldquo;every PAXG token is backed by one fine troy ounce of London Good Delivery gold held in custody by Paxos Trust Company, N.A.&rdquo; Paxos&apos;s <a href="https://support.paxos.com/articles/5590384005-pax-gold-paxg-overview" target="_blank" rel="noopener noreferrer">PAXG support overview</a> says each token is allocated to specific London Good Delivery bars and that holders &ldquo;may own either full bars or fractional, pro rata interests in bars depending on their balance.&rdquo; Paxos describes the backing as allocated: each bar has a serial number, refiner stamp, and recorded weight tied to the tokens, per its <a href="https://www.paxos.com/blog/how-gold-becomes-tokenized-paxg" target="_blank" rel="noopener noreferrer">January 2026 explainer on how PAXG is created</a>.
       </p>
       <p>
-        <strong>Tether Gold (XAUt)</strong> is issued by TG Commodities, S.A. de C.V., which Tether describes as a registered stablecoin issuer and digital asset service provider under El Salvador&apos;s Digital Asset Issuance Law. Tether&apos;s <a href="https://tether.io/news/tether-gold-accounts-for-more-than-half-the-entire-gold-backed-stablecoin-market-as-xaut-surpasses-4-billion-in-value/" target="_blank" rel="noopener noreferrer">January 2026 reserve announcement</a> states that each token is backed by one fine troy ounce of physical gold held in Swiss vaults meeting London Good Delivery standards. That announcement reported roughly 520,089 XAUt in circulation against about 520,089 fine troy ounces as of December 31, 2025. The vault operator is not named in that release.
+        <strong>Tether Gold (XAUt)</strong> is issued by TG Commodities, S.A. de C.V., which Tether describes as a registered stablecoin issuer and digital asset service provider under El Salvador&apos;s Digital Asset Issuance Law. Tether&apos;s <a href="https://tether.io/news/tether-gold-accounts-for-more-than-half-the-entire-gold-backed-stablecoin-market-as-xaut-surpasses-4-billion-in-value/" target="_blank" rel="noopener noreferrer">January 2026 reserve announcement</a> states that each token is backed by one fine troy ounce of physical gold held in Swiss vaults meeting London Good Delivery standards. That announcement reported roughly 520,089 XAUt in circulation against about 520,089 fine troy ounces as of December 31, 2025. The vault operator is not named in that release. Holdings have grown since: Tether&apos;s quarterly reserve report for September 30, 2026 put reserves at about 827,418 fine troy ounces, according to <a href="https://www.kitco.com/news/article/2026-11-12/gold-all-there-tether-gold-releases-kpmg-audit-its-reserves" target="_blank" rel="noopener noreferrer">Kitco&apos;s November 12, 2026 report</a>.
       </p>
       <p>
         Two practical points follow:
@@ -5772,6 +5284,9 @@ const blogContent: Record<string, React.ReactNode> = {
       <h2>Attestations are not audits</h2>
       <p>
         Paxos says it &ldquo;publishes monthly attestation reports for PAXG.&rdquo; Its <a href="https://www.paxos.com/transparency/paxg" target="_blank" rel="noopener noreferrer">PAXG transparency page</a> says those reports are prepared by KPMG LLP for reports posted on or after February 28, 2025, and by WithumSmith+Brown before that. Tether links an ISAE 3000 assurance report for its reserves.
+      </p>
+      <p>
+        Tether Gold now also has an audit. On November 12, 2026, Tether <a href="https://tether.io/news/tether-gold-xaut-becomes-tethers-second-stablecoin-to-complete-a-big-four-audit/" target="_blank" rel="noopener noreferrer">announced</a> that KPMG U.S. issued an unqualified opinion on the 2025 financial statements of TG Commodities, the XAUt issuer, and said the audit included counting the gold bars. As of that announcement, the audit report itself had not been posted alongside it, so read what is published and note its date: the opinion covers the year ended December 31, 2025, not the issuer&apos;s position today.
       </p>
       <p>
         These are not the same as a full audit of the issuer&apos;s financial statements. In general terms:
@@ -6619,7 +6134,7 @@ const blogContent: Record<string, React.ReactNode> = {
       </ul>
       <p>Recovery is not guaranteed, but speed matters: a single report can help link cases.</p>
       <h2>Buying gold the normal way</h2>
-      <p>None of this makes buying gold dangerous. A legitimate purchase starts with <em>your</em> decision, made on your own schedule, for your own reasons. Our guide to <Link href="/blog/how-to-start-buying-gold-silver-2026" className="text-gold font-semibold">how to start buying gold and silver</Link> covers the basics, our overview of <Link href="/blog/precious-metals-dealer-scams" className="text-gold font-semibold">common precious metals dealer scams</Link> covers frauds that do involve fake dealers and fake products, and <Link href="/blog/storing-gold-silver-safely" className="text-gold font-semibold">storing gold and silver safely</Link> covers where to keep metal once you own it.</p>
+      <p>None of this makes buying gold dangerous. A legitimate purchase starts with <em>your</em> decision, made on your own schedule, for your own reasons. Our guide to <Link href="/blog/how-to-start-buying-gold-silver-2026" className="text-gold font-semibold">how to start buying gold and silver</Link> covers the basics, our overview of <Link href="/blog/precious-metals-dealer-scams" className="text-gold font-semibold">common precious metals dealer scams</Link> covers frauds that do involve fake dealers and fake products, and <Link href="/blog/where-to-store-gold-home-bank-depository" className="text-gold font-semibold">storing gold and silver safely</Link> covers where to keep metal once you own it.</p>
       <p>And if anyone tells you the government needs you to buy gold, you now know exactly what&apos;s happening.</p>
     </>
   ),
@@ -7199,7 +6714,7 @@ const blogContent: Record<string, React.ReactNode> = {
       <h2>Giving Metal to a Child</h2>
       <p>
         A coin given to a child belongs to the child, but someone has to hold it. A parent or grandparent keeping it in a drawer is the common arrangement for a single coin. For larger amounts, families sometimes use a custodial arrangement under their state&apos;s Uniform Transfers to Minors Act; whether a particular custodian or brokerage will hold physical metal varies, so ask before you set one up. Wherever it is kept, store it securely; our guide to{" "}
-        <Link href="/blog/storing-gold-silver-safely" className="text-gold font-semibold">
+        <Link href="/blog/where-to-store-gold-home-bank-depository" className="text-gold font-semibold">
           storing gold and silver
         </Link>{" "}
         covers the options.

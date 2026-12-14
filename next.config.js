@@ -46,6 +46,11 @@ const nextConfig = {
         destination: '/blog/junk-silver-premiums-explained',
         permanent: true,
       },
+      // Consolidated 2026-12 (monthly content audit): older near-duplicate posts 301 to the newer post in each pair
+      { source: '/blog/storing-gold-silver-safely', destination: '/blog/where-to-store-gold-home-bank-depository', permanent: true },
+      { source: '/blog/gold-silver-ratio-explained', destination: '/blog/gold-silver-ratio-buyers-guide', permanent: true },
+      { source: '/blog/start-buying-precious-metals-500', destination: '/blog/how-to-start-buying-gold-silver-2026', permanent: true },
+      { source: '/blog/cash-for-gold-ripoff', destination: '/blog/what-do-cash-for-gold-shops-actually-pay', permanent: true },
       // Consolidated 2026-10 (monthly content audit): near-duplicate posts 301 to the newest in each cluster
       {
         source: '/blog/gold-ira-scams',

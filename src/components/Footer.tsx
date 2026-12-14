@@ -17,7 +17,7 @@ const columns = [
     title: "Learn",
     links: [
       { label: "Market Intelligence", href: "/intelligence" },
-      { label: "Ratio Trading", href: "/blog/gold-silver-ratio-explained" },
+      { label: "Ratio Trading", href: "/blog/gold-silver-ratio-buyers-guide" },
       { label: "Scam Alerts", href: "/blog" },
       { label: "Buying Guide", href: "/blog" },
       { label: "IRA Guide", href: "/blog" },

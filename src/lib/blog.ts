@@ -20,7 +20,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Market timing requires forecasting inflation, central bank policy, and sentiment simultaneously. Dollar-cost averaging eliminates the timing decision and produces comparable results for most buyers.",
     date: "2026-06-09",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-13",
     series: "Spot Price vs. What You Pay",
   },
   {
@@ -32,6 +32,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "The ratio tells you which metal offers more per dollar relative to historical norms. Learn the 80/60 rule, how industrial demand shifts the ratio, and how ratio traders accumulate ounces over time.",
     date: "2026-06-09",
+    dateModified: "2026-12-13",
     series: "Spot Price vs. What You Pay",
   },
   {
@@ -55,6 +56,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "The same silver dollar can trade from $25 to $1,200+ depending on rarity and grade. Learn when numismatic premiums reflect real value and when they\u2019re dealer markups disguised as collectibility.",
     date: "2026-05-26",
+    dateModified: "2026-12-13",
     series: "Spot Price vs. What You Pay",
   },
   {
@@ -66,7 +68,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "$1 face value of pre-1965 silver coins contains 0.715 troy ounces of pure silver. Learn how to calculate fair prices, typical premiums, and when junk silver offers better value than modern bullion.",
     date: "2026-05-26",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-13",
     series: "Spot Price vs. What You Pay",
   },
   {
@@ -98,26 +100,6 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Gold and silver are taxed as collectibles \u2014 with a top federal rate of 28%, separate 1099-B reporting rules, and a maze of state sales tax exemptions. Here\u2019s exactly how it works.",
     date: "2026-04-06",
-    dateModified: "2026-11-06",
-  },
-  {
-    slug: "gold-silver-ratio-explained",
-    title: "The Gold-to-Silver Ratio: What It Is and How Traders Use It",
-    tag: "Education",
-    tagColor: "forest",
-    excerpt:
-      "The ratio tells you how many ounces of silver it takes to buy one ounce of gold. Ratio traders use it to time swaps between the two metals \u2014 compounding total ounces without adding new dollars.",
-    date: "2026-03-24",
-  },
-  {
-    slug: "cash-for-gold-ripoff",
-    title:
-      "Cash for Gold: Why Most Buyers Pay You Half What Your Jewelry Is Worth",
-    tag: "Don\u2019t Get Ripped Off",
-    tagColor: "gold",
-    excerpt:
-      "That \u201CWe Buy Gold\u201D sign in the strip mall? They\u2019re paying 30\u201350% of melt value. Here\u2019s how to know what your gold is actually worth before you walk in the door.",
-    date: "2026-03-24",
     dateModified: "2026-11-06",
   },
   {
@@ -177,17 +159,6 @@ export const blogPosts: BlogPost[] = [
     dateModified: "2026-11-06",
   },
   {
-    slug: "storing-gold-silver-safely",
-    title:
-      "How to Store Physical Gold and Silver: Home, Vault, or Safe Deposit Box?",
-    tag: "Education",
-    tagColor: "forest",
-    excerpt:
-      "Physical metals have no automatic custodian. Home storage, bank safe deposit boxes, and private vaults each have real tradeoffs in cost, insurance, and access. Here\u2019s what each option actually looks like.",
-    date: "2026-04-13",
-    dateModified: "2026-11-06",
-  },
-  {
     slug: "gold-vs-bitcoin-2026",
     title:
       "Gold vs. Bitcoin in 2026: Which One Actually Protects Your Money?",
@@ -227,7 +198,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Cash-for-gold storefronts typically pay 40\u201360% of melt value. Local coin dealers pay 75\u201390%. Online bullion dealer buybacks pay 85\u201395%. A practical guide to calculating melt value, avoiding the sales tactics that expand the spread, and choosing the right channel.",
     date: "2026-04-20",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-13",
   },
   {
     slug: "precious-metals-dealer-scams",
@@ -260,7 +231,7 @@ export const blogPosts: BlogPost[] = [
   },
   { slug: "buying-gold-pawn-shop", title: "Buying Gold at a Pawn Shop: When It Makes Sense and When to Walk Away", tag: "Buyer’s Guide", tagColor: "gold", excerpt: "Pawn shops sell gold. Some of it is priced well. Most of it isn’t. Understanding the economics of how pawn shops acquire and price gold-bearing inventory is the filter you need.", date: "2026-06-30" },
   { slug: "silver-industrial-demand", title: "Silver’s Industrial Demand: Why It Behaves Differently Than Gold", tag: "Market Dynamics", tagColor: "gold", excerpt: "Silver’s price behavior differs from gold’s in ways that matter for investors — primarily because of silver’s significant industrial role. Understanding what drives it clarifies why silver is more volatile.", date: "2026-06-30", dateModified: "2026-11-06" },
-  { slug: "dealer-buyback-programs", title: "How Dealer Buyback Programs Work and How to Evaluate Them", tag: "Buyer’s Guide", tagColor: "gold", excerpt: "Where you sell your precious metals matters as much as where you buy them. Dealer buyback programs vary significantly in their terms, pricing, and reliability.", date: "2026-06-30" },
+  { slug: "dealer-buyback-programs", title: "How Dealer Buyback Programs Work and How to Evaluate Them", tag: "Buyer’s Guide", tagColor: "gold", excerpt: "Where you sell your precious metals matters as much as where you buy them. Dealer buyback programs vary significantly in their terms, pricing, and reliability.", date: "2026-06-30", dateModified: "2026-12-13" },
   {
     slug: "why-gold-surged-2025-2026",
     title: "Why Gold Surged: What Drove the 2025–2026 Rally",
@@ -269,7 +240,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Gold reached $5,589/oz in January 2026 — roughly triple the price from five years earlier. Several concurrent forces drove this extraordinary run. Understanding them matters for evaluating current prices.",
     date: "2026-07-07",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-13",
   },
   {
     slug: "how-much-gold-silver-to-own",
@@ -279,7 +250,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Gold bug proponents say as much as possible. Mainstream advisors often say none. Neither is useful. Here’s an honest framework based on institutional research and your actual financial situation.",
     date: "2026-07-07",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-13",
   },
   {
     slug: "buying-gold-costco-retail",
@@ -308,15 +279,6 @@ export const blogPosts: BlogPost[] = [
       "The silver market has been in a structural supply deficit for six consecutive years. The deficit is real. Whether it drives dramatically higher prices depends on several factors that aren’t guaranteed to align.",
     date: "2026-07-14",
     dateModified: "2026-12-13",
-  },
-  {
-    slug: "start-buying-precious-metals-500",
-    title: "How to Start Buying Precious Metals with $500 or Less",
-    tag: "Buyer’s Guide",
-    tagColor: "gold",
-    excerpt:
-      "High gold prices create a barrier-to-entry perception, but the market offers legitimate options at multiple price points. Here’s how to think about a first purchase at $500 or under.",
-    date: "2026-07-14",
   },
   {
     slug: "gold-ira-free-silver-trap",
@@ -363,6 +325,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "You’ve bought physical gold. Now where does it go? Here’s what each storage option actually involves — the costs, the risks, and the questions to ask.",
     date: "2026-09-08",
+    dateModified: "2026-12-13",
   },
   {
     slug: "1099-b-precious-metals-reporting",
@@ -425,7 +388,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Six recurring mistakes first-time buyers make, the four product categories that cover 95% of what makes sense, reasonable premium expectations in 2026, and where to actually buy. Updated companion to our 2024-era starter guide.",
     date: "2026-09-21",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-13",
   },
   {
     slug: "ira-eligible-silver-rules-depositories-2026",
@@ -490,7 +453,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "PAX Gold and Tether Gold each claim one fine troy ounce of vaulted gold per token. Here is what that claim means in practice: who holds the metal, who can redeem it, who can freeze it, and how it compares with a coin you hold or an ETF share.",
     date: "2026-10-12",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-13",
   },
   {
     slug: "gifting-gold-silver-gift-tax-basis",
