@@ -658,6 +658,24 @@ export const blogPosts: BlogPost[] = [
       "Coin shows let you compare many dealers\u2019 prices in one room. How to prepare, compare offers when buying and selling, check what you buy, handle cash and Form 8300, and get home safely.",
     date: "2026-12-07",
   },
+  {
+    slug: "cancel-bullion-order-market-loss-fees",
+    title: "Canceling a Bullion Order: Market-Loss Fees, Cancellation Fees and Price Locks",
+    tag: "Don\u2019t Get Ripped Off",
+    tagColor: "gold",
+    excerpt:
+      "A confirmed bullion order is a binding purchase. Cancel it, or miss the payment deadline, and most dealers charge a fee plus any drop in the metal price, and keep any gain. How market-loss terms work, what several dealers publish, and how to avoid paying.",
+    date: "2026-12-14",
+  },
+  {
+    slug: "gold-leasing-yield-programs-risks",
+    title: "Earning a Yield on Gold: How Gold Leasing Works and What Can Go Wrong",
+    tag: "Investor Protection",
+    tagColor: "gold",
+    excerpt:
+      "Gold leasing programs pay interest, often in gold, by lending your metal to jewelers, refiners and mints. The yield comes from taking on a borrower. How leases work, one provider's published terms, the risks, and the questions to ask first.",
+    date: "2026-12-14",
+  },
 ];
 
 const slugs = blogPosts.map((p) => p.slug);

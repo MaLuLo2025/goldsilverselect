@@ -173,6 +173,12 @@ export const faqCategories: FAQCategory[] = [
         learnMoreHref: "/blog/tokenized-gold-vs-physical-bullion-2026",
       },
       {
+        question: "Can I earn interest on gold?",
+        answer: "Some programs lease gold to jewelers, refiners and mints and pay the owner interest, often in gold. The yield comes from taking on a borrower: during the lease the metal may be melted and used, and your return depends on the lessee returning the same quantity. Ask who the lessee is, what security backs the lease, whether holdings are pooled, what insurance covers (physical loss only, or also a lessee default), and how you get your metal back. Income paid in metal is still taxable; talk to a tax adviser first.",
+        learnMoreLabel: "Earning a Yield on Gold: How Gold Leasing Works and What Can Go Wrong",
+        learnMoreHref: "/blog/gold-leasing-yield-programs-risks",
+      },
+      {
         question: "Is it safe to buy gold from Costco?",
         answer: "Costco has been selling PAMP Suisse and Credit Suisse gold bars \u2014 both legitimate, recognized bullion products with assay cards from LBMA-approved refineries. The products are genuine. The pricing has been competitive at times. Check Costco\u2019s premium against current prices at APMEX or JM Bullion before buying \u2014 if it\u2019s comparable, it\u2019s a reasonable source. If not, online dealers are likely cheaper. Inventory at Costco is inconsistent; products sell out quickly and restocking is unpredictable.",
         learnMoreLabel: "Buying Gold from Costco and Retail Chains: What to Know",
@@ -236,6 +242,12 @@ export const faqCategories: FAQCategory[] = [
         answer: "They can be, because many dealers are in one room and you can compare prices on the same item in minutes. Get several quotes or bids before you buy or sell, get the price and item details on a receipt, check what you buy for weight and dimensions, and bring ID if you are selling. A dealer that receives more than $10,000 in cash files Form 8300, and splitting payments to avoid it is a crime. Keep cash and metal out of sight and go straight home or to the bank afterward.",
         learnMoreLabel: "Buying and Selling at a Coin Show",
         learnMoreHref: "/blog/coin-show-buying-selling-guide",
+      },
+      {
+        question: "Can I cancel a gold or silver order after it\u2019s confirmed?",
+        answer: "Usually only by paying for it. Once a dealer confirms your order, the price is locked and the order is treated as a binding purchase. Most dealers charge a cancellation fee plus any market loss (the drop in the metal price since you ordered), and most keep any gain if the price rose. Published terms differ: in December 2026, for example, APMEX listed the greater of $50 or 5% of the order plus market loss, SD Bullion the greater of 5% or $35, and JM Bullion market loss only. Missing the payment deadline is generally treated the same as canceling. Read the terms you accept at checkout.",
+        learnMoreLabel: "Canceling a Bullion Order: Market-Loss Fees and Price Locks",
+        learnMoreHref: "/blog/cancel-bullion-order-market-loss-fees",
       },
     ],
   },

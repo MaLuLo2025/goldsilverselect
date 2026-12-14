@@ -7455,6 +7455,126 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
     </>
   ),
+  "cancel-bullion-order-market-loss-fees": (
+    <>
+      <p>
+        When you confirm an order with a bullion dealer, the price is locked. The dealer has usually hedged or bought the metal to fill it within minutes. That is why canceling is not like returning a sweater: most dealers charge a cancellation fee and, if the metal price has fallen since you ordered, the amount of that drop. Here is how those terms work, what several large online dealers publish, and how to avoid paying them.
+      </p>
+
+      <h2>Why a confirmed order is hard to undo</h2>
+      <p>
+        Precious metals prices move all day. A dealer that quotes you a locked price takes on the risk that the price moves before you pay. Dealers generally manage that risk by hedging or buying inventory as soon as you confirm, so a canceled order leaves them holding a position they have to unwind. Their terms of sale treat the confirmation as a binding contract and pass the cost of unwinding back to you.
+      </p>
+      <p>
+        Two charges usually apply:
+      </p>
+      <ul>
+        <li><strong>Market loss.</strong> If the price of the metal is lower when the order is canceled than when you locked it, you owe the difference. On a 10-ounce gold order, a $50 drop in the gold price is $500.</li>
+        <li><strong>A cancellation fee.</strong> A flat amount, a percentage of the order, or the greater of the two.</li>
+      </ul>
+      <p>
+        The rule is not symmetrical. If the price rises after you order and then cancel, most dealers keep the gain.
+      </p>
+
+      <h2>What several dealers publish</h2>
+      <p>
+        These are the dealers&apos; own published terms as we read them on their websites in December 2026. They change, and they are not an endorsement of any dealer. Read the version you accept at checkout.
+      </p>
+      <ul>
+        <li><strong>APMEX.</strong> Its <a href="https://www.apmex.com/orderingpolicy" target="_blank" rel="noopener noreferrer">order policies</a> say cancellations are subject to its market loss policy plus the greater of $50 or 5% of the order total, and that any market gain on a cancellation stays with APMEX. APMEX&apos;s other pages describe different amounts in places; its sell-to-us FAQ, for example, cites a $35 fee for canceling a sale to APMEX. The agreement in force when you order is the one that counts.</li>
+        <li><strong>SD Bullion.</strong> Its <a href="https://sdbullion.com/terms-use" target="_blank" rel="noopener noreferrer">terms of use</a> set the cancellation fee at the greater of 5% of the order total or $35, plus any market loss, payable within 10 business days.</li>
+        <li><strong>BGASC.</strong> Its <a href="https://www.bgasc.com/cancel-return-policy" target="_blank" rel="noopener noreferrer">cancellation policy</a> charges $35 plus market loss, allows cancellation only before shipment and only by phone, and reserves the right to refuse.</li>
+        <li><strong>Bullion.com.</strong> Its <a href="https://www.bullion.com/market-loss-policy" target="_blank" rel="noopener noreferrer">market loss policy</a> charges market loss plus a $35 cancellation fee, due within five business days.</li>
+        <li><strong>Kitco.</strong> Its <a href="https://online.kitco.com/faq/cancellations" target="_blank" rel="noopener noreferrer">cancellation FAQ</a> lists a $99.95 administrative fee for every canceled purchase, plus market loss if the price fell. Kitco uses its live spot price when you ask to cancel before the payment deadline and the LBMA price when an order is canceled for non-payment.</li>
+        <li><strong>JM Bullion.</strong> Its <a href="https://www.jmbullion.com/faq/market-loss-fees-explained/" target="_blank" rel="noopener noreferrer">market loss explainer</a> says it charges only the market loss on an unpaid order, with no added fee, and nothing if the price stayed the same or rose. It requires a credit card on file from every customer to secure that charge.</li>
+      </ul>
+
+      <h2>Non-payment counts as cancellation</h2>
+      <p>
+        If you don&apos;t pay by the deadline, the dealer can cancel the order and bill you as if you had canceled it yourself. Payment windows are short: some dealers expect a wire or postmarked check within one business day, others within three to five. Many keep a card on file to collect market loss and fees. A check that arrives late, or a bank that holds a wire, can turn into a bill.
+      </p>
+
+      <h2>How to avoid paying it</h2>
+      <ul>
+        <li><strong>Have the money ready before you lock.</strong> Know your bank&apos;s wire cutoff and any daily limits before you confirm.</li>
+        <li><strong>Read the payment deadline on the confirmation,</strong> not just on the product page.</li>
+        <li><strong>Confirm wire instructions by phone</strong> using a number you already have. A misdirected wire can mean both a lost payment and a late one. See <Link href="/blog/paying-a-dealer-safely-wire-instructions-fraud" className="text-gold font-semibold">paying for gold safely</Link>.</li>
+        <li><strong>Don&apos;t lock a price to &ldquo;hold&rdquo; it.</strong> A confirmed order is a purchase, not a reservation.</li>
+        <li><strong>Compare the whole cost</strong> before you confirm: premium, shipping, insurance and payment-method surcharges. See <Link href="/blog/how-much-over-spot-should-i-pay-for-gold-2026" className="text-gold font-semibold">how much over spot to pay</Link>.</li>
+      </ul>
+
+      <h2>When the dealer is the one who can&apos;t deliver</h2>
+      <p>
+        Market-loss terms protect the dealer if you back out. They say little about what happens if the dealer takes your money and doesn&apos;t ship. That risk is different, and it is covered in <Link href="/blog/prepaid-gold-orders-delivery-delays-dealer-bankruptcy" className="text-gold font-semibold">prepaid gold orders, delivery delays and dealer bankruptcy</Link>.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. Dealer terms are quoted as published in December 2026 and may have changed. This article is for educational purposes only and does not constitute investment or tax advice.
+      </p>
+    </>
+  ),
+  "gold-leasing-yield-programs-risks": (
+    <>
+      <p>
+        Gold pays no interest. It sits in a safe or a vault and costs money to store and insure. Gold &ldquo;yield&rdquo; programs offer a way around that: you let a business use your metal and it pays you interest, often paid in gold. The idea is old, but the risks are easy to miss. Here is how these programs generally work, using one provider&apos;s published terms as an example, and the questions to ask before you lend metal to anyone.
+      </p>
+
+      <h2>How a gold lease works</h2>
+      <p>
+        Jewelers, refiners and mints need gold as working inventory. Buying it ties up cash; leasing it does not. In a lease, a metal owner lets the business use gold for a set term, and the business pays a lease rate, usually quoted as an annual percentage. At the end of the term the business returns the same quantity of gold, not necessarily the same bars, because the metal may have been melted, fabricated and sold in the meantime.
+      </p>
+      <p>
+        That last point is the core of the trade. During the lease, what you hold is a promise to return gold. Your return depends on the lessee&apos;s ability to keep that promise.
+      </p>
+
+      <h2>One example: Monetary Metals&apos; published terms</h2>
+      <p>
+        Monetary Metals is a U.S. company that leases clients&apos; gold to precious metals businesses. We cite its terms because it publishes them, not as a recommendation. As shown on its <a href="https://www.monetary-metals.com/earn-interest-on-gold-2/" target="_blank" rel="noopener noreferrer">lease program page</a> in December 2026:
+      </p>
+      <ul>
+        <li>Lease term of one year, renewed annually, with monthly payments.</li>
+        <li>A published rate range of 3% to 4%, paid in gold.</li>
+        <li>A 10-ounce minimum.</li>
+        <li>&ldquo;Title and ownership: Remains with investor,&rdquo; with storage and insurance listed as free.</li>
+        <li>A risk statement that returns are &ldquo;subject to lessee, sublessee, and borrower performance.&rdquo;</li>
+      </ul>
+      <p>
+        Its <a href="https://www.monetary-metals.com/faq/" target="_blank" rel="noopener noreferrer">FAQ</a> adds that client balances are held in an &ldquo;allocated pool,&rdquo; that U.S. clients receive a Form 1099-INT each year, that you need not be an accredited investor to join its leases, and that its separate gold bond offerings are open only to accredited investors. Its page on <a href="https://www.monetary-metals.com/how-we-protect-client-gold-and-silver/" target="_blank" rel="noopener noreferrer">how it protects client metal</a> describes its due diligence and says its discussion of risk is qualitative: it can identify ways investors could lose gold but cannot express that risk as a precise statistic.
+      </p>
+
+      <h2>What can go wrong</h2>
+      <ul>
+        <li><strong>The lessee fails.</strong> This is the main risk. A jeweler or refiner that runs into trouble may not be able to return the gold. Recovery then depends on collateral, guarantees and how a bankruptcy treats your claim, which can take years.</li>
+        <li><strong>&ldquo;Title stays with you&rdquo; may not mean what you expect.</strong> Once leased gold has been melted and turned into products, there are no bars with your name on them. Ask what legal right you would have, and against whom, if the lessee defaults.</li>
+        <li><strong>Pooled holdings.</strong> In a pooled arrangement your balance is a share of a larger pool. Ask how losses on one lease are allocated across participants, including those who opted out of it.</li>
+        <li><strong>Insurance limits.</strong> Vault insurance generally covers physical loss of stored metal. Ask in writing whether any insurance covers a lessee&apos;s failure to repay, or only theft and damage.</li>
+        <li><strong>Platform risk.</strong> You also depend on the company running the program staying solvent and keeping clean records.</li>
+        <li><strong>Liquidity.</strong> Metal committed to a one-year lease may not be available to sell when you want to.</li>
+        <li><strong>Taxes.</strong> Interest paid in gold is still reported as income. How it is valued, and what your cost basis is in the ounces you receive, are questions for a tax adviser before you start, not after.</li>
+      </ul>
+
+      <h2>Questions to ask any yield program</h2>
+      <ul>
+        <li>Who exactly is the lessee or borrower, and what will it do with the metal?</li>
+        <li>What security backs the lease: inventory, guarantees, other collateral?</li>
+        <li>What happens, step by step, if the lessee doesn&apos;t return the metal?</li>
+        <li>Is my metal allocated to me, pooled, or lent on to someone else?</li>
+        <li>What does the insurance cover, and who is the named insured?</li>
+        <li>Can I see the lease documents and audited financial statements before I commit?</li>
+        <li>How and when can I get my metal, or cash, back?</li>
+      </ul>
+      <p>
+        Be wary of any program that promises a fixed or &ldquo;guaranteed&rdquo; return, won&apos;t name the businesses using the metal, or pressures you to move metal out of a depository or IRA quickly. A higher rate usually means a riskier borrower.
+      </p>
+
+      <h2>How this compares with simply holding gold</h2>
+      <p>
+        Owning coins or bars outright, or holding <Link href="/blog/where-to-store-gold-home-bank-depository" className="text-gold font-semibold">allocated metal in a depository</Link>, carries storage costs but no credit risk: nobody owes you anything. A lease adds income by adding a borrower. Gold tokens add a different kind of counterparty; see <Link href="/blog/tokenized-gold-vs-physical-bullion-2026" className="text-gold font-semibold">tokenized gold vs. physical bullion</Link>. Which trade-off makes sense depends on why you own gold in the first place.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. Program terms are quoted as published in December 2026 and may have changed. This article is for educational purposes only and does not constitute investment or tax advice.
+      </p>
+    </>
+  ),
 };
 
 export default async function BlogPostPage(
