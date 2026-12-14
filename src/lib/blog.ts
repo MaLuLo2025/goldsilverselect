@@ -447,7 +447,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "On January 30, 2026, the IRS posted a correction removing an example about a single gold coin from the 2025 and 2026 Form 1099-B instructions. The example itself said a single-coin sale is not reportable, and the underlying rule did not change. Here is what the correction did and did not settle, what still triggers reporting, and how the separate Form 8300 cash-transaction rule fits.",
     date: "2026-09-28",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-13",
   },
   {
     slug: "constitutional-money-legal-tender-states-2026",
