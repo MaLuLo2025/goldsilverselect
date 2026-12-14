@@ -3680,7 +3680,7 @@ const blogContent: Record<string, React.ReactNode> = {
         Total annual demand — industrial, investment, jewelry, silverware, photography — has been running above 1,200 million ounces in recent years. The gap between supply (production + recycling) and demand is the deficit.
       </p>
       <p>
-        As of the April 2026 World Silver Survey, the 2026 deficit is forecast at approximately 46.3 million ounces, up from 40.3 million ounces in 2025. Photovoltaic silver demand is forecast to fall about 19% in 2026 and total demand to ease about 2%, to roughly 1.11 billion ounces, yet the survey still projects a larger deficit than in 2025.
+        The April 2026 World Silver Survey forecast a 2026 deficit of about 46.3 million ounces, up from 40.3 million ounces in 2025. The Silver Institute&apos;s <a href="https://silverinstitute.org/silver-market-set-for-sixth-consecutive-annual-deficit-in-2026/" target="_blank" rel="noopener noreferrer">November 12, 2026 interim review</a> lowered that forecast to about 35 million ounces, a sixth straight annual deficit, with total 2026 demand down about 5% to roughly 1.08 billion ounces and recycling up about 6% to 210 million ounces. Both are forecasts from Metals Focus for the Silver Institute, and they will be revised again when full-year data is published.
       </p>
 
       <h2>Where the Deficit Goes</h2>
@@ -6080,7 +6080,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <a href="https://silverinstitute.org/global-silver-investment-to-remain-strong-in-2026-against-the-backdrop-of-a-sixth-consecutive-annual-market-deficit/" target="_blank" rel="noopener noreferrer">
           February 10, 2026 outlook
         </a>
-        , the Silver Institute projected a 2026 market deficit of 67 million ounces (Moz). Two months later, the World Silver Survey put the 2026 deficit forecast at 46.3 Moz. Same organization, same research firm, a different number once more data came in. Anyone quoting a single forecast figure as settled fact is overselling it.</li>
+        , the Silver Institute projected a 2026 market deficit of 67 million ounces (Moz). Two months later, the World Silver Survey put the 2026 deficit forecast at 46.3 Moz, and the Silver Institute&apos;s <a href="https://silverinstitute.org/silver-market-set-for-sixth-consecutive-annual-deficit-in-2026/" target="_blank" rel="noopener noreferrer">November 12, 2026 interim review</a> cut it to 35 Moz. Same organization, same research firm, three different numbers in one year as more data came in. Anyone quoting a single forecast figure as settled fact is overselling it.</li>
         <li><strong>Know whose report it is.</strong> The Silver Institute describes itself as &ldquo;the global voice for expanding public awareness of silver&apos;s essential role.&rdquo; It is an organization that promotes silver. The research is done by Metals Focus, an independent consultancy, and the survey is the standard public reference that press reports and dealer marketing draw on. That is a good reason to use it, and a good reason to read its forecasts as forecasts.</li>
       </ul>
       <h2>The big picture: industrial demand fell in 2025, and is forecast to fall again</h2>
@@ -6088,15 +6088,15 @@ const blogContent: Record<string, React.ReactNode> = {
         Here is the headline that rarely makes it into a sales call. According to the World Silver Survey 2026:
       </p>
       <ul>
-        <li><strong>Total silver demand</strong> fell 2% in 2025 to about 1.13 billion ounces, the lowest since 2021. It is forecast to fall another 2% in 2026, to about 1.11 billion ounces.</li>
-        <li><strong>Industrial demand</strong> fell 3% in 2025 to 657.4 Moz. It is forecast to fall another 3% in 2026, to 639.6 Moz.</li>
-        <li><strong>The market stayed in deficit anyway.</strong> Demand exceeded supply for the fifth straight year in 2025, by 40.3 Moz, and the survey forecasts a sixth deficit in 2026 of 46.3 Moz.</li>
+        <li><strong>Total silver demand</strong> fell 2% in 2025 to about 1.13 billion ounces, the lowest since 2021. The April survey forecast a further 2% fall in 2026; the November interim review now forecasts a 5% fall, to about 1.08 billion ounces.</li>
+        <li><strong>Industrial demand</strong> fell 3% in 2025 to 657.4 Moz. It is forecast to fall another 3% in 2026, to about 640 Moz (639.6 Moz in the April survey; the November interim review gives the same 3% decline).</li>
+        <li><strong>The market stayed in deficit anyway.</strong> Demand exceeded supply for the fifth straight year in 2025, by 40.3 Moz. A sixth deficit is forecast for 2026: 46.3 Moz in the April survey, 35 Moz in the November interim review.</li>
       </ul>
       <p>
         Industrial use is still the largest single source of silver demand, at roughly 58% of the 2025 total. But &ldquo;industrial demand is surging&rdquo; is not what the 2025 data showed, and it is not what the 2026 forecast says.
       </p>
       <p>
-        Why did the market remain in deficit while industrial demand fell? Investment demand moved the other way. Global coin and bar demand rose 14% in 2025, to 217.7 Moz, and the survey expects it to rise about 18% more in 2026. For the supply side of the story, see {" "}
+        Why did the market remain in deficit while industrial demand fell? Investment demand moved the other way. Global coin and bar demand rose 14% in 2025, to 217.7 Moz. The April survey expected it to rise about 18% more in 2026, but the November interim review forecasts about 215 Moz, down about 2%, with U.S. demand expected at its lowest level since 2010. Investor demand is the part of this market that changed fastest during the year. For the supply side of the story, see {" "}
         <Link href="/blog/silver-supply-deficit" className="text-gold font-semibold">
           our explainer on the silver supply deficit
         </Link>
@@ -6123,7 +6123,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <a href="https://pv-magazine-usa.com/2026/04/15/silver-demand-from-pv-industry-expected-to-drop-19-this-year/" target="_blank" rel="noopener noreferrer">
           pv magazine reported it in April 2026
         </a>
-        , matches the survey&apos;s own table: 186.6 Moz in 2025 falling to a forecast 151.0 Moz in 2026. It is a forecast, not a measured result, and it will be revised when the next data comes out.
+        , matches the survey&apos;s own table: 186.6 Moz in 2025 falling to a forecast 151.0 Moz in 2026. It is a forecast, not a measured result. The November interim review did not publish a revised PV figure; it said installations fell short of expectations, especially in China, and that high prices sped up thrifting and substitution, so the next full-year figure may differ.
       </p>
       <p>
         A 35 Moz drop in one year is large. For scale, it is close to the 34.9 Moz of total physical investment demand the survey estimates for the entire United States in 2025.
@@ -6200,7 +6200,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <li><strong>Electronics other than solar (derived):</strong> about 263 Moz in 2025, about 272 Moz forecast in 2026. Includes data centers and AI hardware, which the survey does not break out.</li>
         <li><strong>Brazing alloys and solders:</strong> 50.5 Moz in 2025, forecast 51.0 Moz. Includes some automotive and aerospace use.</li>
         <li><strong>Other industrial:</strong> 157.4 Moz in 2025, forecast 165.7 Moz.</li>
-        <li><strong>Coins and bars (investment, not industrial):</strong> 217.7 Moz in 2025, forecast to rise about 18% in 2026.</li>
+        <li><strong>Coins and bars (investment, not industrial):</strong> 217.7 Moz in 2025; forecast about 215 Moz in 2026 in the November interim review (the April survey had forecast a rise of about 18%).</li>
       </ul>
       <p>
         Notice what that list implies. Over 2025 and 2026, the change in silver demand is being driven less by factories and more by investors.
@@ -6806,17 +6806,18 @@ const blogContent: Record<string, React.ReactNode> = {
         <li>Mintage limit and product limit: 262,500. Household order limit: none.</li>
       </ul>
       <p>The Mint can change limits, so check the product page on release day.</p>
-      <p><strong>The 24K gold proof coin bearing President Trump&apos;s portrait.</strong> The Mint&apos;s product page for the &quot;Semiquincentennial President Donald J. Trump 24K Gold Proof Coin&quot; (item 26SQG) states, as of November 1, 2026:</p>
+      <p><strong>The 24K gold proof coin bearing President Trump&apos;s portrait.</strong> The Mint&apos;s product page for the &quot;Semiquincentennial President Donald J. Trump 24K Gold Proof Coin&quot; (item 26SQG) gave these details before release (read November 1, 2026). The coin went on sale November 19; see the update below the list.</p>
       <ul>
-        <li>On sale November 19, 2026, at 12 noon Eastern. Price: &quot;TBD.&quot;</li>
+        <li>On sale November 19, 2026, at 12 noon Eastern. Price before release: &quot;TBD.&quot;</li>
         <li>One ounce of .9999 fine gold, proof finish, struck at West Point with the &quot;W&quot; mint mark.</li>
         <li>Reverse inscriptions include &quot;1 OZ,&quot; &quot;.9999 FINE GOLD&quot; and &quot;250 DOLLARS.&quot; The obverse carries &quot;LIBERTY,&quot; &quot;IN GOD WE TRUST&quot; and &quot;1776 ~ 2026.&quot;</li>
-        <li>Mintage limit and product limit: 75,000. Household order limit: 4.</li>
+        <li>Mintage limit and product limit: 75,000. Household order limit before release: 4.</li>
       </ul>
+      <p><strong>Update, December 2026.</strong> The coin is now on sale. When we checked the Mint&apos;s product page in December 2026, it listed the coin at $4,790.00, in stock, with the mintage and product limit still 75,000 and the household order limit changed to &quot;None.&quot; The price changes as the gold price moves (see below), so the figure on the product page on the day you order is the one that counts.</p>
       <p>Earlier coverage, including a September 15 <a href="https://www.worldnumismaticnews.com/2026/09/15/2026-trump-gold-coin-250-proof-november-5/" target="_blank" rel="noopener noreferrer">World Numismatic News report</a>, gave a November 5 on-sale date and a one-per-household limit. The Mint&apos;s own page, as of November 1, shows November 19 and four per household. If you plan to buy from the Mint, go by the product page, and recheck it shortly before the release.</p>
-      <p>Why the price isn&apos;t set yet: the Mint&apos;s <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-12/html/2026-16409.htm" target="_blank" rel="noopener noreferrer">Federal Register pricing notice of August 12, 2026</a> lists this coin&apos;s price as &quot;TBD&quot; and explains that pricing for the Mint&apos;s numismatic gold products &quot;is evaluated every Wednesday and modified, as necessary,&quot; based on the LBMA gold price weekly average. The price on release day will reflect the gold market that week.</p>
+      <p>How the price is set: the Mint&apos;s <a href="https://www.govinfo.gov/content/pkg/FR-2026-08-12/html/2026-16409.htm" target="_blank" rel="noopener noreferrer">Federal Register pricing notice of August 12, 2026</a> lists this coin&apos;s price as &quot;TBD&quot; and explains that pricing for the Mint&apos;s numismatic gold products &quot;is evaluated every Wednesday and modified, as necessary,&quot; based on the LBMA gold price weekly average. So the price can change from one week to the next.</p>
       <p><strong>The Trump $1 coin is not gold.</strong> A separate product, the 2026 Semiquincentennial President Donald J. Trump $1 coin, is a gold-colored circulating dollar. The Mint&apos;s <a href="https://www.usmint.gov/campaigns/donald-trump-coin" target="_blank" rel="noopener noreferrer">coin page</a> lists its composition as 6% zinc, 3.5% manganese, 2% nickel and the balance copper, at 8.10 grams, and notes that golden dollar coins &quot;are not actually gold.&quot; The Mint&apos;s August 12 notice priced 25-coin rolls at $61.00 and 100-coin bags at $154.50, and those went on sale September 2.</p>
-      <p>That gives three different things a seller could call a &quot;gold Trump coin&quot;: a one-ounce gold proof not yet released, a brass dollar with a gold color, and any number of private pieces. Most of the confusion in this market lives in that gap.</p>
+      <p>That gives three different things a seller could call a &quot;gold Trump coin&quot;: a one-ounce gold proof sold by the Mint, a brass dollar with a gold color, and any number of private pieces. Most of the confusion in this market lives in that gap.</p>
       <h2>The law on replicas: the Hobby Protection Act</h2>
       <p>Federal law doesn&apos;t ban replica coins. It requires them to say what they are.</p>
       <ul>
@@ -6835,7 +6836,7 @@ const blogContent: Record<string, React.ReactNode> = {
       <p><strong>Look for &quot;COPY.&quot;</strong> If it&apos;s there, you&apos;re holding a replica. If a listing&apos;s photos never show the reverse, ask why.</p>
       <p><strong>Read the metal description word by word.</strong> &quot;Layered in 24K gold,&quot; &quot;gold-clad,&quot; &quot;gold-plated,&quot; &quot;gold-finished&quot; and &quot;24K gold accents&quot; describe a coating, not a gold coin. The Mint&apos;s gold proof is one troy ounce of .9999 gold, and a seller of the real coin will say so in those terms.</p>
       <p><strong>Run the price math.</strong> One ounce of gold can&apos;t sell for a fraction of the gold price. On October 30, 2026, gold closed at $3,984.94 an ounce on <a href="https://thegoldwindow.ai" target="_blank" rel="noopener noreferrer">The Gold Window</a>&apos;s daily spot series. A &quot;24K gold Trump coin&quot; offered for $29.99 is not an ounce of gold, whatever the ad says.</p>
-      <p><strong>Check the calendar.</strong> Until November 19, the Mint hasn&apos;t sold a single 24K gold proof. Anyone offering one before then is selling a presale: a promise to deliver a coin they don&apos;t yet have. Before you prepay, read our guide on <Link href="/blog/prepaid-gold-orders-delivery-delays-dealer-bankruptcy" className="text-gold font-semibold">how prepaid orders fail</Link>.</p>
+      <p><strong>Check who has the coin.</strong> The Mint began selling the 24K gold proof on November 19, 2026. A private seller who asks you to pay now for a coin to be shipped later is selling a presale: a promise to deliver a coin they may not yet have. Before you prepay, read our guide on <Link href="/blog/prepaid-gold-orders-delivery-delays-dealer-bankruptcy" className="text-gold font-semibold">how prepaid orders fail</Link>.</p>
       <p><strong>Buy graded coins from sellers you can find again.</strong> On the secondary market, graded coins in holders from established grading services are common, and so are counterfeit holders. Our guides to <Link href="/blog/how-to-spot-counterfeit-gold-silver-coins" className="text-gold font-semibold">spotting counterfeit gold and silver coins</Link> and <Link href="/blog/counterfeit-gold-bars-how-to-protect-yourself" className="text-gold font-semibold">counterfeit gold bars</Link> cover weight, dimension, magnet and conductivity checks.</p>
       <h2>Mint price, metal value, and resale</h2>
       <p>A proof gold coin from the Mint is a numismatic product. Its price includes the gold, plus minting, packaging, and the Mint&apos;s margin. When you later sell, a dealer&apos;s offer is set by that day&apos;s market for the coin, and that may be above or below what you paid. The Mint&apos;s issue price doesn&apos;t set it. For how collector premiums work, and when they hold up, see <Link href="/blog/numismatic-premium-vs-bullion-value" className="text-gold font-semibold">numismatic premium vs. bullion value</Link>. If your goal is simply to own gold by the ounce, compare against standard bullion coins in <Link href="/blog/how-much-over-spot-should-i-pay-for-gold-2026" className="text-gold font-semibold">how much over spot to pay for gold</Link>.</p>

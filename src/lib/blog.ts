@@ -307,7 +307,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "The silver market has been in a structural supply deficit for six consecutive years. The deficit is real. Whether it drives dramatically higher prices depends on several factors that aren’t guaranteed to align.",
     date: "2026-07-14",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-13",
   },
   {
     slug: "start-buying-precious-metals-500",
@@ -512,6 +512,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Silver sales pitches lean hard on solar panels, AI data centers, and electric vehicles. The 2026 World Silver Survey tells a more complicated story: solar demand is forecast to fall sharply, AI demand is real but unquantified, and total industrial demand is expected to shrink. Here is what the numbers say, and what they mean for someone buying coins and bars.",
     date: "2026-10-19",
+    dateModified: "2026-12-13",
   },
   {
     slug: "silver-eagle-premiums-2026",
@@ -565,6 +566,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "The U.S. Mint's Semiquincentennial program includes a November silver dollar set and a one-ounce 24K gold proof, and lookalike tokens are already in circulation. Here are the Mint's published facts, the federal “COPY” marking rule for replicas, and seven checks that separate an official coin from a souvenir.",
     date: "2026-11-02",
+    dateModified: "2026-12-13",
   },
   {
     slug: "gold-silver-tax-loss-selling-2026-wash-sale",
