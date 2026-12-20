@@ -377,7 +377,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Inherited precious metals receive a step-up in basis to fair market value at the decedent's date of death — often eliminating decades of accumulated capital gains for tax purposes. A guide to what heirs owe, when, and what documentation matters.",
     date: "2026-09-21",
-    dateModified: "2026-11-06",
+    dateModified: "2026-12-21",
   },
   {
     slug: "how-to-start-buying-gold-silver-2026",
@@ -640,6 +640,24 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Gold leasing programs pay interest, often in gold, by lending your metal to jewelers, refiners and mints. The yield comes from taking on a borrower. How leases work, one provider's published terms, the risks, and the questions to ask first.",
     date: "2026-12-14",
+  },
+  {
+    slug: "borrowing-against-gold-silver-bullion-loans",
+    title: "Borrowing Against Your Gold and Silver: How Metal-Backed Loans Work and Where They Go Wrong",
+    tag: "Investor Protection",
+    tagColor: "gold",
+    excerpt:
+      "A loan against bullion lets you keep your metal and avoid a sale, but it adds interest, a lender and margin calls when prices fall. How these loans work, why financed purchases are a red flag, and the questions to ask first.",
+    date: "2026-12-21",
+  },
+  {
+    slug: "coin-collection-appraisal-who-to-hire",
+    title: "Getting a Coin Collection Appraised: Who to Hire, How Fees Work and When the IRS Expects One",
+    tag: "Buyer\u2019s Guide",
+    tagColor: "gold",
+    excerpt:
+      "An appraisal and a dealer offer are different things. When an estate or charitable gift needs a qualified appraisal, which credentials matter, how fees should work, and what to do before anyone looks at the coins.",
+    date: "2026-12-21",
   },
 ];
 

@@ -4234,7 +4234,7 @@ const blogContent: Record<string, React.ReactNode> = {
         <strong>Physical metal value:</strong> the legal standard is fair market value on the date of death: the price a willing buyer and willing seller would agree on, measured in the market where the item is most commonly sold to the public (Treas. Reg. &sect; 20.2031-1(b)). For common bullion, the spot price on that date times the fine metal content is a widely used starting point, but no IRS guidance specifically settles whether bullion should be valued at spot, a dealer&apos;s bid, or a retail price. Record the price source and date, and for a sizable holding get a dated dealer quote or written appraisal.
       </p>
       <p>
-        <strong>Numismatic value:</strong> for coins with collectible value above metal content, requires professional appraisal. For any significant collection, get an appraisal from a numismatist certified through the American Numismatic Association or a comparable body.
+        <strong>Numismatic value:</strong> for coins with collectible value above metal content, requires professional appraisal. For any significant collection, get a written appraisal from an appraiser with numismatic experience; the American Numismatic Association does not certify appraisers. See <Link href="/blog/coin-collection-appraisal-who-to-hire" className="text-gold font-semibold">getting a coin collection appraised</Link>.
       </p>
       <p>
         For estates near the federal estate tax exemption threshold, valuation matters for the estate return as well. For estates well below the threshold, valuation matters for the heirs&apos; basis but doesn&apos;t create estate tax liability.
@@ -4326,7 +4326,7 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <h3>How do I document the fair market value of inherited coins?</h3>
       <p>
-        For standard bullion: fair market value on the date of death (Treas. Reg. &sect; 20.2031-1(b)). A dated spot price times fine metal content is a common starting point; document the price source, and for larger holdings get a dated dealer quote or appraisal. For numismatic coins with collectible value above metal content: professional appraisal from an ANA-certified numismatist. Keep the appraisal indefinitely &mdash; you&apos;ll need it to establish basis if you sell later.
+        For standard bullion: fair market value on the date of death (Treas. Reg. &sect; 20.2031-1(b)). A dated spot price times fine metal content is a common starting point; document the price source, and for larger holdings get a dated dealer quote or appraisal. For numismatic coins with collectible value above metal content: a written professional appraisal from an appraiser with numismatic experience (the ANA does not certify appraisers). Keep the appraisal indefinitely &mdash; you&apos;ll need it to establish basis if you sell later.
       </p>
       <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
         This article is general information only, not tax or legal advice. Estate and tax rules are complex and vary by state, estate structure, and specific asset holdings. Before making decisions about inherited precious metals, consult a qualified estate attorney and tax professional.
@@ -7088,6 +7088,119 @@ const blogContent: Record<string, React.ReactNode> = {
       </p>
       <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
         GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. Program terms are quoted as published in December 2026 and may have changed. This article is for educational purposes only and does not constitute investment or tax advice.
+      </p>
+    </>
+  ),
+  "borrowing-against-gold-silver-bullion-loans": (
+    <>
+      <p>
+        If you need cash and own gold or silver, selling isn&apos;t the only option. Some lenders will lend against bullion, and pawn shops have done it for centuries. A loan lets you keep the metal and avoid a sale, but it adds a lender, interest, and a risk most borrowers underestimate: what happens when the price falls. Here is how these loans generally work and what to check before you sign.
+      </p>
+
+      <h2>Three different things called &ldquo;gold loans&rdquo;</h2>
+      <ul>
+        <li><strong>A loan secured by metal you already own.</strong> You pledge coins or bars as collateral and borrow cash, usually a percentage of the metal&apos;s value. Some lenders require the metal to be held in a depository they choose; some offer a line of credit against metal already stored there.</li>
+        <li><strong>A pawn loan.</strong> You leave the item with a pawn shop and get cash. If you repay the loan and fees by the deadline, you get it back. If you don&apos;t, the shop keeps it. Pawn loans are regulated by state law, and their costs are often high; see <Link href="/blog/buying-gold-pawn-shop" className="text-gold font-semibold">how pawn shops price gold</Link>.</li>
+        <li><strong>A financed purchase.</strong> A dealer or promoter offers to let you buy more metal than you pay for, with the rest on credit or margin. This is a different product with a different regulator, covered below.</li>
+      </ul>
+
+      <h2>How a metal-backed loan is sized</h2>
+      <p>
+        Lenders lend a fraction of the metal&apos;s current value, called the loan-to-value ratio, to leave a cushion in case prices fall. The cushion protects the lender, not you. Ask what ratio the lender uses at the start, what ratio triggers a margin call, and how quickly you must respond.
+      </p>
+      <p>
+        Gold and silver prices can move sharply. Gold traded above $4,600 an ounce in January 2026 and below $3,700 in mid-December; silver fell by more than half over the same period. A loan sized at the high would have needed more collateral or a paydown as prices dropped.
+      </p>
+
+      <h2>The margin call</h2>
+      <p>
+        If the value of your metal falls far enough, the lender can demand that you add metal, add cash or repay part of the loan. If you can&apos;t, most agreements let the lender sell some or all of your metal to cover the loan, often at whatever the market price is that day. You can end up selling at a low, which is the outcome the loan was meant to avoid. Read the agreement for: how the lender values the metal, how much notice you get, whether the lender can sell without notice in a fast market, and what spread it uses when it sells.
+      </p>
+
+      <h2>Who holds the metal</h2>
+      <p>
+        Your collateral has to be somewhere the lender controls. Ask whether it stays in your name in an allocated, segregated account, or becomes part of a pool; whether the lender may lend or pledge it to someone else; and what happens to it if the lender or the depository fails. The answers matter in the same way they do for <Link href="/blog/dealer-insolvency-metals" className="text-gold font-semibold">a dealer that goes under</Link> or a <Link href="/blog/gold-leasing-yield-programs-risks" className="text-gold font-semibold">gold leasing program</Link>.
+      </p>
+
+      <h2>Financed purchases: a red flag</h2>
+      <p>
+        Offers to buy metal &ldquo;on margin&rdquo; or with financing from the seller are a different matter. Under the Commodity Exchange Act, the Commodity Futures Trading Commission says it is illegal for a non-registered entity to sell a commodity over the counter to retail customers using credit or margin unless the buyer receives actual delivery within 28 days (<a href="https://www.cftc.gov/sites/default/files/2023/09/CFTC%20Precious%20Metal%20Brochure%20V13.pdf" target="_blank" rel="noopener noreferrer">CFTC precious metals brochure</a>). The CFTC has brought many cases against firms that sold financed metal that customers never received (<a href="https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/fraudadv_preciousmetals.html" target="_blank" rel="noopener noreferrer">CFTC fraud advisory</a>). If a seller offers to finance your purchase and store the metal for you, check its registration with the CFTC and the National Futures Association before you send anything.
+      </p>
+
+      <h2>Taxes</h2>
+      <p>
+        Borrowing against metal is generally not a sale, so it doesn&apos;t by itself trigger capital gains tax. If the lender sells your metal to cover a margin call, that sale is generally a taxable sale by you, and the gain or loss is figured from your basis. See <Link href="/blog/capital-gains-tax-gold-silver-2026" className="text-gold font-semibold">capital gains tax on gold and silver</Link>.
+      </p>
+
+      <h2>Questions to ask any lender</h2>
+      <ol>
+        <li>What is the starting loan-to-value ratio, and at what ratio do margin calls begin?</li>
+        <li>How is my metal valued, how often, and against what price?</li>
+        <li>How much notice do I get before a forced sale, and what price or spread will you use?</li>
+        <li>What are the interest rate, storage, insurance and other fees, all in writing?</li>
+        <li>Where is my metal held, in whose name, and can you lend or pledge it?</li>
+        <li>Are you licensed as a lender in my state?</li>
+      </ol>
+      <p>
+        For many people, the simpler comparison is between a loan and selling part of a holding. Selling has a known cost: the <Link href="/blog/sell-back-spreads-what-dealers-actually-pay" className="text-gold font-semibold">dealer&apos;s buy spread</Link> and any tax. A loan&apos;s cost depends on the interest rate, how long it runs, and what prices do in the meantime.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver or make loans. This article is for educational purposes only and does not constitute investment, tax or legal advice.
+      </p>
+    </>
+  ),
+  "coin-collection-appraisal-who-to-hire": (
+    <>
+      <p>
+        An appraisal tells you what a coin collection is worth for a particular purpose: an estate tax return, a charitable gift, an insurance policy, or a sale. A dealer&apos;s offer tells you what that dealer will pay. They are not the same thing, and mixing them up is how heirs leave money on the table or file values the IRS questions. Here is how to choose the right kind of valuation and the right person to do it.
+      </p>
+
+      <h2>Appraisal or offer?</h2>
+      <ul>
+        <li><strong>A dealer offer</strong> is a price to buy. It&apos;s quick, usually free, and useful if you plan to sell. It is not independent: the dealer profits from buying low.</li>
+        <li><strong>An appraisal</strong> is a written opinion of value, for a stated purpose and date, by someone who isn&apos;t buying. Different purposes call for different values. Insurance appraisals usually use replacement cost, which is higher; estate and charitable appraisals use fair market value.</li>
+      </ul>
+      <p>
+        For plain bullion, a dated price source times the metal content is often enough; see <Link href="/blog/inheriting-gold-silver-tax-basis" className="text-gold font-semibold">inheriting gold and silver</Link>. A written appraisal matters most when coins carry collector value above their metal.
+      </p>
+
+      <h2>When the IRS expects an appraisal</h2>
+      <ul>
+        <li><strong>Estates.</strong> If household and personal effects include articles of &ldquo;marked artistic or intrinsic value&rdquo; worth more than $3,000 in total, and the regulation lists &ldquo;coin or stamp collections&rdquo; as an example, the estate tax return must include an expert&apos;s appraisal under oath (<a href="https://www.ecfr.gov/current/title-26/section-20.2031-6" target="_blank" rel="noopener noreferrer">26 CFR 20.2031-6(b)</a>).</li>
+        <li><strong>Charitable gifts.</strong> A deduction of more than $5,000 for donated property generally requires a qualified appraisal by a qualified appraiser (<a href="https://www.ecfr.gov/current/title-26/section-1.170A-16" target="_blank" rel="noopener noreferrer">26 CFR 1.170A-16</a>). The appraisal must follow the Uniform Standards of Professional Appraisal Practice (USPAP), and the appraiser&apos;s fee can&apos;t be based on the appraised value. The dealer who sold you the coins generally can&apos;t be the appraiser (<a href="https://www.ecfr.gov/current/title-26/section-1.170A-17" target="_blank" rel="noopener noreferrer">26 CFR 1.170A-17</a>).</li>
+        <li><strong>Gifts to family.</strong> A gift tax return reports fair market value; an appraisal supports it. See <Link href="/blog/gifting-gold-silver-gift-tax-basis" className="text-gold font-semibold">gifting gold and silver</Link>.</li>
+      </ul>
+
+      <h2>Who is qualified</h2>
+      <p>
+        There is no government license for coin appraisers. Two kinds of credentials are useful:
+      </p>
+      <ul>
+        <li><strong>Appraisal credentials.</strong> The American Society of Appraisers, the International Society of Appraisers and the Appraisers Association of America accredit personal-property appraisers. Ask whether the appraiser has a credential that covers coins or numismatics and follows USPAP.</li>
+        <li><strong>Numismatic experience.</strong> For rare coins, grading drives value. Look for years of experience with the kind of coins in the collection. Membership in the American Numismatic Association shows an interest in the field, but the ANA says its education program &ldquo;does not make someone a professional numismatist, dealer, coin grader, appraiser, or anything similar&rdquo; (<a href="https://www.money.org/diploma-program/" target="_blank" rel="noopener noreferrer">ANA</a>).</li>
+      </ul>
+      <p>
+        Third-party grading by a service such as PCGS or NGC is a separate step. A graded coin&apos;s holder states its grade, which makes an appraisal easier and more defensible, but grading costs money and isn&apos;t worth it for every coin; see <Link href="/blog/is-coin-grading-worth-it-pcgs-ngc" className="text-gold font-semibold">whether grading is worth it</Link>.
+      </p>
+
+      <h2>Fees</h2>
+      <p>
+        Appraisers usually charge by the hour or by the job. Be wary of an appraiser who charges a percentage of value, or who offers to buy what they just appraised. For a charitable deduction, a fee based on value disqualifies the appraisal.
+      </p>
+
+      <h2>Before you call anyone</h2>
+      <ol>
+        <li><strong>Don&apos;t clean the coins.</strong> Cleaning can destroy collector value.</li>
+        <li><strong>Make an inventory:</strong> country, denomination, date, mint mark, any grading holders, and original purchase records if you have them.</li>
+        <li><strong>Separate bullion from collector coins.</strong> Bullion can be valued from metal content; collector coins need an expert.</li>
+        <li><strong>State the purpose and the date</strong> the value should be as of, such as the date of death for an estate.</li>
+        <li><strong>Get the report in writing,</strong> with each coin described and the method explained.</li>
+      </ol>
+      <p>
+        If you plan to sell after the appraisal, get several offers and compare them with the appraised fair market value; see <Link href="/blog/selling-gold-silver-what-dealers-ask-id-hold-periods" className="text-gold font-semibold">selling gold and silver to a dealer</Link> and <Link href="/blog/coin-show-buying-selling-guide" className="text-gold font-semibold">buying and selling at a coin show</Link>.
+      </p>
+      <p style={{ color: "#999", fontSize: "13px", marginTop: "2em", fontStyle: "italic" }}>
+        GoldSilverSelect.com is an independent directory of local and online precious metals dealers. We do not sell gold or silver. This article is for educational purposes only and does not constitute investment, tax or legal advice.
       </p>
     </>
   ),

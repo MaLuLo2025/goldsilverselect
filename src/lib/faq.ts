@@ -275,10 +275,11 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "Where can I sell gold and silver coins I inherited?",
-        answer: "Start by identifying what you have. Government-minted bullion coins \u2014 Eagles, Maple Leafs, Krugerrands \u2014 are straightforward. Their value is primarily their metal content, and any reputable dealer can quote you a price. Numismatic or collectible coins are more complex. Their value may be significantly above metal content based on rarity, condition, and collector demand. For bullion, get quotes from multiple local and online dealers. For potentially valuable collectible coins, consider a professional appraisal from a PCGS or NGC authorized dealer before selling.",
+        answer: "Start by identifying what you have. Government-minted bullion coins \u2014 Eagles, Maple Leafs, Krugerrands \u2014 are straightforward. Their value is primarily their metal content, and any reputable dealer can quote you a price. Numismatic or collectible coins are more complex. Their value may be significantly above metal content based on rarity, condition, and collector demand. For bullion, get quotes from multiple local and online dealers. For potentially valuable collectible coins, consider a written appraisal before selling, from an appraiser who isn\u2019t also bidding to buy the coins, and then compare several offers against it.",
         learnMoreLabel: "Numismatic Premium vs Bullion Value: When Scarcity Drives the Price",
         learnMoreHref: "/blog/numismatic-premium-vs-bullion-value",
         links: [
+          { label: "Getting a Coin Collection Appraised", href: "/blog/coin-collection-appraisal-who-to-hire" },
           { label: "What Dealers Actually Pay: Sell-Back Spreads Explained", href: "/blog/sell-back-spreads-what-dealers-actually-pay" },
         ],
       },
@@ -331,7 +332,7 @@ export const faqCategories: FAQCategory[] = [
       },
       {
         question: "How are inherited gold and silver coins taxed?",
-        answer: "Inherited precious metals receive a stepped-up basis under current federal law. Your cost basis becomes the fair market value on the date of the original owner\u2019s death \u2014 not the price they originally paid decades ago. This means heirs who sell soon after inheriting often owe little or no capital gains tax, even on metal held in the family for years. If you inherit gold or silver, get a written appraisal from a reputable dealer documenting the date-of-death value and keep it permanently \u2014 it establishes your basis for any future sale.",
+        answer: "Inherited precious metals receive a stepped-up basis under current federal law. Your cost basis becomes the fair market value on the date of the original owner\u2019s death \u2014 not the price they originally paid decades ago. This means heirs who sell soon after inheriting often owe little or no capital gains tax, even on metal held in the family for years. If you inherit gold or silver, document the date-of-death value (for bullion, a dated price source or dealer quote; for collector coins, a written appraisal) and keep it permanently \u2014 it establishes your basis for any future sale.",
         learnMoreLabel: "Capital Gains Tax on Gold and Silver",
         learnMoreHref: "/blog/capital-gains-tax-gold-silver-2026",
         links: [
@@ -415,6 +416,12 @@ export const faqCategories: FAQCategory[] = [
         answer: "Depends on what’s in the collection. For genuinely rare or valuable numismatic coins — pre-1933 US gold, key-date silver, classic type coins in high grades — professional grading often unlocks meaningful additional value. For modern bullion, generic silver rounds, or heavily worn common-date coins, the grading fees typically exceed the value added. Have the collection reviewed by a numismatist first.",
         learnMoreLabel: "Is Coin Grading Worth It? PCGS and NGC Explained",
         learnMoreHref: "/blog/is-coin-grading-worth-it-pcgs-ngc",
+      },
+      {
+        question: "Who should appraise an inherited coin collection?",
+        answer: "Someone who isn\u2019t buying it. A dealer\u2019s offer is a price to buy, not an independent valuation. For an estate tax return, an IRS regulation requires an expert\u2019s appraisal under oath when coin or stamp collections and similar valuables in the estate total more than $3,000 (26 CFR 20.2031-6(b)); a charitable deduction over $5,000 needs a qualified appraisal that follows USPAP, with a fee not based on the value. There\u2019s no government license for coin appraisers. Look for a personal-property appraisal credential (ASA, ISA or AAA) and experience with the kind of coins you have. The American Numismatic Association doesn\u2019t certify appraisers.",
+        learnMoreLabel: "Getting a Coin Collection Appraised: Who to Hire and When the IRS Expects One",
+        learnMoreHref: "/blog/coin-collection-appraisal-who-to-hire",
       },
       {
         question: "What changed in the 2026 Form 1099-B instructions for precious metals?",
@@ -850,6 +857,12 @@ export const faqCategories: FAQCategory[] = [
         links: [
           { label: "Shipping Gold and Silver: Carrier Rules, Insurance, and Lost Packages", href: "/blog/shipping-gold-silver-insurance-carriers-2026" },
         ],
+      },
+      {
+        question: "Can I borrow against my gold or silver instead of selling it?",
+        answer: "Yes. Some lenders make loans secured by bullion, and pawn shops lend against coins and jewelry. Lenders lend only part of the metal\u2019s value, and if prices fall far enough they can demand more collateral or sell your metal to cover the loan, often at a low. Ask where the metal is held and in whose name, whether the lender can pledge it, and what notice you get before a forced sale. Be wary of offers to finance a purchase of metal the seller stores for you: the CFTC says off-exchange retail metal sales on credit or margin are illegal for non-registered firms unless the metal is actually delivered within 28 days.",
+        learnMoreLabel: "Borrowing Against Your Gold and Silver",
+        learnMoreHref: "/blog/borrowing-against-gold-silver-bullion-loans",
       },
     ],
   },
