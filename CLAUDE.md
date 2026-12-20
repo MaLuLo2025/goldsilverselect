@@ -110,7 +110,7 @@ Exception: the IRS does approve Form 5305 model trust documents used by custodia
 Applies to blog articles (`blog.ts` + `blog/[slug]/page.tsx`), FAQ (`faq.ts`), and any other content string. Sweep completed 2026-09-28 (commit e0270ff); remaining "IRS-approved non-bank trustee" hits are the flagged legitimate exception.
 
 ## Legal Standards
-- Colorado law, Durango/La Plata County venue, binding arbitration + class action waiver in TOS
+- Florida law, Volusia County venue, binding arbitration + class action waiver in TOS (matches the live terms page; updated 2026-12-20)
 - Cookie consent banner with Accept/Reject/Manage
 - Privacy policy, terms, cookie policy from day one
 - Financial disclaimer on every page
